@@ -83,7 +83,7 @@ Or you can use our official docker image from [Docker Hub](https://hub.docker.co
     <img src="https://uploads.developerhub.io/prod/N9E3/zsdonjbf4laps4ov31ckb761535m7f838tinovg8lp3yfoi63allsjuygkam5513.png" alt="AWS" width="1000"/>
 </div>
 
-6. That’s all. Now you can run the first test scenarios by clicking the Run button:
+6. That’s all. Now you can create and run the first test scenarios by clicking the Run button:
 
 <div align="center">
     <img src="https://uploads.developerhub.io/prod/N9E3/r4xcggpnl0nlb7lfxe57k8z8s4cixas7d4qcv8abwwf9r6ofu28jk5c2tdn5j4a1.png" alt="AWS" width="1000"/>
