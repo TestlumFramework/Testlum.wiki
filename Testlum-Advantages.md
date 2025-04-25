@@ -36,9 +36,9 @@ The test scenario has a very clean and readable look due to the structure of com
 ```xml
 <click comment="Click on Registration Button" locatorId="mainPage.registrationButton"/>
 
-<input comment="Input email" locatorId="registrationPage.email"/>
+<input comment="Input email" locatorId="registrationPage.email" value="my.email@email.com"/>
 
-<input comment="Input Password" locatorId="registrationPage.password"/>
+<input comment="Input Password" locatorId="registrationPage.password" value="myPassword!@#1"/>
 
 <click comment="Click on finish registration button" locatorId="registrationPage.confirm"/>
 
