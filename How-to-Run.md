@@ -19,7 +19,7 @@ And then simply execute following command in CLI
   java -jar testlum-{version}.jar -c={config-file-name}.xml -p=path/to/test-resources
 ```
 
-### Run in Your java project
+### Run in your java project
 1. Add our official maven dependency
 ```xml
 <repositories>
