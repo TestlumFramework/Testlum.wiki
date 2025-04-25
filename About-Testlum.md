@@ -9,7 +9,7 @@ Testlum's test cycle provides a centralized solution for collecting, analyzing, 
 
 ### 🔗 Dive Deeper into Testlum
 
-➡️ **[Supported Technologies](./Supported-Technologies)** – See what You will be able to automate with Testlum  
+➡️ **[Supported Technologies](./Supported-Technologies)** – See what you will be able to automate with Testlum  
 ➡️ **[Testlum Advantages](./Testlum-Advantages)** – Why teams choose Testlum  
 ➡️ **[How to Run](./How-to-Run)** – Step-by-step guide to start executing your tests  
 ➡️ **[CI/CD Integration](./CI-CD)** – Automate testing into your delivery pipelines
