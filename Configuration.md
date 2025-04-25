@@ -40,7 +40,7 @@ Defines UI-specific settings such as:
 * Browser options
 * Timeout settings
 * Screenshots recording during execution
-* Mobile Browser testing onfiguration
+* Mobile Browser testing сonfiguration
 * Native mobile applications configuration
 
 > Detailed guide for ui configuration setup can be found [here](./UI-Configuration)
