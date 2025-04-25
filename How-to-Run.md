@@ -61,7 +61,7 @@ After cloning repository to your local machine:
   sh run-docker-local testlum:1.0 global-config.xml ~/Users/user/test-resources 
 ```
 
-Or You can use our official docker image from [Docker Hub](https://hub.docker.com/r/testlum/testlum)
+Or you can use our official docker image from [Docker Hub](https://hub.docker.com/r/testlum/testlum)
 
 ```shell
   docker pull testlum/testlum
