@@ -1,0 +1,289 @@
+# Reports and Logs in Testlum
+
+<details>
+<summary>Logs</summary>
+
+Testlum has informative and easy to read logs.
+
+Each tag has a unique display structure in the logs, due to the individual approach and visualization of tags in the logs.
+
+[![Watch the video](https://img.youtube.com/vi/Nlo9Lnfgtiw/0.jpg)](https://www.youtube.com/watch?v=Nlo9Lnfgtiw)
+
+> Uniqueness of logs:
+> 
+> * Ease of perception
+> * Table structure
+> * Step by step analysis of the execution of each step of the scenario
+> * Detailed analysis of the execution of each tag
+> * Informative output of exceptions
+> * Displaying the overall result of passing scenarios
+
+<details>
+<summary>WEB Log's Structure</summary>
+
+> An example of tags display:
+> 
+> `click`
+> 
+> `wait`
+> 
+> `input`
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/8g6fmd2o0i4wmlpdoppswk4vuz62fqw4i16sltw24y4d9u7yl309hgbqxpyrspeh.png" alt="Logs"/>
+
+</div>
+
+In these logs, we can see all the specific steps in passing our test scenarios, with a display of the transmitted and used data.
+
+> In the `click` command we see:
+>
+> `Comment` - a unique parameter for each tag that describes the action of the step.
+> `Locator` - passed WEB interaction element, with folder name, and unique element name.
+> `Execution time` - a unique value for each tag that prints the execution time of each command.
+
+> In the `wait` command we see:
+> 
+> `Comment` - a unique parameter for each tag that describes the action of the step.
+> `wait time & unit` - a time for which the scenario pauses the passage of the scenario to perform a certain function that requires a wait.
+> `Execution time` - a unique value for each tag that prints the execution time of each command.
+
+> In the `input` command we see:
+> 
+> `Comment` - a unique parameter for each tag that describes the action of the step.
+> `Locator` - passed WEB interaction element, with folder name, and unique element name.
+> `Value` - output of the passed value.
+> `Execution time` - a unique value for each tag that prints the execution time of each command.
+
+This structure allows you to quickly find errors in the test scenarios, and see the display of high-quality logs.
+    
+</details>
+
+<details>
+<summary>HTTP Log's Structure</summary>
+
+> An example of displaying a `http` request:
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/50clyy92b32rf1f7jwtogz5oedk4y3uus45tk5goftmtci7ezfglyb926321eueg.png" alt="Logs"/>
+
+</div>
+
+> In the `http` command we see:
+> 
+> `Comment` - a unique parameter for each tag that describes the action of the step.
+> `Alias` - the unique name of the API we are interacting with.
+> `Method` - display of the http method used.
+> `Endpoint` - used endpoint.
+> `Body` - display of the transmitted request body.
+> `Status` code - API response code.
+> `Execution time` - a unique value for each tag that prints the execution time of each command.
+
+</details>
+
+<details>
+<summary>DB Log's Structure</summary>
+
+> An example of displaying a `postgres` request:
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/equvikfk8zjqzah3hg427l2eg9uqkrvi1mqbzxt0m094qyln5o4xbzu1e46x8cgg.png" alt="Logs"/>
+
+</div>
+
+> In the `postgres` command we see:
+> 
+> `Comment` - a unique parameter for each tag that describes the action of the step.
+> `Alias` - unique alias of the database we are interacting with.
+> `Query` - database queries.
+> `Execution time` - a unique value for each tag that prints the execution time of each command.
+
+</details>
+
+</details>
+
+<details>
+<summary>Reports</summary>
+
+### System Stability Monitoring
+> Reports Features
+> - Convenient dashboard with graphs of the results of passing test scenarios
+> - Using the Reporting Tool locally and on the server
+> - Step-by-step analysis of each step of the test script
+> - Full stacktrace of each step
+> - Access to view screenshots of each step
+> - Availability for the entire development team
+
+[![Watch the video](https://img.youtube.com/vi/ESrNLQR3pRs/0.jpg)](https://www.youtube.com/watch?v=ESrNLQR3pRs)
+
+### Dive Deeper
+
+<details>
+<summary>Using the Reporting Tool locally and on the server</summary>
+
+> Testlum gives you the ability to view the passing statistics of your test scenarios:
+> - Locally
+> - On the server
+
+> To set up Reporting Tool configurations:
+> - Configure `report` section in `global-config.xml`
+>
+> ```xml
+> <report>
+>         <extentReports projectName="mega-test-app" onlyFailedScenarios="false">
+>             <htmlReportGenerator enabled="true"/>
+>             <klovServerReportGenerator enabled="false">
+>                 <mongoDB host="localhost" port="27016"/>
+>                 <klovServer url="http://localhost:1010"/>
+>             </klovServerReportGenerator>
+>         </extentReports>
+> </report>
+> ```
+
+|             **Tag**              |       **Attribute(s)**        |  **Required**  |           **Default**           |                            **Description**                            |
+|:--------------------------------:|:-----------------------------:|:--------------:|:-------------------------------:|:---------------------------------------------------------------------:|
+|        `<extentReports>`         |         `projectName`         |      true      |                -                |                   Indicating a name of the project.                   |
+|     `<htmlReportGenerator>`      |           `enabled`           |      true      |                -                |   Turning on/Turning off the local HTML report (`true` \| `false`).   |
+|  `<klovServerReportGenerator>`   |           `enabled`           |      true      |                -                | Turning on/Turning off the report on the server (`true` \| `false`).  |
+|           `<mongoDB>`            |        `host`, `port`         |      true      |      `localhost`, `27017`       |   Passing your host and port to generate the report on the server.    |
+|          `<klovServer>`          |             `url`             |      true      |     `http://localhost:1010`     |               Indicating URL of the server for reports.               |
+
+</details>
+
+<details>
+<summary>Local report generation</summary>
+
+> 1. To run a local html report, make sure that <htmlReportGenerator enable="true"/>.
+> 2. Run your test scenarios.
+> 3. Open the report folder.
+> 4. Open the generated report in the suggested browser:
+
+Reports dashboard:
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/2gr1wjkgqap1ptzbsbfvf5j49td85px1j5eq8unspplxros1a6asja3504hgafwa.png" alt="Logs"/>
+
+</div>
+
+> The report dashboard contains all the necessary information about the tests passed
+> 
+> - Number of running tests
+> - Time and launch date
+> - Test results
+> - Number of passed/failed steps
+> - Log events
+> - Timeline
+> - Tags
+> - Detailed report Exception
+> - Exceptions on each step of the test scenario
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/4zaioc32elgvw8l46kvfi95iek7pa4fwkabiwz73ysujddc0jkiqiyrayo20v7he.png" alt="Logs"/>
+
+</div>
+
+> - Ability to view every step of the test scenario
+> - Opening the screenshots of each WEB step
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/0jj4xazax488snkoxi0r9pbh4fn6ifbizz2ybuduo6gendeu7ujdkazdgwsxqkg6.png" alt="Logs"/>
+
+</div>
+
+</details>
+
+<details>
+<summary>Report generation on the server</summary>
+
+> To generate a report on the server, you must have a 'docker-compose-report.file' created and configured.
+> ```dockerfile
+> version: "3.4"
+> services:
+>   mongodb:
+>     image: mongo:5.0.9
+>     container_name: mongo_klov
+>     ports:
+>       - 27017:27017
+> 
+>   klov:
+>     image: anshooarora/klov:1.0.1
+>     container_name: klov
+>     environment:
+>       - SPRING_DATA_MONGODB_URI=mongodb://mongodb:27017
+>     ports:
+>       - 1010:80
+>     depends_on:
+>       - mongodb
+> ```
+
+>Running a report
+> 1. To run a report on the server, make sure that <klovServerReportGenerator enable="true">.
+> 2. Run your docker-compose-report.file.
+> 3. Go to the specified host in global.config.file - inside the tag <klovServer url="http://localhost:1010"/>.
+> 4. Run the test scenarios.
+
+Dashboard Server Report:
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/gzdjxkft85scniw7bce53rq6saz47pstsw8bg48svtmvjnjr89keon98fadqeghi.png" alt="Logs"/>
+
+</div>
+
+> The dashboard page contains information about:
+> - Total number of runs
+> - Result of the last run
+> - Number of tests passed
+> - Number of failed tests
+> - A general overview of your runs in the form of a graph
+> - Performance graph
+> - Ability to sort all runs
+> - Ability to search for a specific test scenario
+> - Displaying all the runs:
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/xqg00fypxctpxnn82dm7cflor3x8xpywy225ecqilr2stbxwaksnjc5vhtyaz9bh.png" alt="Logs"/>
+
+</div>
+
+> - Ability to view every step of the test scenario
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/24s5bu7zhxk9hw3d859t0zji3fun3eqsjh3l2qeh494sf432qtn4qqf3o8e6agay.png" alt="Logs"/>
+
+</div>
+
+> - Detailed display using 'Comparison' functionality
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/ro7ni21jotlooehf814tj57kdu4w4j5fvupjog4un2lke49zwdd3n2nn6017nmio.png" alt="Logs"/>
+
+</div>
+
+> - Ability to view all the screenshots of each WEB step
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/q5pccrwnu61cxnbzijrmiiu4nooncnrjkl8l273y4qjx9i83rppwtfedvqj7t7yf.png" alt="Logs"/>
+
+</div>
+
+> - Full stackTrace
+
+<div align="center">
+
+<img src="https://uploads.developerhub.io/prod/N9E3/th5lis5znkt2pgu327sgbsu1c6dzqi4pwtcw3pw6a1te4ljkwz2ljb9aq4h6j7gp.png" alt="Logs"/>
+
+</div>
+
+</details>
+
+</details>
