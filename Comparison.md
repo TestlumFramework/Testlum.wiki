@@ -59,8 +59,7 @@ Having the structure `expected_1.json`, `actual_1.json` - the number is put, dep
 > }
 > ```
 
-[//]: # (TODO: add link to condition)
-> Also, we can set condition for our expected value. For instance:
+> Also, we can set [condition](./Conditions) for our expected value. For instance:
 
 |      **Condition**      |                    **Description**                     |
 |:-----------------------:|:------------------------------------------------------:|

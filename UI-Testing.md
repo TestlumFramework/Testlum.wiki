@@ -9,13 +9,10 @@ This page explains how to set up and use Testlum for `Web UI Testing`, `Mobile B
 - [Mobile Browser Commands and Run Setup](#-mobile-browser-commands-and-run-setup)
 - [Native App Commands and Run Setup](#-native-app-commands-and-run-setup)
 
-[//]: # (TODO: add services etc.)
-
 ## 🧭 [Locators Collection](./Locators)
 
 Locators are essential for interacting with elements in web, mobile browser, and native apps.  
 This section explains how to collect locators manually, use auto-detection tools, and provides best practices to create stable, reliable tests.
-
 
 ## 🖥️ [Web Commands](./Web-Commands)
 

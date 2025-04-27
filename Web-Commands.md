@@ -43,7 +43,26 @@ Testlum web commands are grouped into the following functional areas:
 
 </details>
 
-[//]: # (todo: add web command)
+> # 🌐 Base Command for Web Interaction
+> 
+> The `<web>` tag serves as the main interpreter for interacting with the user interface. It encompasses a set of commands, including navigation, waiting, and actions like clicking. The `<web>` tag organizes these commands into a single structure, allowing you to control browser behavior.
+> 
+> ### 📋 Example Usage
+> 
+> ```xml
+> <web comment="Start web scripts">
+>   
+>     <navigate command="to" comment="Go to base page" path="/shop/"/>
+> 
+>     <wait comment="Wait for visualizing a click" time="2" unit="seconds"/>
+> 
+>     <click comment="Click on the 'Shopizer' website link which opens in a new window" locator="shopizer.webSiteShopizer"/>
+>   
+> </web>
+> ```
+> 
+> ✅ **Tip:**  
+> The `<web>` tag allows you to bundle multiple actions into a single sequence for easy navigation and interaction with a webpage.
 
 <details>
 <summary>Interaction Commands</summary>
@@ -560,6 +579,7 @@ The `switchToFrame` command allows you to switch the context to an iframe, eithe
 > When working with multiple iframes, using `index` is useful if you don’t have a unique locator for the frame. Be mindful of the frame order, starting from index `0`.
 
 </details>
+</details>
 
 <details>
 <summary>Assertions and Validation Commands</summary>
@@ -719,6 +739,169 @@ The `image` command captures a screenshot and compares it to an expected image, 
 > - Ensure consistent screen dimensions when comparing full-page screenshots, as different device sizes can cause mismatches.
 
 </details>
+
+</details>
+
+<details>
+<summary>Utilities and Enhancements</summary>
+
+# ⚙️ Utilities and Enhancements Commands
+
+This section describes commands that provide additional functionalities, such as running custom JavaScript, waiting for elements, and repeating actions.
+
+<details>
+<summary>javascript</summary>
+
+## 💻 `javascript`
+
+The `javascript` command allows you to execute custom JavaScript code within the test scenario.
+
+### 📋 Parameters
+
+| **Parameter** |      **Type**      | **Required** | **Default** |                            **Description**                            |
+|:-------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |      -      |               Description of the JavaScript execution.                |
+|    `file`     |       String       |      ✅       |      -      | Path to the file in `data` containing JavaScript commands to execute. |
+|  `condition`  | Boolean Expression |      ❌       |      -      |         Condition to decide if this step should be executed.          |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      |        Maximum allowed execution time; step fails if exceeded.        |
+
+### 🧪 Example Usage
+
+> ```xml
+> <javascript comment="Your comment"
+>             file="function.js"/>
+> ```
+
+- The `file` parameter points to a `.js` file somewhere in `data` folder with the JavaScript code to execute.
+
+> ✅ **Tip:**
+> - This command is useful for running custom scripts during your tests (e.g., changing a page's state, interacting with a JS library, or performing calculations).
+
+</details>
+
+<details>
+<summary>wait</summary>
+
+## ⏳ `wait`
+
+The `wait` command pauses the execution of the scenario for a specified time, allowing certain actions or elements to load before continuing.
+
+### 📋 Parameters
+
+| **Parameter** |      **Type**      | **Required** | **Default** |                     **Description**                     |
+|:-------------:|:------------------:|:------------:|:-----------:|:-------------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |      -      |             Description of the wait action.             |
+|    `time`     |      Integer       |      ✅       |      -      |  The time to wait, in either seconds or milliseconds.   |
+|  `clickable`  |       String       |      ❌       |      -      |       Wait until a specific element is clickable.       |
+|   `locator`   |       String       |      ❌       |      -      |           Locator of the element to wait for.           |
+|   `visible`   |       String       |      ❌       |      -      |     Wait until a specific element becomes visible.      |
+|    `unit`     |       String       |      ❌       |  `seconds`  |   Time unit for `time`: `seconds` or `milliseconds`.    |
+|  `condition`  | Boolean Expression |      ❌       |      -      |  Condition to decide if this step should be executed.   |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Maximum allowed execution time; step fails if exceeded. |
+
+### 🧪 Example Usage
+
+#### Wait for an Element to Become Clickable
+
+> ```xml
+> <wait comment="Wait for 10 seconds or less until element becomes clickable" time="10" threshold="1000">
+>     <clickable comment="Wait for 10 or less seconds until element becomes clickable" locator="login.signIn"/>
+> </wait>
+> ```
+
+#### Wait for a Specific Time
+
+> ```xml
+> <wait comment="Wait 1 second" time="1000" unit="millis"/>
+> ```
+
+#### Wait for an Element to Become Visible
+
+> ```xml
+> <wait comment="Wait 10 seconds" time="10000" unit="millis" threshold="500">
+>     <visible comment="Wait for 10 or less seconds until element becomes visible" locator="login.mail"/>
+> </wait>
+> ```
+
+> ✅ **Tip:**  
+> Use `threshold` to limit the execution time, ensuring the test fails if the element is not found or the action does not complete within the allowed time.
+
+</details>
+
+<details>
+<summary>repeat</summary>
+
+## 🔄 `repeat`
+
+The `repeat` command allows you to repeat any action or sequence of commands multiple times. It is useful for actions that need to be executed a specific number of times or for running actions with different variations.
+
+### 📋 Parameters
+
+| **Parameter** |      **Type**      | **Required** | **Default** |                              **Description**                               |
+|:-------------:|:------------------:|:------------:|:-----------:|:--------------------------------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |      -      |                     Description of the repeat action.                      |
+|    `times`    |      Integer       |      ❌       |      -      |    The number of times to repeat the action (not used with variations).    |
+| `variations`  |       String       |      ❌       |      -      | Path to the variations file to run different data (not used with `times`). |
+|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to decide if this step should be executed.            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      |          Maximum allowed execution time; step fails if exceeded.           |
+
+
+### 🧪 Example Usage: Repeat Actions with Variations
+
+> ```xml
+> <web comment="Start web scripts">
+>     <repeat comment="Check the ability to run variations in repeat" variations="variations_2.csv">
+>         <click comment="Click on drop-down field" locator="uiElements.dropDownField"/>
+>         <click comment="Click on first option" locator="uiElements.firstOptions"/>
+>         <wait comment="Wait for 1 second" time="1"/>
+>     </repeat>
+> </web>
+> ```
+
+- The `variations` parameter allows you to specify a file (like a CSV) that contains data for running the same actions with different inputs.
+
+### 🧪 Example Usage: Repeat a Set Number of Times
+
+> ```xml
+> <repeat comment="Repeat click and wait actions 5 times" times="5">
+>     <click comment="Click on drop-down" locator="uiElements.dropDownField"/>
+>     <wait comment="Wait for 2 seconds" time="2"/>
+> </repeat>
+> ```
+
+- The `times` parameter sets how many times the actions inside `<repeat>` should be executed.
+
+✅ **Tip:**
+- Use `variations` to automate testing with different data sets.
+- Use `times` to repeat actions multiple times (e.g., for load testing or reliability checks).
+
+</details>
+
+<details>
+<summary>include</summary>
+
+## ➕ `include`
+
+The `include` command allows you to run one scenario inside another, making it easy to bundle multiple scenarios together for reusable actions or tests.
+
+### 📋 Parameters
+
+| **Parameter** | **Type** | **Required** | **Default** |              **Description**              |
+|:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------:|
+|   `comment`   |  String  |      ✅       |      -      |   Description of the included scenario.   |
+|  `scenario`   |  String  |      ✅       |      -      | Path to the scenario you want to include. |
+
+### 🧪 Example Usage
+
+> ```xml
+> <include comment="Add scenario for login to the system"
+>          scenario="/nameOfScenarioFolderWithSlash"/>
+> ```
+
+- The `scenario` parameter specifies the path to the scenario from the `scenarios` folder that you want to include.
+
+> ✅ **Tip:**  
+> Use the `include` command to create modular and reusable tests. This allows for easy maintenance of larger test suites by grouping common functionality into separate scenarios.
 
 </details>
 

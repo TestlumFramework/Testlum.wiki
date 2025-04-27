@@ -65,7 +65,7 @@ Defines settings for testing supported services such as:
 - API
 - WebSockets
 
-> Detailed guide for integrations configuration setup can be found [here](./Integrations-Configuration).
+> Detailed guide for integrations configuration setup can be found [here](Integrations-Configuration).
 
 ## ✅ Best Practices
 * Use consistent naming for environment folders.

@@ -5,7 +5,7 @@ Here you will find detailed documentation to help you work with the different ar
 
 ## 📚 Topics
 
-[//]: # (TODO: don't forget about shell command)
+[//]: # (TODO: don't forget about shell command and services)
 > - [Testlum Scenario](./Testlum-Scenario) - Learn how to design, structure, and execute Testlum Scenarios effectively.
 > - [General Commands](./General-Commands) - Core commands used across all platforms and services.
 > - [Web Testing](./UI-Testing) - Learn more about `locators` collecting. Explore guides for `Web`, `Mobile Browser` and `Native` testing with Testlum.
