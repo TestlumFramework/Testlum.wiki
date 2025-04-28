@@ -75,7 +75,7 @@
 > - Make sure you have a physical mobile device connected to your computer with USB debugging enabled, or you have an emulator/simulator set up and running.
 
 > 4. **Open Appium Inspector:**
-> - Install and open [Appium Inspector](https://github.com/appium/appium-inspector/releases)
+> - Install and open [Appium Inspector](https://github.com/appium/appium-inspector/releases).
 
 > 5. **Configure Appium Inspector**
 > 

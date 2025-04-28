@@ -69,7 +69,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ### 🔁 parallelExecution
 
-> It is a command for enabling or disabling parallel execution of test scenarios
+> It is a command for enabling or disabling parallel execution of test scenarios.
 > ```xml
 > <parallelExecution>true/false</parallelExecution>
 > ```
@@ -150,7 +150,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ### 📊 report
 
-> Allows You to configure local and server reporting
+> Allows you to configure local and server reporting.
 > ```xml
 > <report>
 >   <extentReports projectName="mega-test-app" onlyFailedScenarios="false">
@@ -162,7 +162,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 >   </extentReports>
 > </report>
 > ```
-> Report settings and their necessity are described in detail [here](./Reports-Logs). Don't forget to read
+> Report settings and their necessity are described in detail [here](./Reports-Logs). Don't forget to read.
 
 ### environments
 
@@ -180,10 +180,10 @@ The default set of basic commands for configuration ```global-config.xml```:
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |    folder     |  String  |     true     |      -      |                                  Is to specify folder name with integration.xml and ui.xml files for specific environment.                                  |
 |    enabled    | Boolean  |     true     |    false    |                                                     Is used to enable or disable specific environment.                                                      |
-|    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because the same environment. |
+|    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because of the same environment. |
 
 ### Vault
-> It is a command, for interaction with the Volt service, and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
+> It is a command for interaction with the Volt service and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
 > ```xml
 > <vault>
 >     <host>HOST</host>
@@ -192,4 +192,4 @@ The default set of basic commands for configuration ```global-config.xml```:
 >     <token>TOKEN</token>
 > </vault>
 > ```
-> Vault usage and configuration along with system env variable described in details [here](./Vault-And-Environment-Variables) 
+> Vault usage and configuration along with system env variable described in details is [here](./Vault-And-Environment-Variables). 

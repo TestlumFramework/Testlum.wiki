@@ -15,7 +15,7 @@
 > ```
 
 > 4. Set up your locators by creating a [locators page](./Locators) file inside the `pages` folder and adding the necessary locators.
-> Locators collecting in native apps described [here](./Locators-Collecting-in-Native-Applications.md)
+> Locators collecting in native apps described [here](./Locators-Collecting-in-Native-Applications.md).
 
 > 5. Structure your `scenario.xml` as follows:
 > ```xml

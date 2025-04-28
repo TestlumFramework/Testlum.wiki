@@ -73,13 +73,13 @@ To create locators for the locator field you need:
 
 | **Element**   | **Type** | **Required** | **Default** | **Description**                                 |
 |---------------|----------|--------------|-------------|-------------------------------------------------|
-| `name`        | String   | true         | -           | Name of the test or scenario (e.g., "Sign In"). |
-| `url`         | String   | true         | -           | URL where the scenario starts.                  |
-| `description` | String   | false        | -           | Description of the test's purpose.              |
+| `name`        | String   | true         | -           | Name of the test or scenario (e.g., "Sign In") |
+| `url`         | String   | true         | -           | URL where the scenario starts                  |
+| `description` | String   | false        | -           | Description of the test's purpose             |
 
 ## 🧩 Optional `include`
 
-> After including `component` to locator's `page` You can access included locator by:
+> After including `component` to locator's `page` you can access included locator by:
 > ```
 > locator="pageFileName.locatorIdFromComponentFile"
 > ```
@@ -90,18 +90,18 @@ To create locators for the locator field you need:
 
 | **Attribute** | **Type** | **Required** | **Default** | **Description**                                                                                |
 |---------------|----------|--------------|-------------|------------------------------------------------------------------------------------------------|
-| `component`   | String   | true         | -           | Path to the component XML file to be included (e.g., reusable blocks like headers or footers). |
+| `component`   | String   | true         | -           | Path to the component XML file to be included (e.g., reusable blocks like headers or footers) |
 
 ## 📌 `locators` and `locator`
 
 | **Attribute / Element** | **Type** | **Required** | **Default** | **Description**                                       |
 |-------------------------|----------|--------------|-------------|-------------------------------------------------------|
-| `locatorId` (attribute) | String   | true         | -           | Unique identifier to reference the locator.           |
-| `xpath`                 | String   | false        | -           | XPath expression used to find the element in the DOM. |
-| `id`                    | String   | false        | -           | HTML `id` attribute of the element.                   |
-| `className`             | String   | false        | -           | HTML class name used to locate the element.           |
-| `cssSelector`           | String   | false        | -           | CSS selector to identify the element.                 |
-| `text`                  | String   | false        | -           | Text inside the element for matching or validation.   |
+| `locatorId` (attribute) | String   | true         | -           | Unique identifier to reference the locator           |
+| `xpath`                 | String   | false        | -           | XPath expression used to find the element in the DOM |
+| `id`                    | String   | false        | -           | HTML `id` attribute of the element                   |
+| `className`             | String   | false        | -           | HTML class name used to locate the element           |
+| `cssSelector`           | String   | false        | -           | CSS selector to identify the element                 |
+| `text`                  | String   | false        | -           | Text inside the element for matching or validation   |
 
 > Now you can use your locator `loginPage.email` for any command you need, and for any test.
 > ```xml
