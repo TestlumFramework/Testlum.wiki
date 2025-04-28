@@ -162,7 +162,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 >   </extentReports>
 > </report>
 > ```
-> Report settings and their necessity are described in detail [here](./Reports-Logs). Don't forget to read
+> Report settings and their necessity are described in detail [here](./Reports-Logs). Don't forget to read.
 
 ### environments
 
@@ -183,7 +183,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 |    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because the same environment. |
 
 ### Vault
-> It is a command, for interaction with the Volt service, and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
+> It is a command for interaction with the Volt service and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
 > ```xml
 > <vault>
 >     <host>HOST</host>
