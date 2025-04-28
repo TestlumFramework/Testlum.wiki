@@ -78,7 +78,7 @@ Usually it takes up to 2 weeks to setup, configure Testlum. The time frame for s
 
 In the RESOURCES folder structure, there is a "Scenarios" folder, which contains all the scenarios for the project. With the help of the subfolder structure of this folder, you can sort all the scenarios, or alternative, negative flows for each scenario in a convenient order and in convenient groups and subgroups.
 
-From data set perspective, we have a variation file. So with the help of variation, you can simply enter another set of the data into the same script and this data will be injected dynamically. so you don't need to copy paste the same scenario always. You can simply use the CSV file and base it on CSV file.
+From a data set perspective, we use a variation file. With the help of variations, you can dynamically inject a different set of data into the same script. This eliminates the need to repeatedly copy and paste the same scenario. Instead, you can simply use a CSV file as a basis for different data inputs.
 
 > Does Testlum has a scheduler?
 
