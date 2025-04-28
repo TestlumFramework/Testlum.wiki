@@ -95,7 +95,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                                                   **Description**                                                    |
 |:-------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias for the specific API. You can come up with your alias for your test scenarios to choose what API to use |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias for the specific API. You can come up with your alias for your test scenarios to choose what API to use |
 |      url      |  String  |     true     |      -      |                                               URL for the specific API                                               |
 
 #### `auth`
@@ -114,7 +114,7 @@
 |    **Attribute**    |         **Type**         |           **Required**           | **Default** |                                                         **Description**                                                         |
 |:-------------------:|:------------------------:|:--------------------------------:|:-----------:|:-------------------------------------------------------------------------------------------------------------------------------:|
 |    authStrategy     | basic/default/custom/jwt |               true               |   default   |                                              You can choose desired auth strategy                                               |
-|     autoLogout      |         Boolean          |              false               |    true     |                                    when selected, Testlum will log out after test execution                                     |
+|     autoLogout      |         Boolean          |              false               |    true     |                                    When selected, Testlum will log out after test execution                                     |
 | authCustomClassName |          String          | only if with custom authStrategy |      -      | Attribute for custom auth strategy. We can create custom processing of authentication for your API or you can do it by yourself |
 |      tokenName      |          String          |    only with jwt authStrategy    |    token    |                                    JPath to grab accessToken from response of login endpoint                                    |
 
@@ -138,9 +138,9 @@
 
 | **Attribute** |    **Type**    | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|     alias     |     String     |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|     alias     |     String     |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |      url      |     String     |     true     |      -      |                         URL for Websocket API                          |
-|   protocol    | standart/stomp |     true     |      -      |                  choice of protocol for Websocket API                  |
+|   protocol    | standart/stomp |     true     |      -      |                  Choice of protocol for Websocket API                  |
 
 </details>
 
@@ -166,12 +166,12 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                              **Description**                              |
 |:-------------:|:--------:|:------------:|:-----------:|:-------------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   |  unique alias, that you can come up with and use in your test scenarios   |
+|     alias     |  String  |     true     |   DEFAULT   |  Unique alias, that you can come up with and use in your test scenarios   |
 |   truncate    | Boolean  |     true     |    false    |         Whether data will be cleared before each test run or not          |
 |  jdbcDriver   |  String  |     true     |      -      | JDBC Driver URL for perform connection and query execution inside Testlum |
 |   username    |  String  |     true     |      -      |                       Username for connection to DB                       |
 |   password    |  String  |     true     |      -      |                       Password for connection to DB                       |
-| connectionUrl |  String  |     true     |      -      |             connection URL to DB. With host, port and db name             |
+| connectionUrl |  String  |     true     |      -      |             Connection URL to DB. With host, port and db name             |
 
 </details>
 
@@ -198,7 +198,7 @@
 
 |  **Attribute**  | **Type** | **Required** | **Default** |                                     **Description**                                      |
 |:---------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
-|      alias      |  String  |     true     |   DEFAULT   |          unique alias, that you can come up with and use in your test scenarios          |
+|      alias      |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
 |    truncate     | Boolean  |     true     |    false    |                 Whether data will be cleared before each test run or not                 |
 |     region      |  String  |     true     |      -      |          AWS region where your DynamoDB instance is hosted (e.g., `us-east-1`).          |
 |    endpoint     |  String  |     true     |      -      | Custom endpoint URL for DynamoDB (useful for local setups like `http://localhost:8000`). |
@@ -236,7 +236,7 @@
 
 |   **Attribute**   | **Type** | **Required** | **Default** |                             **Description**                             |
 |:-----------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------:|
-|       alias       |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios  |
+|       alias       |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |     truncate      | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
 |       host        |  String  |     true     |      -      | Hostname or IP address of the Elasticsearch server (e.g., `localhost`). |
 |       port        | Integer  |     true     |      -      |                 Port on which Elasticsearch is running.                 |
@@ -276,7 +276,7 @@
 
 |   **Attribute**   | **Type** | **Required** | **Default** |                                                      **Description**                                                       |
 |:-----------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------------------:|
-|       alias       |  String  |     true     |   DEFAULT   |                           unique alias, that you can come up with and use in your test scenarios                           |
+|       alias       |  String  |     true     |   DEFAULT   |                           Unique alias, that you can come up with and use in your test scenarios                           |
 |     truncate      | Boolean  |     true     |    false    |                                  Whether data will be cleared before each test run or not                                  |
 | bootstrapAddress  |  String  |     true     |      -      |            Comma-separated list of Kafka brokers (e.g., `localhost:9092`) for establishing initial connection.             |
 |  autoOffsetReset  |  String  |    false     |      -      | Defines behavior when there is no initial offset or if the current offset doesn't exist. Typically `earliest` or `latest`. |
@@ -311,7 +311,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                             **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios  |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |   truncate    | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
 |   database    |  String  |     true     |      -      |               Name of the MongoDB database to connect to.               |
 |     host      |  String  |     true     |      -      |    Host address where MongoDB server is running (e.g., `localhost`).    |
@@ -355,7 +355,7 @@
 
 |       **Attribute**        | **Type** | **Required** | **Default** |                                   **Description**                                   |
 |:--------------------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------:|
-|           alias            |  String  |     true     |   DEFAULT   |       unique alias, that you can come up with and use in your test scenarios        |
+|           alias            |  String  |     true     |   DEFAULT   |       Unique alias, that you can come up with and use in your test scenarios        |
 |          truncate          | Boolean  |     true     |    false    |              Whether data will be cleared before each test run or not               |
 |         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the MySQL JDBC driver class.                 |
 |          username          |  String  |     true     |      -      |                   Username for connecting to the MySQL database.                    |
@@ -408,7 +408,7 @@
 
 |       **Attribute**        | **Type** | **Required** | **Default** |                                         **Description**                                          |
 |:--------------------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------------------------------:|
-|           alias            |  String  |     true     |   DEFAULT   |              unique alias, that you can come up with and use in your test scenarios              |
+|           alias            |  String  |     true     |   DEFAULT   |              Unique alias, that you can come up with and use in your test scenarios              |
 |          truncate          | Boolean  |     true     |    false    |                     Whether data will be cleared before each test run or not                     |
 |         jdbcDriver         |  String  |     true     |      -      |                      Fully qualified name of the Oracle JDBC driver class.                       |
 |          username          |  String  |     true     |      -      |                         Username for connecting to the Oracle database.                          |
@@ -461,7 +461,7 @@
 
 |       **Attribute**        | **Type** | **Required** | **Default** |                                     **Description**                                      |
 |:--------------------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
-|           alias            |  String  |     true     |   DEFAULT   |          unique alias, that you can come up with and use in your test scenarios          |
+|           alias            |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
 |          truncate          | Boolean  |     true     |    false    |                 Whether data will be cleared before each test run or not                 |
 |         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the PostgreSQL JDBC driver class.                 |
 |          username          |  String  |     true     |      -      |                   Username for connecting to the PostgreSQL database.                    |
@@ -505,7 +505,7 @@
 
 | **Attribute**  | **Type** | **Required** | **Default** |                             **Description**                              |
 |:--------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------:|
-|     alias      |  String  |     true     |   DEFAULT   |  unique alias, that you can come up with and use in your test scenarios  |
+|     alias      |  String  |     true     |   DEFAULT   |  Unique alias, that you can come up with and use in your test scenarios  |
 |    truncate    | Boolean  |     true     |    false    |         Whether data will be cleared before each test run or not         |
 |      host      |  String  |     true     |      -      |                      RabbitMQ server host address.                       |
 |      port      | Integer  |     true     |      -      |         Port number for AMQP protocol (default is usually 5672).         |
@@ -537,7 +537,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |   truncate    | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not        |
 |     host      |  String  |     true     |      -      |                       Redis server host address.                       |
 |     port      | Integer  |     true     |      -      |        Port number for Redis server (default is usually 6379).         |
@@ -566,7 +566,7 @@
 
 |  **Attribute**  | **Type** | **Required** | **Default** |                                 **Description**                                 |
 |:---------------:|:--------:|:------------:|:-----------:|:-------------------------------------------------------------------------------:|
-|      alias      |  String  |     true     |   DEFAULT   |     unique alias, that you can come up with and use in your test scenarios      |
+|      alias      |  String  |     true     |   DEFAULT   |     Unique alias, that you can come up with and use in your test scenarios      |
 |    truncate     | Boolean  |     true     |    false    |            Whether data will be cleared before each test run or not             |
 |     region      |  String  |     true     |      -      |             AWS region where your S3 bucket or endpoint is located.             |
 |    endpoint     |  String  |     true     |      -      | Custom S3 service endpoint URL (useful for local testing like with LocalStack). |
@@ -594,7 +594,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |    apiKey     |  String  |     true     |      -      |     API key used to authenticate with the SendGrid email service.      |
 
 </details>
@@ -621,7 +621,7 @@
 
 |  **Attribute**  | **Type** | **Required** | **Default** |                                    **Description**                                     |
 |:---------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------:|
-|      alias      |  String  |     true     |   DEFAULT   |         unique alias, that you can come up with and use in your test scenarios         |
+|      alias      |  String  |     true     |   DEFAULT   |         Unique alias, that you can come up with and use in your test scenarios         |
 |     region      |  String  |     true     |      -      |                        AWS region where SES service is located.                        |
 |    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SES (useful for local testing like with LocalStack). |
 |   accessKeyId   |  String  |     true     |      -      |                         AWS Access Key ID for authentication.                          |
@@ -651,7 +651,7 @@
 
 |  **Attribute**  | **Type** | **Required** | **Default** |                                    **Description**                                     |
 |:---------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------:|
-|      alias      |  String  |     true     |   DEFAULT   |         unique alias, that you can come up with and use in your test scenarios         |
+|      alias      |  String  |     true     |   DEFAULT   |         Unique alias, that you can come up with and use in your test scenarios         |
 |    truncate     | Boolean  |     true     |    false    |                Whether data will be cleared before each test run or not                |
 |     region      |  String  |     true     |      -      |                      AWS region where the SQS service is located.                      |
 |    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SQS (useful for local testing like with LocalStack). |
@@ -677,7 +677,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |      url      |  String  |     true     |      -      |                      Base URL of the GraphQL API.                      |
 
 </details>
@@ -704,7 +704,7 @@
 
 |  **Attribute**  | **Type** | **Required** | **Default** |                                     **Description**                                      |
 |:---------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
-|      alias      |  String  |     true     |   DEFAULT   |          unique alias, that you can come up with and use in your test scenarios          |
+|      alias      |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
 |     region      |  String  |     true     |      -      |                   AWS region where the Lambda functions are deployed.                    |
 |    endpoint     |  String  |     true     |      -      | Custom endpoint URL for connecting to Lambda (useful for local testing like LocalStack). |
 |   accessKeyId   |  String  |     true     |      -      |                          AWS access key ID for authentication.                           |
@@ -736,7 +736,7 @@
 
 |   **Attribute**    | **Type** | **Required** | **Default** |                            **Description**                             |
 |:------------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|       alias        |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|       alias        |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |        host        |  String  |     true     |      -      |               SMTP server host (e.g., `smtp.gmail.com`).               |
 |        port        | Integer  |     true     |      -      |  Port for SMTP communication (usually 587 for secure communication).   |
 |      username      |  String  |     true     |      -      |               SMTP server username (your email address).               |
@@ -767,7 +767,7 @@
 
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | unique alias, that you can come up with and use in your test scenarios |
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |  accountSid   |  String  |     true     |      -      |              Twilio Account SID used for authentication.               |
 |   authToken   |  String  |     true     |      -      |               Twilio Auth Token used for authentication.               |
 | twilioNumber  |  String  |     true     |      -      |       Twilio phone number used for sending SMS or making calls.        |
