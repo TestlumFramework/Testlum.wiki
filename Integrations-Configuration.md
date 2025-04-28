@@ -241,7 +241,7 @@
 |       host        |  String  |     true     |      -      | Hostname or IP address of the Elasticsearch server (e.g., `localhost`) |
 |       port        | Integer  |     true     |      -      |                 Port on which Elasticsearch is running                 |
 |      scheme       |  String  |     true     |      -      |              Connection scheme (either `http` or `https`)              |
-| connectionTimeout | Integer  |    false     |      -      |        Timeout (in milliseconds) for establishing a connection.         |
+| connectionTimeout | Integer  |    false     |      -      |        Timeout (in milliseconds) for establishing a connection         |
 |   socketTimeout   | Integer  |    false     |      -      |  Timeout (in milliseconds) for waiting for data (socket read timeout)  |
 |      signer       | Boolean  |    false     |      -      | Whether AWS request signing is enabled (for AWS-hosted Elasticsearch)  |
 |    serviceName    |  String  |    false     |      -      |         AWS service name (typically `es`) if signer is enabled         |
