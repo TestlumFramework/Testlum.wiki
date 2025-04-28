@@ -314,8 +314,8 @@
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |   truncate    | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
 |   database    |  String  |     true     |      -      |               Name of the MongoDB database to connect to               |
-|     host      |  String  |     true     |      -      |    Host address where MongoDB server is running (e.g., `localhost`).    |
-|     port      | Integer  |     true     |      -      | Port on which MongoDB server is listening (default is usually `27017`). |
+|     host      |  String  |     true     |      -      |    Host address where MongoDB server is running (e.g., `localhost`)    |
+|     port      | Integer  |     true     |      -      | Port on which MongoDB server is listening (default is usually `27017`) |
 |   username    |  String  |     true     |      -      |           Username for authenticating the MongoDB connection           |
 |   password    |  String  |     true     |      -      |           Password for authenticating the MongoDB connection           |
 
@@ -360,13 +360,13 @@
 |         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the MySQL JDBC driver class                 |
 |          username          |  String  |     true     |      -      |                   Username for connecting to the MySQL database                    |
 |          password          |  String  |     true     |      -      |                   Password for connecting to the MySQL database                   |
-|       connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the MySQL database (includes host, port, and database name). |
+|       connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the MySQL database (includes host, port, and database name) |
 |           schema           |  String  |     true     |      -      |                    Database schema name to use after connection                    |
-|  hikari.connectionTimeout  | Integer  |    false     |      -      |       Maximum number of milliseconds to wait for a connection from the pool.        |
+|  hikari.connectionTimeout  | Integer  |    false     |      -      |       Maximum number of milliseconds to wait for a connection from the pool        |
 |     hikari.idleTimeout     | Integer  |    false     |      -      |                   Maximum idle time for connections in the pool                    |
 |     hikari.maxLifetime     | Integer  |    false     |      -      |                    Maximum lifetime of a connection in the pool                    |
 |   hikari.maximumPoolSize   | Integer  |    false     |      -      |                        Maximum size of the connection pool                         |
-|     hikari.minimumIdle     | Integer  |    false     |      -      |             Minimum number of idle connections maintained in the pool.              |
+|     hikari.minimumIdle     | Integer  |    false     |      -      |             Minimum number of idle connections maintained in the pool              |
 |  hikari.connectionInitSql  |  String  |    false     |      -      |                SQL query executed when a new connection is created                 |
 | hikari.connectionTestQuery |  String  |    false     |      -      |                  SQL query to validate connections from the pool                   |
 |      hikari.poolName       |  String  |    false     |      -      |                        Custom name for the connection pool                         |
