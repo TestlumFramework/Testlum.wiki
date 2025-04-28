@@ -115,7 +115,7 @@
 |:-------------------:|:------------------------:|:--------------------------------:|:-----------:|:-------------------------------------------------------------------------------------------------------------------------------:|
 |    authStrategy     | basic/default/custom/jwt |               true               |   default   |                                              You can choose desired auth strategy                                               |
 |     autoLogout      |         Boolean          |              false               |    true     |                                    when selected, Testlum will log out after test execution                                     |
-| authCustomClassName |          String          | only if with custom authStrategy |      -      | Attribute for custom auth strategy. We can create custom processing of authentication for Your API or You can do it by yourself |
+| authCustomClassName |          String          | only if with custom authStrategy |      -      | Attribute for custom auth strategy. We can create custom processing of authentication for your API or you can do it by yourself |
 |      tokenName      |          String          |    only with jwt authStrategy    |    token    |                                    JPath to grab accessToken from response of login endpoint                                    |
 
 </details>
