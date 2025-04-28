@@ -200,11 +200,11 @@
 |:---------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
 |      alias      |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
 |    truncate     | Boolean  |     true     |    false    |                 Whether data will be cleared before each test run or not                 |
-|     region      |  String  |     true     |      -      |          AWS region where your DynamoDB instance is hosted (e.g., `us-east-1`).          |
+|     region      |  String  |     true     |      -      |          AWS region where your DynamoDB instance is hosted (e.g., `us-east-1`)          |
 |    endpoint     |  String  |     true     |      -      | Custom endpoint URL for DynamoDB (useful for local setups like `http://localhost:8000`). |
-|   accessKeyId   |  String  |     true     |      -      |                        AWS Access Key ID used for authentication.                        |
-| secretAccessKey |  String  |     true     |      -      |                      AWS Secret Access Key used for authentication.                      |
-|  sessionToken   |  String  |    false     |      -      |                Optional AWS Session Token if using temporary credentials.                |
+|   accessKeyId   |  String  |     true     |      -      |                        AWS Access Key ID used for authentication                        |
+| secretAccessKey |  String  |     true     |      -      |                      AWS Secret Access Key used for authentication                     |
+|  sessionToken   |  String  |    false     |      -      |                Optional AWS Session Token if using temporary credentials                |
 
 </details>
 
@@ -238,16 +238,16 @@
 |:-----------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------:|
 |       alias       |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |     truncate      | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
-|       host        |  String  |     true     |      -      | Hostname or IP address of the Elasticsearch server (e.g., `localhost`). |
+|       host        |  String  |     true     |      -      | Hostname or IP address of the Elasticsearch server (e.g., `localhost`) |
 |       port        | Integer  |     true     |      -      |                 Port on which Elasticsearch is running.                 |
-|      scheme       |  String  |     true     |      -      |              Connection scheme (either `http` or `https`).              |
+|      scheme       |  String  |     true     |      -      |              Connection scheme (either `http` or `https`)              |
 | connectionTimeout | Integer  |    false     |      -      |        Timeout (in milliseconds) for establishing a connection.         |
-|   socketTimeout   | Integer  |    false     |      -      |  Timeout (in milliseconds) for waiting for data (socket read timeout).  |
-|      signer       | Boolean  |    false     |      -      | Whether AWS request signing is enabled (for AWS-hosted Elasticsearch).  |
-|    serviceName    |  String  |    false     |      -      |         AWS service name (typically `es`) if signer is enabled.         |
-|      region       |  String  |    false     |      -      |          AWS region (e.g., `us-east-1`) if signer is enabled.           |
-|     username      |  String  |    false     |      -      |                 Username for HTTP basic authentication.                 |
-|     password      |  String  |    false     |      -      |                 Password for HTTP basic authentication.                 |
+|   socketTimeout   | Integer  |    false     |      -      |  Timeout (in milliseconds) for waiting for data (socket read timeout)  |
+|      signer       | Boolean  |    false     |      -      | Whether AWS request signing is enabled (for AWS-hosted Elasticsearch)  |
+|    serviceName    |  String  |    false     |      -      |         AWS service name (typically `es`) if signer is enabled         |
+|      region       |  String  |    false     |      -      |          AWS region (e.g., `us-east-1`) if signer is enabled          |
+|     username      |  String  |    false     |      -      |                 Username for HTTP basic authentication                 |
+|     password      |  String  |    false     |      -      |                 Password for HTTP basic authentication                 |
 
 </details>
 
@@ -279,12 +279,12 @@
 |       alias       |  String  |     true     |   DEFAULT   |                           Unique alias, that you can come up with and use in your test scenarios                           |
 |     truncate      | Boolean  |     true     |    false    |                                  Whether data will be cleared before each test run or not                                  |
 | bootstrapAddress  |  String  |     true     |      -      |            Comma-separated list of Kafka brokers (e.g., `localhost:9092`) for establishing initial connection.             |
-|  autoOffsetReset  |  String  |    false     |      -      | Defines behavior when there is no initial offset or if the current offset doesn't exist. Typically `earliest` or `latest`. |
-|  maxPollRecords   | Integer  |    false     |      -      |                                Maximum number of records returned in a single poll request.                                |
-| maxPollIntervalMs | Integer  |    false     |      -      |                   Maximum delay (in milliseconds) between invocations of poll() when consuming messages.                   |
-|     clientId      |  String  |    false     |      -      |                   An ID string to pass to the server when making requests; used for logging and metrics.                   |
-|      groupId      |  String  |     true     |      -      |                                      ID of the consumer group this client belongs to.                                      |
-| autoCommitTimeout | Integer  |    false     |      -      |                                Timeout (in milliseconds) for auto-committing Kafka offsets.                                |
+|  autoOffsetReset  |  String  |    false     |      -      | Defines behavior when there is no initial offset or if the current offset doesn't exist. Typically `earliest` or `latest` |
+|  maxPollRecords   | Integer  |    false     |      -      |                                Maximum number of records returned in a single poll request                                |
+| maxPollIntervalMs | Integer  |    false     |      -      |                   Maximum delay (in milliseconds) between invocations of poll() when consuming messages                   |
+|     clientId      |  String  |    false     |      -      |                   An ID string to pass to the server when making requests; used for logging and metrics                   |
+|      groupId      |  String  |     true     |      -      |                                      ID of the consumer group this client belongs to                                      |
+| autoCommitTimeout | Integer  |    false     |      -      |                                Timeout (in milliseconds) for auto-committing Kafka offsets                                |
 
 </details>
 
@@ -313,11 +313,11 @@
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------:|
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |   truncate    | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
-|   database    |  String  |     true     |      -      |               Name of the MongoDB database to connect to.               |
+|   database    |  String  |     true     |      -      |               Name of the MongoDB database to connect to               |
 |     host      |  String  |     true     |      -      |    Host address where MongoDB server is running (e.g., `localhost`).    |
 |     port      | Integer  |     true     |      -      | Port on which MongoDB server is listening (default is usually `27017`). |
-|   username    |  String  |     true     |      -      |           Username for authenticating the MongoDB connection.           |
-|   password    |  String  |     true     |      -      |           Password for authenticating the MongoDB connection.           |
+|   username    |  String  |     true     |      -      |           Username for authenticating the MongoDB connection           |
+|   password    |  String  |     true     |      -      |           Password for authenticating the MongoDB connection           |
 
 </details>
 
@@ -357,20 +357,20 @@
 |:--------------------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------:|
 |           alias            |  String  |     true     |   DEFAULT   |       Unique alias, that you can come up with and use in your test scenarios        |
 |          truncate          | Boolean  |     true     |    false    |              Whether data will be cleared before each test run or not               |
-|         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the MySQL JDBC driver class.                 |
-|          username          |  String  |     true     |      -      |                   Username for connecting to the MySQL database.                    |
-|          password          |  String  |     true     |      -      |                   Password for connecting to the MySQL database.                    |
+|         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the MySQL JDBC driver class                 |
+|          username          |  String  |     true     |      -      |                   Username for connecting to the MySQL database                    |
+|          password          |  String  |     true     |      -      |                   Password for connecting to the MySQL database                   |
 |       connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the MySQL database (includes host, port, and database name). |
-|           schema           |  String  |     true     |      -      |                    Database schema name to use after connection.                    |
+|           schema           |  String  |     true     |      -      |                    Database schema name to use after connection                    |
 |  hikari.connectionTimeout  | Integer  |    false     |      -      |       Maximum number of milliseconds to wait for a connection from the pool.        |
-|     hikari.idleTimeout     | Integer  |    false     |      -      |                   Maximum idle time for connections in the pool.                    |
-|     hikari.maxLifetime     | Integer  |    false     |      -      |                    Maximum lifetime of a connection in the pool.                    |
-|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                        Maximum size of the connection pool.                         |
+|     hikari.idleTimeout     | Integer  |    false     |      -      |                   Maximum idle time for connections in the pool                    |
+|     hikari.maxLifetime     | Integer  |    false     |      -      |                    Maximum lifetime of a connection in the pool                    |
+|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                        Maximum size of the connection pool                         |
 |     hikari.minimumIdle     | Integer  |    false     |      -      |             Minimum number of idle connections maintained in the pool.              |
-|  hikari.connectionInitSql  |  String  |    false     |      -      |                SQL query executed when a new connection is created.                 |
-| hikari.connectionTestQuery |  String  |    false     |      -      |                  SQL query to validate connections from the pool.                   |
-|      hikari.poolName       |  String  |    false     |      -      |                        Custom name for the connection pool.                         |
-|     hikari.autoCommit      | Boolean  |    false     |      -      |               Whether to automatically commit database transactions.                |
+|  hikari.connectionInitSql  |  String  |    false     |      -      |                SQL query executed when a new connection is created                 |
+| hikari.connectionTestQuery |  String  |    false     |      -      |                  SQL query to validate connections from the pool                   |
+|      hikari.poolName       |  String  |    false     |      -      |                        Custom name for the connection pool                         |
+|     hikari.autoCommit      | Boolean  |    false     |      -      |               Whether to automatically commit database transactions                |
 
 </details>
 
@@ -410,20 +410,20 @@
 |:--------------------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------------------------------:|
 |           alias            |  String  |     true     |   DEFAULT   |              Unique alias, that you can come up with and use in your test scenarios              |
 |          truncate          | Boolean  |     true     |    false    |                     Whether data will be cleared before each test run or not                     |
-|         jdbcDriver         |  String  |     true     |      -      |                      Fully qualified name of the Oracle JDBC driver class.                       |
-|          username          |  String  |     true     |      -      |                         Username for connecting to the Oracle database.                          |
-|          password          |  String  |     true     |      -      |                         Password for connecting to the Oracle database.                          |
-|       connectionUrl        |  String  |     true     |      -      |     JDBC connection URL to the Oracle database (includes host, port, and service name/SID).      |
-|           schema           |  String  |     true     |      -      |                          Database schema name to use after connection.                           |
-|  hikari.connectionTimeout  | Integer  |    false     |      -      |              Maximum number of milliseconds to wait for a connection from the pool.              |
-|     hikari.idleTimeout     | Integer  |    false     |      -      |                          Maximum idle time for connections in the pool.                          |
-|     hikari.maxLifetime     | Integer  |    false     |      -      |                          Maximum lifetime of a connection in the pool.                           |
-|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                               Maximum size of the connection pool.                               |
-|     hikari.minimumIdle     | Integer  |    false     |      -      |                    Minimum number of idle connections maintained in the pool.                    |
-|  hikari.connectionInitSql  |  String  |    false     |      -      | SQL query executed when a new connection is created (for Oracle typically `SELECT 1 FROM dual`). |
-| hikari.connectionTestQuery |  String  |    false     |      -      |   SQL query to validate connections from the pool (for Oracle typically `SELECT 1 FROM dual`).   |
-|      hikari.poolName       |  String  |    false     |      -      |                               Custom name for the connection pool.                               |
-|     hikari.autoCommit      | Boolean  |    false     |      -      |                      Whether to automatically commit database transactions.                      |
+|         jdbcDriver         |  String  |     true     |      -      |                      Fully qualified name of the Oracle JDBC driver class                       |
+|          username          |  String  |     true     |      -      |                         Username for connecting to the Oracle database                          |
+|          password          |  String  |     true     |      -      |                         Password for connecting to the Oracle database                          |
+|       connectionUrl        |  String  |     true     |      -      |     JDBC connection URL to the Oracle database (includes host, port, and service name/SID)      |
+|           schema           |  String  |     true     |      -      |                          Database schema name to use after connection                           |
+|  hikari.connectionTimeout  | Integer  |    false     |      -      |              Maximum number of milliseconds to wait for a connection from the pool              |
+|     hikari.idleTimeout     | Integer  |    false     |      -      |                          Maximum idle time for connections in the pool                          |
+|     hikari.maxLifetime     | Integer  |    false     |      -      |                          Maximum lifetime of a connection in the pool                           |
+|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                               Maximum size of the connection pool                               |
+|     hikari.minimumIdle     | Integer  |    false     |      -      |                    Minimum number of idle connections maintained in the pool                    |
+|  hikari.connectionInitSql  |  String  |    false     |      -      | SQL query executed when a new connection is created (for Oracle typically `SELECT 1 FROM dual`) |
+| hikari.connectionTestQuery |  String  |    false     |      -      |   SQL query to validate connections from the pool (for Oracle typically `SELECT 1 FROM dual`)   |
+|      hikari.poolName       |  String  |    false     |      -      |                               Custom name for the connection pool                               |
+|     hikari.autoCommit      | Boolean  |    false     |      -      |                      Whether to automatically commit database transactions                      |
 
 </details>
 
@@ -463,20 +463,20 @@
 |:--------------------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
 |           alias            |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
 |          truncate          | Boolean  |     true     |    false    |                 Whether data will be cleared before each test run or not                 |
-|         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the PostgreSQL JDBC driver class.                 |
-|          username          |  String  |     true     |      -      |                   Username for connecting to the PostgreSQL database.                    |
-|          password          |  String  |     true     |      -      |                   Password for connecting to the PostgreSQL database.                    |
-|       connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the PostgreSQL database (includes host, port, and database name). |
-|           schema           |  String  |     true     |      -      |         Database schema name to use after connection (default usually `public`).         |
-|  hikari.connectionTimeout  | Integer  |    false     |      -      |          Maximum number of milliseconds to wait for a connection from the pool.          |
-|     hikari.idleTimeout     | Integer  |    false     |      -      |                      Maximum idle time for connections in the pool.                      |
-|     hikari.maxLifetime     | Integer  |    false     |      -      |                      Maximum lifetime of a connection in the pool.                       |
-|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                           Maximum size of the connection pool.                           |
-|     hikari.minimumIdle     | Integer  |    false     |      -      |                Minimum number of idle connections maintained in the pool.                |
-|  hikari.connectionInitSql  |  String  |    false     |      -      |         SQL query executed when a new connection is created (e.g., `SELECT 1`).          |
-| hikari.connectionTestQuery |  String  |    false     |      -      |           SQL query to validate connections from the pool (e.g., `SELECT 1`).            |
-|      hikari.poolName       |  String  |    false     |      -      |                           Custom name for the connection pool.                           |
-|     hikari.autoCommit      | Boolean  |    false     |      -      |                  Whether to automatically commit database transactions.                  |
+|         jdbcDriver         |  String  |     true     |      -      |                Fully qualified name of the PostgreSQL JDBC driver class                 |
+|          username          |  String  |     true     |      -      |                   Username for connecting to the PostgreSQL database                    |
+|          password          |  String  |     true     |      -      |                   Password for connecting to the PostgreSQL database                    |
+|       connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the PostgreSQL database (includes host, port, and database name) |
+|           schema           |  String  |     true     |      -      |         Database schema name to use after connection (default usually `public`)         |
+|  hikari.connectionTimeout  | Integer  |    false     |      -      |          Maximum number of milliseconds to wait for a connection from the pool          |
+|     hikari.idleTimeout     | Integer  |    false     |      -      |                      Maximum idle time for connections in the pool                      |
+|     hikari.maxLifetime     | Integer  |    false     |      -      |                      Maximum lifetime of a connection in the pool                       |
+|   hikari.maximumPoolSize   | Integer  |    false     |      -      |                           Maximum size of the connection pool                           |
+|     hikari.minimumIdle     | Integer  |    false     |      -      |                Minimum number of idle connections maintained in the pool                |
+|  hikari.connectionInitSql  |  String  |    false     |      -      |         SQL query executed when a new connection is created (e.g., `SELECT 1`)          |
+| hikari.connectionTestQuery |  String  |    false     |      -      |           SQL query to validate connections from the pool (e.g., `SELECT 1`)            |
+|      hikari.poolName       |  String  |    false     |      -      |                           Custom name for the connection pool                           |
+|     hikari.autoCommit      | Boolean  |    false     |      -      |                  Whether to automatically commit database transactions                  |
 
 </details>
 
@@ -507,13 +507,13 @@
 |:--------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------:|
 |     alias      |  String  |     true     |   DEFAULT   |  Unique alias, that you can come up with and use in your test scenarios  |
 |    truncate    | Boolean  |     true     |    false    |         Whether data will be cleared before each test run or not         |
-|      host      |  String  |     true     |      -      |                      RabbitMQ server host address.                       |
-|      port      | Integer  |     true     |      -      |         Port number for AMQP protocol (default is usually 5672).         |
-|    username    |  String  |     true     |      -      |                 Username to authenticate with RabbitMQ.                  |
-|    password    |  String  |     true     |      -      |                 Password to authenticate with RabbitMQ.                  |
-|    apiPort     | Integer  |    false     |      -      | Port number for RabbitMQ Management HTTP API (default is usually 15672). |
-|  virtualHost   |  String  |    false     |      -      |            Virtual host to connect to within RabbitMQ server.            |
-| enabledMetrics | Boolean  |    false     |    false    | Enable or disable collection of RabbitMQ metrics during test execution.  |
+|      host      |  String  |     true     |      -      |                      RabbitMQ server host address                       |
+|      port      | Integer  |     true     |      -      |         Port number for AMQP protocol (default is usually 5672)         |
+|    username    |  String  |     true     |      -      |                 Username to authenticate with RabbitMQ                  |
+|    password    |  String  |     true     |      -      |                 Password to authenticate with RabbitMQ                  |
+|    apiPort     | Integer  |    false     |      -      | Port number for RabbitMQ Management HTTP API (default is usually 15672) |
+|  virtualHost   |  String  |    false     |      -      |            Virtual host to connect to within RabbitMQ server            |
+| enabledMetrics | Boolean  |    false     |    false    | Enable or disable collection of RabbitMQ metrics during test execution  |
 
 </details>
 
@@ -539,8 +539,8 @@
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
 |   truncate    | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not        |
-|     host      |  String  |     true     |      -      |                       Redis server host address.                       |
-|     port      | Integer  |     true     |      -      |        Port number for Redis server (default is usually 6379).         |
+|     host      |  String  |     true     |      -      |                       Redis server host address                       |
+|     port      | Integer  |     true     |      -      |        Port number for Redis server (default is usually 6379)         |
 
 </details>
 
@@ -568,10 +568,10 @@
 |:---------------:|:--------:|:------------:|:-----------:|:-------------------------------------------------------------------------------:|
 |      alias      |  String  |     true     |   DEFAULT   |     Unique alias, that you can come up with and use in your test scenarios      |
 |    truncate     | Boolean  |     true     |    false    |            Whether data will be cleared before each test run or not             |
-|     region      |  String  |     true     |      -      |             AWS region where your S3 bucket or endpoint is located.             |
-|    endpoint     |  String  |     true     |      -      | Custom S3 service endpoint URL (useful for local testing like with LocalStack). |
-|   accessKeyId   |  String  |     true     |      -      |              Access key ID for authenticating with the S3 service.              |
-| secretAccessKey |  String  |     true     |      -      |            Secret access key for authenticating with the S3 service.            |
+|     region      |  String  |     true     |      -      |             AWS region where your S3 bucket or endpoint is located             |
+|    endpoint     |  String  |     true     |      -      | Custom S3 service endpoint URL (useful for local testing like with LocalStack) |
+|   accessKeyId   |  String  |     true     |      -      |              Access key ID for authenticating with the S3 service              |
+| secretAccessKey |  String  |     true     |      -      |            Secret access key for authenticating with the S3 service            |
 
 </details>
 
@@ -595,7 +595,7 @@
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
-|    apiKey     |  String  |     true     |      -      |     API key used to authenticate with the SendGrid email service.      |
+|    apiKey     |  String  |     true     |      -      |     API key used to authenticate with the SendGrid email service      |
 
 </details>
 
@@ -622,10 +622,10 @@
 |  **Attribute**  | **Type** | **Required** | **Default** |                                    **Description**                                     |
 |:---------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------:|
 |      alias      |  String  |     true     |   DEFAULT   |         Unique alias, that you can come up with and use in your test scenarios         |
-|     region      |  String  |     true     |      -      |                        AWS region where SES service is located.                        |
-|    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SES (useful for local testing like with LocalStack). |
-|   accessKeyId   |  String  |     true     |      -      |                         AWS Access Key ID for authentication.                          |
-| secretAccessKey |  String  |     true     |      -      |                       AWS Secret Access Key for authentication.                        |
+|     region      |  String  |     true     |      -      |                        AWS region where SES service is located                        |
+|    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SES (useful for local testing like with LocalStack) |
+|   accessKeyId   |  String  |     true     |      -      |                         AWS Access Key ID for authentication                          |
+| secretAccessKey |  String  |     true     |      -      |                       AWS Secret Access Key for authentication                        |
 
 </details>
 
@@ -653,10 +653,10 @@
 |:---------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------:|
 |      alias      |  String  |     true     |   DEFAULT   |         Unique alias, that you can come up with and use in your test scenarios         |
 |    truncate     | Boolean  |     true     |    false    |                Whether data will be cleared before each test run or not                |
-|     region      |  String  |     true     |      -      |                      AWS region where the SQS service is located.                      |
-|    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SQS (useful for local testing like with LocalStack). |
-|   accessKeyId   |  String  |     true     |      -      |                         AWS Access Key ID for authentication.                          |
-| secretAccessKey |  String  |     true     |      -      |                       AWS Secret Access Key for authentication.                        |
+|     region      |  String  |     true     |      -      |                      AWS region where the SQS service is located                      |
+|    endpoint     |  String  |    false     |      -      | Custom endpoint for connecting to SQS (useful for local testing like with LocalStack) |
+|   accessKeyId   |  String  |     true     |      -      |                         AWS Access Key ID for authentication                          |
+| secretAccessKey |  String  |     true     |      -      |                       AWS Secret Access Key for authentication                        |
 
 </details>
 
@@ -678,7 +678,7 @@
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
-|      url      |  String  |     true     |      -      |                      Base URL of the GraphQL API.                      |
+|      url      |  String  |     true     |      -      |                      Base URL of the GraphQL API                      |
 
 </details>
 
@@ -705,10 +705,10 @@
 |  **Attribute**  | **Type** | **Required** | **Default** |                                     **Description**                                      |
 |:---------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------:|
 |      alias      |  String  |     true     |   DEFAULT   |          Unique alias, that you can come up with and use in your test scenarios          |
-|     region      |  String  |     true     |      -      |                   AWS region where the Lambda functions are deployed.                    |
-|    endpoint     |  String  |     true     |      -      | Custom endpoint URL for connecting to Lambda (useful for local testing like LocalStack). |
-|   accessKeyId   |  String  |     true     |      -      |                          AWS access key ID for authentication.                           |
-| secretAccessKey |  String  |     true     |      -      |                        AWS secret access key for authentication.                         |
+|     region      |  String  |     true     |      -      |                   AWS region where the Lambda functions are deployed                    |
+|    endpoint     |  String  |     true     |      -      | Custom endpoint URL for connecting to Lambda (useful for local testing like LocalStack) |
+|   accessKeyId   |  String  |     true     |      -      |                          AWS access key ID for authentication                           |
+| secretAccessKey |  String  |     true     |      -      |                        AWS secret access key for authentication                         |
 
 </details>
 
@@ -737,12 +737,12 @@
 |   **Attribute**    | **Type** | **Required** | **Default** |                            **Description**                             |
 |:------------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
 |       alias        |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
-|        host        |  String  |     true     |      -      |               SMTP server host (e.g., `smtp.gmail.com`).               |
-|        port        | Integer  |     true     |      -      |  Port for SMTP communication (usually 587 for secure communication).   |
-|      username      |  String  |     true     |      -      |               SMTP server username (your email address).               |
-|      password      |  String  |     true     |      -      |             SMTP server password or app-specific password.             |
-|      smtpAuth      | Boolean  |     true     |    true     |                 Whether to enable SMTP authentication.                 |
-| smtpStarttlsEnable | Boolean  |     true     |    true     |          Whether to enable STARTTLS for secure communication.          |
+|        host        |  String  |     true     |      -      |               SMTP server host (e.g., `smtp.gmail.com`)               |
+|        port        | Integer  |     true     |      -      |  Port for SMTP communication (usually 587 for secure communication)   |
+|      username      |  String  |     true     |      -      |               SMTP server username (your email address)               |
+|      password      |  String  |     true     |      -      |             SMTP server password or app-specific password             |
+|      smtpAuth      | Boolean  |     true     |    true     |                 Whether to enable SMTP authentication                 |
+| smtpStarttlsEnable | Boolean  |     true     |    true     |          Whether to enable STARTTLS for secure communication          |
 
 </details>
 
@@ -768,8 +768,8 @@
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
 |     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
-|  accountSid   |  String  |     true     |      -      |              Twilio Account SID used for authentication.               |
-|   authToken   |  String  |     true     |      -      |               Twilio Auth Token used for authentication.               |
-| twilioNumber  |  String  |     true     |      -      |       Twilio phone number used for sending SMS or making calls.        |
+|  accountSid   |  String  |     true     |      -      |              Twilio Account SID used for authentication               |
+|   authToken   |  String  |     true     |      -      |               Twilio Auth Token used for authentication               |
+| twilioNumber  |  String  |     true     |      -      |       Twilio phone number used for sending SMS or making calls        |
 
 </details>
