@@ -239,7 +239,7 @@
 |       alias       |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios  |
 |     truncate      | Boolean  |     true     |    false    |        Whether data will be cleared before each test run or not         |
 |       host        |  String  |     true     |      -      | Hostname or IP address of the Elasticsearch server (e.g., `localhost`) |
-|       port        | Integer  |     true     |      -      |                 Port on which Elasticsearch is running.                 |
+|       port        | Integer  |     true     |      -      |                 Port on which Elasticsearch is running                 |
 |      scheme       |  String  |     true     |      -      |              Connection scheme (either `http` or `https`)              |
 | connectionTimeout | Integer  |    false     |      -      |        Timeout (in milliseconds) for establishing a connection.         |
 |   socketTimeout   | Integer  |    false     |      -      |  Timeout (in milliseconds) for waiting for data (socket read timeout)  |
