@@ -192,4 +192,4 @@ The default set of basic commands for configuration ```global-config.xml```:
 >     <token>TOKEN</token>
 > </vault>
 > ```
-> Vault usage and configuration along with system env variable described in details [here](./Vault-And-Environment-Variables) 
+> Vault usage and configuration along with system env variable described in details is [here](./Vault-And-Environment-Variables). 
