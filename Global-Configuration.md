@@ -180,7 +180,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |    folder     |  String  |     true     |      -      |                                  Is to specify folder name with integration.xml and ui.xml files for specific environment.                                  |
 |    enabled    | Boolean  |     true     |    false    |                                                     Is used to enable or disable specific environment.                                                      |
-|    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because the same environment. |
+|    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because of the same environment. |
 
 ### Vault
 > It is a command for interaction with the Volt service and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
