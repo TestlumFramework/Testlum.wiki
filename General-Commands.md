@@ -74,7 +74,7 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 |:-------------:|:-----------------------------------------------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------------------------:|
 |    `alias`    |                           String                            |     true     |      -      |                        Unique name of database you want to insert data-query                        |
 |   `dataset`   |                           String                            |     true     |      -      | Name of file with dataset you want to migrate (file with dataset has to be stored in `data` folder) |
-|    `name`     | `mongodb` `mysql` `postgres` `dynamo` `oracle` `clickhouse` |    false     |  postgres   |                     Name of the database you're using. Default DB is postgres.                      |
+|    `name`     | `mongodb` `mysql` `postgres` `dynamo` `oracle` `clickhouse` |    false     |  postgres   |                     Name of the database you're using. Default DB is postgres                      |
 
 ### `condition`
 > Command to set up condition for test execution.
@@ -150,7 +150,7 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 |  Parameter  |      Required      |            Description            |
 |:-----------:|:------------------:|:---------------------------------:|
-|  `content`  | true (2+ required) |  Values to compare for equality.  |
+|  `content`  | true (2+ required) |  Values to compare for equality  |
 
 > ```xml
 > <assert comment="Test equal comparison">
@@ -168,7 +168,7 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 |  Parameter  |      Required      |            Description            |
 |:-----------:|:------------------:|:---------------------------------:|
-|  `content`  | true (2+ required) | Values to compare for inequality. |
+|  `content`  | true (2+ required) | Values to compare for inequality |
 
 > ```xml
 > <assert comment="Test notEqual comparison">
