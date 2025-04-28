@@ -278,7 +278,7 @@
 |:-----------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------------------:|
 |       alias       |  String  |     true     |   DEFAULT   |                           Unique alias, that you can come up with and use in your test scenarios                           |
 |     truncate      | Boolean  |     true     |    false    |                                  Whether data will be cleared before each test run or not                                  |
-| bootstrapAddress  |  String  |     true     |      -      |            Comma-separated list of Kafka brokers (e.g., `localhost:9092`) for establishing initial connection.             |
+| bootstrapAddress  |  String  |     true     |      -      |            Comma-separated list of Kafka brokers (e.g., `localhost:9092`) for establishing initial connection             |
 |  autoOffsetReset  |  String  |    false     |      -      | Defines behavior when there is no initial offset or if the current offset doesn't exist. Typically `earliest` or `latest` |
 |  maxPollRecords   | Integer  |    false     |      -      |                                Maximum number of records returned in a single poll request                                |
 | maxPollIntervalMs | Integer  |    false     |      -      |                   Maximum delay (in milliseconds) between invocations of poll() when consuming messages                   |
