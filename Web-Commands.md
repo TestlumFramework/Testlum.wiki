@@ -79,15 +79,15 @@ The `click` command is used to simulate a user click action on a specific elemen
 
 ### ⚙️ Parameters
 
-|   **Parameter**   |        **Type**         | **Required** | **Default** |                                   **Description**                                   |
-|:-----------------:|:-----------------------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------:|
-|     `comment`     |         String          |      ✅       |      -      |                   Description of the purpose of the click action.                   |
-|     `locator`     |         String          |      ✅       |      -      |                Locator ID or strategy to find the element to click.                 |
-|     `method`      | `selenium` `javascript` |      ❌       | `selenium`  |                The click method to use (`selenium` or `javascript`).                |
+|   **Parameter**   |        **Type**         | **Required** | **Default** |                                   **Description**                                |
+|:-----------------:|:-----------------------:|:------------:|:-----------:|:--------------------------------------------------------------------------------:|
+|     `comment`     |         String          |      ✅       |      -      |                   Description of the purpose of the click action.                |
+|     `locator`     |         String          |      ✅       |      -      |                Locator ID or strategy to find the element to click.              |
+|     `method`      | `selenium` `javascript` |      ❌       | `selenium`  |                The click method to use (`selenium` or `javascript`).             |
 |    `highlight`    |         Boolean         |      ❌       |   `false`   | Whether to visually highlight the clicked element (grey background, yellow border). |
-|    `condition`    |         Boolean         |      ❌       |      -      |                Condition to decide if this step should be executed.                 |
-|    `threshold`    |         Integer         |      ❌       |      -      |                   Maximum allowed execution time in milliseconds.                   |
-| `locatorStrategy` |         String          |      ❌       | `locatorId` |  Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)).  |
+|    `condition`    |         Boolean         |      ❌       |      -      |                Condition to decide if this step should be executed.              |
+|    `threshold`    |         Integer         |      ❌       |      -      |                   Maximum allowed execution time in milliseconds.                |
+| `locatorStrategy` |         String          |      ❌       | `locatorId` |  Custom locator strategy if needed (more info in [Locators Guide](./Locators)).  |
 
 ### 🧪 Example Usage
 
@@ -118,7 +118,7 @@ The `doubleClick` command simulates a double-click action on a specified element
 |    `highlight`    |      Boolean       |      ❌       |   `false`   | Whether to visually highlight the double-clicked element (grey background, yellow border). |
 |    `condition`    | Boolean Expression |      ❌       |      -      |                    Condition to decide if this step should be executed.                    |
 |    `threshold`    |    Integer (ms)    |      ❌       |      -      |                  Maximum allowed execution time; step fails if exceeded.                   |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` |     Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)).      |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` |     Custom locator strategy if needed (more info in [Locators Guide](./Locators)).      |
 
 ### 🧪 Example Usage
 
@@ -148,7 +148,7 @@ The `input` command is used to enter text or file data into a specific field bas
 |      `value`      |       String       |      ✅       |      -      |           Value to be entered into the field (text or file reference).            |
 |    `highlight`    |      Boolean       |      ❌       |   `false`   |           Highlight the field during execution (useful for debugging).            |
 |    `condition`    | Boolean Expression |      ❌       |      -      |              Condition to determine if this step should be executed.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 |    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
 
 ### 🧪 Example: Text Input
@@ -199,7 +199,7 @@ The `dropDown` command is used to select or deselect options inside a dropdown m
 |     `value` (only for `oneValue`)      |       String       | ✅ (if `oneValue`) |      -      |                Value for selection according to the `by` strategy.                |
 |              `condition`               | Boolean Expression |         ❌         |      -      |               Condition to decide if this step should be executed.                |
 |              `threshold`               |    Integer (ms)    |         ❌         |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-|           `locatorStrategy`            |       String       |         ❌         | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+|           `locatorStrategy`            |       String       |         ❌         | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 
 ### 🧪 Example:
 
@@ -233,7 +233,7 @@ The `hover` command moves the mouse cursor over a specific UI element, triggerin
 |     `locator`     |       String       |      ✅       |      -      |               Locator ID or strategy for the element to hover over.               |
 |    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
 |    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 
 ### 🧪 Example Usage
 
@@ -303,7 +303,7 @@ The `clear` command is used to clear any text or value entered in a specified in
 |    `highlight`    |      Boolean       |      ❌       |   `false`   |     Whether to highlight the cleared field (grey background, yellow border).      |
 |    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
 |    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 
 ### 🧪 Example Usage
 
@@ -335,7 +335,7 @@ The `dragAndDrop` command allows you to drag an element from one location and dr
 |    `fileName`     |       String       |      ❌       |      -      | File name to upload during drag-and-drop (must be in the same folder as the test scenario). |
 |    `condition`    | Boolean Expression |      ❌       |      -      |                    Condition to decide if this step should be executed.                     |
 |    `threshold`    |    Integer (ms)    |      ❌       |      -      |                   Maximum allowed execution time; step fails if exceeded.                   |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` |      Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)).      |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` |      Custom locator strategy if needed (more info in [Locators Guide](./Locators)).      |
 
 ### 🧪 Example Usage: Basic Drag and Drop
 
@@ -414,17 +414,17 @@ The `scroll` command simulates scrolling actions either on the whole page or wit
 
 ### 📋 Parameters
 
-|   **Parameter**   |      **Type**      | **Required** | **Default** |                                  **Description**                                  |
-|:-----------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                         Description of the scroll action.                         |
-|      `type`       |       String       |      ✅       |      -      |    Type of scrolling: `page` for whole page or `inner` for a specific element.    |
-|      `value`      |       String       |      ✅       |      -      |            Value of the scroll (e.g., number of pixels or percentage).            |
-|    `direction`    |       String       |      ❌       |   `down`    |                       Direction to scroll: `up` or `down`.                        |
-|     `measure`     |       String       |      ❌       |  `pixels`   |                  How `value` is measured: `pixels` or `percent`.                  |
-|     `locator`     |       String       |      ❌       |      -      |                    Locator for the element if `type="inner"`.                     |
-|    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
+|   **Parameter**   |      **Type**      | **Required** | **Default** |                                **Description**                                 |
+|:-----------------:|:------------------:|:------------:|:-----------:|:------------------------------------------------------------------------------:|
+|     `comment`     |       String       |      ✅       |      -      |                       Description of the scroll action.                        |
+|      `type`       |       String       |      ✅       |      -      |  Type of scrolling: `page` for whole page or `inner` for a specific element.   |
+|      `value`      |       String       |      ✅       |      -      |          Value of the scroll (e.g., number of pixels or percentage).           |
+|    `direction`    |       String       |      ❌       |   `down`    |                      Direction to scroll: `up` or `down`.                      |
+|     `measure`     |       String       |      ❌       |  `pixels`   |                How `value` is measured: `pixels` or `percent`.                 |
+|     `locator`     |       String       |      ❌       |      -      |                   Locator for the element if `type="inner"`.                   |
+|    `condition`    | Boolean Expression |      ❌       |      -      |              Condition to decide if this step should be executed.              |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |            Maximum allowed execution time; step fails if exceeded.             |
 
 ### 🧪 Example Usage
 
@@ -453,13 +453,13 @@ The `scrollTo` command allows you to scroll directly to a specific element on th
 
 ### 📋 Parameters
 
-|   **Parameter**   |      **Type**      | **Required** | **Default** |                                  **Description**                                  |
-|:-----------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                       Description of the scroll-to action.                        |
-|     `locator`     |       String       |      ✅       |      -      |               Locator ID or strategy for the element to scroll to.                |
-|    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+|   **Parameter**   |      **Type**      | **Required** | **Default** |                                **Description**                                 |
+|:-----------------:|:------------------:|:------------:|:-----------:|:------------------------------------------------------------------------------:|
+|     `comment`     |       String       |      ✅       |      -      |                      Description of the scroll-to action.                      |
+|     `locator`     |       String       |      ✅       |      -      |              Locator ID or strategy for the element to scroll to.              |
+|    `condition`    | Boolean Expression |      ❌       |      -      |              Condition to decide if this step should be executed.              |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |            Maximum allowed execution time; step fails if exceeded.             |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 
 ### 🧪 Example Usage
 
@@ -597,13 +597,13 @@ The `assert` command is used to verify conditions on the page, such as checking 
 
 ### 📋 Parameters
 
-|   **Parameter**   |      **Type**      | **Required** | **Default** |                                  **Description**                                  |
-|:-----------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                       Description of the assertion action.                        |
-|    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
-|    `negative`     |      Boolean       |      ❌       |   `false`   |       If `true`, asserts that the expected and actual content do not match.       |
+|   **Parameter**   |      **Type**      | **Required** | **Default** |                                **Description**                                 |
+|:-----------------:|:------------------:|:------------:|:-----------:|:------------------------------------------------------------------------------:|
+|     `comment`     |       String       |      ✅       |      -      |                      Description of the assertion action.                      |
+|    `condition`    | Boolean Expression |      ❌       |      -      |              Condition to decide if this step should be executed.              |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |            Maximum allowed execution time; step fails if exceeded.             |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
+|    `negative`     |      Boolean       |      ❌       |   `false`   |     If `true`, asserts that the expected and actual content do not match.      |
 
 ### 🧪 Example Usage: Assert by Attribute
 
@@ -674,7 +674,7 @@ The `image` command captures a screenshot and compares it to an expected image, 
 | `highlightDifference` |      Boolean       |      ❌       |   `false`   | Whether to highlight the differences in the comparison (red for mismatched, orange for excluded). |
 |      `condition`      | Boolean Expression |      ❌       |      -      |                       Condition to decide if this step should be executed.                        |
 |      `threshold`      |    Integer (ms)    |      ❌       |      -      |                      Maximum allowed execution time; step fails if exceeded.                      |
-|   `locatorStrategy`   |       String       |      ❌       | `locatorId` |         Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)).         |
+|   `locatorStrategy`   |       String       |      ❌       | `locatorId` |          Custom locator strategy if needed (more info in [Locators Guide](./Locators)).           |
 
 ### 🧪 Types of Image Comparisons
 

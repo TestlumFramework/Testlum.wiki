@@ -10,40 +10,116 @@ Testlum provides powerful tools for working with **ElasticSearch** and executing
 <details>
 <summary>ElasticSearch</summary>
 
-[//]: # (TODO: change elastic as http and sendgrid)
+# 🔍 `elasticsearch`
 
-# 🔍 ElasticSearch Command
+The `elasticsearch` command allows you to perform operations on an Elasticsearch cluster, such as `POST`, `GET`, `PUT`, `DELETE`, and `HEAD`, inside your test scenarios.
 
-## 📖 Overview
+## ⚙️ General Parameters
 
-> **Description:**  
-> **Elasticsearch** is an open-source, distributed search and analytics engine based on Apache Lucene. It is designed to handle large data volumes and provides real-time search and analysis capabilities. Elasticsearch is widely used in applications requiring fast and accurate search functionalities.
+| **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
+|:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |      -      |       Description of the Elasticsearch operation.     |
+|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup.     |
+|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step.            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded). |
 
-### ⚙️ Command: `<elasticsearch>`
+## 🛠️ Inside Elasticsearch Methods
 
-The `<elasticsearch>` command is used to send Elasticsearch queries and handle responses in your Testlum scenarios.
+Each Elasticsearch method block (`<post>`, `<get>`, `<put>`, `<delete>`, `<head>`) may contain the following sections:
 
-### ⚙️ Parameters
+### 📍 Endpoint
 
-| **Parameter** |                **Type**                | **Required** |                           **Description**                            |
-|:-------------:|:--------------------------------------:|:------------:|:--------------------------------------------------------------------:|
-|   `comment`   |                 String                 |      ✅       |            Description of the Elasticsearch query action.            |
-|    `alias`    |                 String                 |      ✅       | Unique alias for the Elasticsearch integration in `integration.xml`. |
-|   `method`    | `post`, `get`, `put`, `delete`, `head` |      ✅       |               Specifies the HTTP method for the query.               |
-|  `endpoint`   |                 String                 |      ✅       |              The endpoint for your Elasticsearch query.              |
-|  `condition`  |                Boolean                 |      ❌       |           Optional condition for executing the test step.            |
-|  `threshold`  |              Integer (ms)              |      ❌       |   Maximum allowed execution time for this step (in milliseconds).    |
+> ```xml
+> <post endpoint="/news/_doc/1">
+> ```
 
-### 🧩 `method` Parameters
+- `endpoint` — API path to the Elasticsearch document or index.
 
-| **Parameter** | **Required** |                               **Description**                                |
-|:-------------:|:------------:|:----------------------------------------------------------------------------:|
-|  `response`   |      ✅       |   Expected response for the query. Contains: `code`, `file`, and `header`.   |
-|   `header`    |      ❌       |        Optional headers for the query, defined by `name` and `data`.         |
-|    `param`    |      ❌       |       Optional parameters for the query, defined by `name` and `data`.       |
-|    `body`     |      ❌       | Request body, with options like `raw`, `from file`, `param`, or `multipart`. |
+### 📩 Response Validation
 
-### 🧩 Example Usage — Elasticsearch Command
+| Parameter |                       Description                       |
+|:---------:|:-------------------------------------------------------:|
+|  `code`   |      Expected HTTP response code (e.g., 200, 201).      |
+|  `file`   |    File with expected response data for validation.     |
+| `header`  | Name and expected value for response header validation. |
+
+> ```xml
+> <response code="201" file="expected_2.json">
+>     <header name="content-length" data="152"/>
+> </response>
+> ```
+
+### 📑 Headers (Request)
+
+| Parameter |               Description                |
+|:---------:|:----------------------------------------:|
+|  `name`   |   Header name (e.g., `Content-Type`).    |
+|  `data`   | Header value (e.g., `application/json`). |
+
+> ```xml
+> <header name="Content-Type" data="application/json"/>
+> ```
+
+### 📝 Body
+
+You can define a body in several ways depending on the method:
+
+#### 1. From File
+
+> ```xml
+> <body>
+>   <from file="request_2.json"/>
+> </body>
+> ```
+
+- Load JSON content from file stored at the same folder with `scenario.xml`.
+
+#### 2. Raw Inline Body
+
+> ```xml
+> <body>
+>   <raw>
+>     {
+>       "title": "New Document",
+>       "content": "This is a test."
+>     }
+>   </raw>
+> </body>
+> ```
+
+- Directly define raw JSON inside the scenario.
+
+#### 3. Body Parameters (`param`)
+
+| Parameter |           Description           |
+|:---------:|:-------------------------------:|
+|  `name`   | Parameter name (e.g., `title`). |
+|  `data`   | Parameter value (e.g., `Test`). |
+
+Useful when constructing simple dynamic request bodies.
+
+#### 4. Multipart Body
+
+|   Parameter   |              Description              |
+|:-------------:|:-------------------------------------:|
+|    `file`     |           Path to the file.           |
+|    `name`     |         Form field key name.          |
+|  `fileName`   |        File name to upload as.        |
+| `contentType` | MIME type (e.g., `application/json`). |
+
+For uploading files or sending multipart data formats.
+
+## 🧠 Execution Sequence Reminder
+
+> Inside Elasticsearch methods, always follow this sequence:
+> 1. response
+> 2. header
+> 3. body (from, raw, param, multipart)
+> 4. param (URL params)
+
+✅ Following this ensures clean and predictable request execution!
+
+## 🧪 Real Example
 
 > ```xml
 > <elasticsearch comment="Execute elasticsearch command post" alias="MY_ELASTICSEARCH">
@@ -59,17 +135,17 @@ The `<elasticsearch>` command is used to send Elasticsearch queries and handle r
 > </elasticsearch>
 > ```
 
-### 🧩 Wait Between Requests
-
-> It is recommended to add a `<wait>` command between requests when performing actions like `POST`, `DELETE`, or `PUT` to allow Elasticsearch sufficient time to process the request and make the document available.
-
+> ## ⏳ Important Note on Timing!
+> 
+> If you immediately execute a **`get`** request after **`post`**, **`delete`**, or **`put`**,  
+> add a small `<wait>` (1–3 seconds) between them to ensure the document becomes available for retrieval.
+> 
 > ```xml
-> <wait comment="Wait 1 second to ensure document is available" time="1000"/>
+> <wait comment="Wait for document availability" time="2" unit="seconds"/>
 > ```
 
-> ### ✅ Tips:
-> - **Use `wait`** between Elasticsearch requests to ensure documents are available after actions like `POST`, `PUT`, or `DELETE`.
-> - **Check response status** to validate that the request was successful (e.g., `code="201"` for successful creation).
+> 🚀 **Tip:**  
+> Use `headers` and `response validation` to make your Elasticsearch queries not only functional but fully testable within Testlum!
 
 </details>
 

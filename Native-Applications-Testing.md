@@ -76,17 +76,17 @@ The `swipe` command simulates a swipe gesture, allowing you to swipe either acro
 
 ### ⚙️ Parameters
 
-|   **Parameter**   |                **Type**                |           **Required**           | **Default** |                                  **Description**                                  |
-|:-----------------:|:--------------------------------------:|:--------------------------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |                 String                 |                ✅                 |      -      |                         Description of the swipe action.                          |
-|    `direction`    | String (`up`, `down`, `left`, `right`) |                ✅                 |      -      |                          Direction of the swipe gesture.                          |
-|      `type`       |      String (`element` or `page`)      |                ✅                 |      -      |               Whether to swipe the full page or a specific element.               |
-|     `locator`     |                 String                 | ❌ (Required if `type="element"`) |      -      |          Locator for the UI element to swipe (only for `element` type).           |
-|     `percent`     |            Integer (1–100)             |                ❌                 |    `70`     |                  Percent of the screen or element to swipe over.                  |
-|    `quantity`     |                Integer                 |                ❌                 |     `1`     |                     Number of consecutive swipes to perform.                      |
-|    `condition`    |           Boolean Expression           |                ❌                 |      -      |               Condition to decide if this step should be executed.                |
-|    `threshold`    |              Integer (ms)              |                ❌                 |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |                 String                 |                ❌                 | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators.md)). |
+|   **Parameter**   |                **Type**                |           **Required**           | **Default** |                                  **Description**                               |
+|:-----------------:|:--------------------------------------:|:--------------------------------:|:-----------:|:------------------------------------------------------------------------------:|
+|     `comment`     |                 String                 |                ✅                 |      -      |                         Description of the swipe action.                       |
+|    `direction`    | String (`up`, `down`, `left`, `right`) |                ✅                 |      -      |                          Direction of the swipe gesture.                       |
+|      `type`       |      String (`element` or `page`)      |                ✅                 |      -      |               Whether to swipe the full page or a specific element.            |
+|     `locator`     |                 String                 | ❌ (Required if `type="element"`) |      -      |          Locator for the UI element to swipe (only for `element` type).        |
+|     `percent`     |            Integer (1–100)             |                ❌                 |    `70`     |                  Percent of the screen or element to swipe over.               |
+|    `quantity`     |                Integer                 |                ❌                 |     `1`     |                     Number of consecutive swipes to perform.                   |
+|    `condition`    |           Boolean Expression           |                ❌                 |      -      |               Condition to decide if this step should be executed.             |
+|    `threshold`    |              Integer (ms)              |                ❌                 |      -      |              Maximum allowed execution time; step fails if exceeded.           |
+| `locatorStrategy` |                 String                 |                ❌                 | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
 
 ### 🧪 Example Usage
 

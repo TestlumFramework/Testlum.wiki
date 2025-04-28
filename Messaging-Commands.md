@@ -7,7 +7,7 @@
 
 ## Supported Messaging Services
 
-- 📧 [SendGrid](#sendgrid)
+- 📧 [SendGrid](#-sendgrid)
 - ✉️ [SES (Simple Email Service)](#-ses-simple-email-service-command)
 - 📤 [SMTP](#-smtp-command)
 - 📞 [Twilio](#-twilio-command)
@@ -15,7 +15,161 @@
 <details>
 <summary>SendGrid</summary>
 
-[//]: # (TODO: add sendgrid)
+# 📧 `sendgrid`
+
+The `sendgrid` command allows you to interact with the SendGrid API inside your test scenarios.  
+You can send emails, retrieve statistics, manage templates, and more.
+
+## ⚙️ General Parameters
+
+| **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
+|:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |      -      |          Description of the SendGrid request.         |
+|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup.     |
+|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step.            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded). |
+
+## 🛠️ Inside SendGrid Methods
+
+Each SendGrid method block (`<get>`, `<post>`, `<put>`, `<delete>`, `<patch>`) may contain the following sections:
+
+### 📍 Endpoint
+
+> ```xml
+> <post endpoint="/templates">
+> ```
+
+- `endpoint` — API endpoint for your SendGrid request.
+
+### 📩 Response Validation
+
+| Parameter |                  Description                  |
+|:---------:|:---------------------------------------------:|
+|  `code`   | Expected HTTP response code (e.g., 200, 201). |
+|  `file`   |   File with the expected JSON/XML response.   |
+
+> ```xml
+> <response code="201" file="expected_1.json"/>
+> ```
+
+### 📑 Headers
+
+| Parameter |                 Description                 |
+|:---------:|:-------------------------------------------:|
+|  `name`   | Header name (e.g., `Authorization`).         |
+|  `data`   | Header value (e.g., `Bearer YOUR_TOKEN`).     |
+
+> ```xml
+> <header name="Authorization" data="Bearer YOUR_TOKEN"/>
+> ```
+
+### 📝 Body (for POST, PUT, PATCH)
+
+#### 1. From file
+You can pass a request body from a JSON file:
+
+> ```xml
+> <body>
+>   <from file="request_1.json"/>
+> </body>
+> ```
+
+#### 2. Raw inline body
+Or, you can write the request body directly:
+
+> ```xml
+> <body>
+>   <raw>
+>     {
+>       "name": "example_name",
+>       "generation": "legacy"
+>     }
+>   </raw>
+> </body>
+> ```
+
+#### 3. Body Parameters
+
+| Parameter |            Description            |
+|:---------:|:---------------------------------:|
+|  `name`   |   Field name (e.g., `subject`).   |
+|  `data`   | Field value (e.g., `Test Email`). |
+
+Use `<param>` inside `<body>` to define key-value pairs dynamically.  
+They are auto-converted based on your request `Content-Type`.
+
+### 🧩 Multipart (for file uploads)
+
+|   Parameter   |          Description           |
+|:-------------:|:------------------------------:|
+|    `file`     |       Path to the file.        |
+|    `name`     | Form field key (e.g., `file`). |
+|  `fileName`   |    File name to upload as.     |
+| `contentType` |     MIME type of the file.     |
+
+> ```xml
+> <body>
+>   <multipart>
+>     <file name="uploadFile" fileName="doc.pdf" contentType="application/pdf"/>
+>   </multipart>
+> </body>
+> ```
+
+### 🔎 Query Parameters (optional)
+
+You can also specify URL query parameters:
+
+| Parameter |      Description       |
+|:---------:|:----------------------:|
+|   `key`   | Query parameter name.  |
+|  `value`  | Query parameter value. |
+
+> ```xml
+> <queryParam key="limit" value="10"/>
+> ```
+
+## 🧠 Execution Sequence Reminder
+
+> Inside SendGrid methods, always follow this sequence:
+> 1. response
+> 2. header
+> 3. body (from, raw, param)
+> 4. multipart
+> 5. queryParam
+
+✅ This ensures correct request building and predictable validation!
+
+## 🧪 Real Example
+
+> ```xml
+> <sendgrid comment="Testing post method" alias="ALIAS">
+>     <post endpoint="/templates">
+>         <response code="201" file="expected_1.json"/>
+>         <body>
+>             <raw>
+>                 {
+>                 "name": "example_name",
+>                 "generation": "legacy"
+>                 }
+>             </raw>
+>         </body>
+>     </post>
+> </sendgrid>
+> 
+> <var comment="Create variable for templates id token" name="template_id">
+>     <path value="$.id"/>
+> </var>
+> 
+> <sendgrid comment="Testing get method" alias="ALIAS">
+>     <get endpoint="/templates/{{template_id}}">
+>         <response code="200" file="expected_3.json"/>
+>         <header name="Content-Type" data="application/json"/>
+>     </get>
+> </sendgrid>
+> ```
+
+> 🚀 **Tip:**  
+> Use variables (`{{template_id}}`) to dynamically pass data between requests inside your test scenarios!
 
 </details>
 
