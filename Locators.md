@@ -75,7 +75,7 @@ To create locators for the locator field you need:
 |---------------|----------|--------------|-------------|-------------------------------------------------|
 | `name`        | String   | true         | -           | Name of the test or scenario (e.g., "Sign In") |
 | `url`         | String   | true         | -           | URL where the scenario starts                  |
-| `description` | String   | false        | -           | Description of the test's purpose.             |
+| `description` | String   | false        | -           | Description of the test's purpose             |
 
 ## 🧩 Optional `include`
 
