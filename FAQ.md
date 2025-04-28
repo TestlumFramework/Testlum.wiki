@@ -82,7 +82,7 @@ From data set perspective, we have a variation file. So with the help of variati
 
 > Does Testlum has a scheduler?
 
-Short. Yes, you can set when you want the automation to run on the recurring basis. Or you can integrate the scheduler into your CI/CD pipeline (or example, in Jenkins) by the trigger.
+Short. Yes, you can set when you want the automation to run on the recurring basis. Or you can integrate the scheduler into your CI/CD pipeline (for example, in Jenkins) by the trigger.
 
 Long. Testlum has a flexible scheduler that allows you to create custom schedules for your automated tests. With this feature, you can specify the exact times and days when you want the tests to run. The platform's scheduler also supports recurring schedules, so you can set up tests to run automatically on a daily, weekly, or monthly basis.
 
