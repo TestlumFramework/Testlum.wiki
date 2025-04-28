@@ -72,9 +72,9 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 | **Attribute** |                          **Type**                           | **Required** | **Default** |                                           **Description**                                           |
 |:-------------:|:-----------------------------------------------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------------------------:|
-|    `alias`    |                           String                            |     true     |      -      |                        unique name of database you want to insert data-query                        |
-|   `dataset`   |                           String                            |     true     |      -      | name of file with dataset you want to migrate (file with dataset has to be stored in `data` folder) |
-|    `name`     | `mongodb` `mysql` `postgres` `dynamo` `oracle` `clickhouse` |    false     |  postgres   |                     name of the database you're using. Default DB is postgres.                      |
+|    `alias`    |                           String                            |     true     |      -      |                        Unique name of database you want to insert data-query                        |
+|   `dataset`   |                           String                            |     true     |      -      | Name of file with dataset you want to migrate (file with dataset has to be stored in `data` folder) |
+|    `name`     | `mongodb` `mysql` `postgres` `dynamo` `oracle` `clickhouse` |    false     |  postgres   |                     Name of the database you're using. Default DB is postgres.                      |
 
 ### `condition`
 > Command to set up condition for test execution.
@@ -88,8 +88,8 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 | **Attribute** | **Type** | **Required** | **Default** |                                                                                   **Description**                                                                                   |
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|    `name`     |  String  |     true     |      -      |                                                                   name of condition to use in further test steps                                                                    |
-|    `spel`     |  String  |     true     |      -      | boolean expression, has to be created with [Spring Expression Language (SpEL)](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html) |
+|    `name`     |  String  |     true     |      -      |                                                                   Name of condition to use in further test steps                                                                    |
+|    `spel`     |  String  |     true     |      -      | Boolean expression, has to be created with [Spring Expression Language (SpEL)](https://docs.spring.io/spring-framework/docs/3.2.x/spring-framework-reference/html/expressions.html) |
 
 ### `repeat`
 > Command that allows you to repeat any action used in the commands.
@@ -117,8 +117,8 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 | **Attribute** | **Type** | **Required** | **Default** |                       **Description**                        |
 |:-------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------:|
-|    `times`    | Integer  |    false     |      -      | is to set the number of repeating (not used with variations) |
-| `variations`  |  String  |    false     |      -      |   attribute for the variations file (not used with times)    |
+|    `times`    | Integer  |    false     |      -      | Is to set the number of repeating (not used with variations) |
+| `variations`  |  String  |    false     |      -      |   Attribute for the variations file (not used with times)    |
 
 
 ### `include`
@@ -132,7 +132,7 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 
 | **Attribute** | **Type** | **Required** | **Default** |                                                                                  **Description**                                                                                   |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-|  `scenario`   |  String  |     true     |      -      | path to the scenario you need to launch. Since all scenarios must be stored in 'scenarios' folder, in this parameter you need specify path to your scenario from 'scenario' folder |
+|  `scenario`   |  String  |     true     |      -      | Path to the scenario you need to launch. Since all scenarios must be stored in 'scenarios' folder, in this parameter you need specify path to your scenario from 'scenario' folder |
 
 
 ### `assert`
