@@ -9,19 +9,19 @@ These commands are fundamental building blocks used across all types of testing.
 
 Before diving into individual commands, please review these important concepts:
 
-- [Variations (Dynamic Data)](./Variations.md)  
+- [Variations (Dynamic Data)](./Variations)  
   Learn how to inject different data sets into your tests using CSV files.
 
-- [Screenshots](./Screenshots.md)  
+- [Screenshots](./Screenshots)  
   Understand how and when screenshots are captured during test execution.
 
-- [Variables](./Variables.md)  
+- [Variables](./Variables)  
   Learn how to create, use, and manipulate variables inside your scenarios.
 
-- [Conditions](./Conditions.md)  
+- [Conditions](./Conditions)  
   Implement logic (if/else) to create flexible and intelligent test flows.
 
-- [Tags](./Tags.md)  
+- [Tags](./Tags)  
   Organize and filter your scenarios using custom tags for better structure.
 
 ## 🛠️ List of General Commands
