@@ -150,7 +150,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ### 📊 report
 
-> Allows you to configure local and server reporting
+> Allows you to configure local and server reporting.
 > ```xml
 > <report>
 >   <extentReports projectName="mega-test-app" onlyFailedScenarios="false">
