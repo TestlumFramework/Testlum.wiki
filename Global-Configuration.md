@@ -69,7 +69,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ### 🔁 parallelExecution
 
-> It is a command for enabling or disabling parallel execution of test scenarios
+> It is a command for enabling or disabling parallel execution of test scenarios.
 > ```xml
 > <parallelExecution>true/false</parallelExecution>
 > ```
