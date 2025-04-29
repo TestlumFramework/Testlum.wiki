@@ -53,8 +53,8 @@ Each Elasticsearch method block (`<post>`, `<get>`, `<put>`, `<delete>`, `<head>
 
 | Parameter |               Description                |
 |:---------:|:----------------------------------------:|
-|  `name`   |   Header name (e.g., `Content-Type`).    |
-|  `data`   | Header value (e.g., `application/json`). |
+|  `name`   |   Header name (e.g., `Content-Type`)    |
+|  `data`   | Header value (e.g., `application/json`) |
 
 > ```xml
 > <header name="Content-Type" data="application/json"/>
@@ -93,8 +93,8 @@ You can define a body in several ways depending on the method:
 
 | Parameter |           Description           |
 |:---------:|:-------------------------------:|
-|  `name`   | Parameter name (e.g., `title`). |
-|  `data`   | Parameter value (e.g., `Test`). |
+|  `name`   | Parameter name (e.g., `title`) |
+|  `data`   | Parameter value (e.g., `Test`) |
 
 Useful when constructing simple dynamic request bodies.
 
@@ -102,10 +102,10 @@ Useful when constructing simple dynamic request bodies.
 
 |   Parameter   |              Description              |
 |:-------------:|:-------------------------------------:|
-|    `file`     |           Path to the file.           |
-|    `name`     |         Form field key name.          |
-|  `fileName`   |        File name to upload as.        |
-| `contentType` | MIME type (e.g., `application/json`). |
+|    `file`     |           Path to the file           |
+|    `name`     |         Form field key name          |
+|  `fileName`   |        File name to upload as        |
+| `contentType` | MIME type (e.g., `application/json`) |
 
 For uploading files or sending multipart data formats.
 
