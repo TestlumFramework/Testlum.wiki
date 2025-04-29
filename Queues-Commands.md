@@ -27,11 +27,11 @@ The `<kafka>` tag is used for sending and receiving messages with Kafka in your 
 
 | **Parameter** |      **Type**       | **Required** |                        **Description**                         |
 |:-------------:|:-------------------:|:------------:|:--------------------------------------------------------------:|
-|   `comment`   |       String        |      ✅       |                Description of the Kafka action.                |
-|    `alias`    |       String        |      ✅       | Unique alias for the Kafka configuration in `integration.xml`. |
-|  `commands`   | `send` or `receive` |      ✅       |      Defines whether to send or receive a Kafka message.       |
-|  `condition`  |       Boolean       |      ❌       |     Condition to determine when the step will be executed.     |
-|  `threshold`  |    Integer (ms)     |      ❌       |         Maximum allowed execution time for this step.          |
+|   `comment`   |       String        |      ✅       |                Description of the Kafka action                |
+|    `alias`    |       String        |      ✅       | Unique alias for the Kafka configuration in `integration.xml` |
+|  `commands`   | `send` or `receive` |      ✅       |      Defines whether to send or receive a Kafka message       |
+|  `condition`  |       Boolean       |      ❌       |     Condition to determine when the step will be executed     |
+|  `threshold`  |    Integer (ms)     |      ❌       |         Maximum allowed execution time for this step          |
 
 ### 🧩 Send Command
 
@@ -39,12 +39,12 @@ The `send` command is used to **send a message** to Kafka.
 
 |  **Parameter**  | **Required** |                **Description**                 |
 |:---------------:|:------------:|:----------------------------------------------:|
-|     `topic`     |      ✅       | The target Kafka topic to send the message to. |
-| `correlationId` |      ❌       | A unique identifier for tracking the message.  |
-|     `value`     |      ❌       |   The actual payload content of the message.   |
-|      `key`      |      ❌       |       A key associated with the message.       |
-|    `headers`    |      ❌       |      Additional metadata for the message.      |
-|     `file`      |      ❌       |     A file containing the message content.     |
+|     `topic`     |      ✅       | The target Kafka topic to send the message to |
+| `correlationId` |      ❌       | A unique identifier for tracking the message  |
+|     `value`     |      ❌       |   The actual payload content of the message   |
+|      `key`      |      ❌       |       A key associated with the message       |
+|    `headers`    |      ❌       |      Additional metadata for the message      |
+|     `file`      |      ❌       |     A file containing the message content     |
 
 #### 🧪 Example Usage — Send Command
 
@@ -75,12 +75,12 @@ The `receive` command is used to **receive a message** from Kafka.
 
 |  **Parameter**  | **Required** |                            **Description**                             |
 |:---------------:|:------------:|:----------------------------------------------------------------------:|
-|     `topic`     |      ✅       |              The topic from which to receive the message.              |
-| `timeoutMillis` |      ❌       |       Maximum wait time (in ms) for the message to be received.        |
-|    `commit`     |      ❌       | Whether to commit the message after it’s received (`true` or `false`). |
-|    `headers`    |      ❌       |        Whether to include message headers (`true` or `false`).         |
-|     `file`      |      ❌       |                A file for expected results validation.                 |
-|     `value`     |      ❌       |           Define the content of the received Kafka message.            |
+|     `topic`     |      ✅       |              The topic from which to receive the message              |
+| `timeoutMillis` |      ❌       |       Maximum wait time (in ms) for the message to be received        |
+|    `commit`     |      ❌       | Whether to commit the message after it’s received (`true` or `false`) |
+|    `headers`    |      ❌       |        Whether to include message headers (`true` or `false`)         |
+|     `file`      |      ❌       |                A file for expected results validation                 |
+|     `value`     |      ❌       |           Define the content of the received Kafka message            |
 
 #### 🧪 Example Usage — Receive Command
 
@@ -125,11 +125,11 @@ The `<rabbit>` tag is used to send and receive messages with RabbitMQ in your Te
 
 | **Parameter** |      **Type**       | **Required** |                         **Description**                         |
 |:-------------:|:-------------------:|:------------:|:---------------------------------------------------------------:|
-|   `comment`   |       String        |      ✅       |               Description of the RabbitMQ action.               |
-|    `alias`    |       String        |      ✅       | Unique alias for the RabbitMQ connection in `integration.xml`.  |
-|  `commands`   | `send` or `receive` |      ✅       |         Choose between sending or receiving a message.          |
-|  `condition`  |       Boolean       |      ❌       |         Optional condition for executing the test step.         |
-|  `threshold`  |    Integer (ms)     |      ❌       | Maximum allowed execution time for this step (in milliseconds). |
+|   `comment`   |       String        |      ✅       |               Description of the RabbitMQ action               |
+|    `alias`    |       String        |      ✅       | Unique alias for the RabbitMQ connection in `integration.xml`  |
+|  `commands`   | `send` or `receive` |      ✅       |         Choose between sending or receiving a message          |
+|  `condition`  |       Boolean       |      ❌       |         Optional condition for executing the test step         |
+|  `threshold`  |    Integer (ms)     |      ❌       | Maximum allowed execution time for this step (in milliseconds) |
 
 ### 🧩 Send Command
 
@@ -137,12 +137,12 @@ The `send` command is used to **send a message** to RabbitMQ.
 
 |    **Parameter**     | **Required** |                  **Description**                   |
 |:--------------------:|:------------:|:--------------------------------------------------:|
-|     `routingKey`     |      ✅       |       The routing key for message delivery.        |
-|   `correlationId`    |      ❌       |        A unique identifier for the message.        |
-|      `exchange`      |      ❌       |      An identifier for the RabbitMQ exchange.      |
-|        `body`        |      ❌       |       The content or payload of the message.       |
-|      `headers`       |      ❌       | Additional metadata or attributes for the message. |
-|        `file`        |      ❌       |       A file containing the message content.       |
+|     `routingKey`     |      ✅       |       The routing key for message delivery        |
+|   `correlationId`    |      ❌       |        A unique identifier for the message        |
+|      `exchange`      |      ❌       |      An identifier for the RabbitMQ exchange      |
+|        `body`        |      ❌       |       The content or payload of the message       |
+|      `headers`       |      ❌       | Additional metadata or attributes for the message |
+|        `file`        |      ❌       |       A file containing the message content      |
 
 #### 🧪 Example Usage — Send Command
 
@@ -172,12 +172,12 @@ The `receive` command is used to **receive a message** from RabbitMQ.
 
 |  **Parameter**  | **Required** |                    **Description**                     |
 |:---------------:|:------------:|:------------------------------------------------------:|
-|     `queue`     |      ✅       |      The queue from which to receive the message.      |
-| `timeoutMillis` |      ❌       | Timeout for waiting for the message (in milliseconds). |
-|    `headers`    |      ❌       |          Whether to include message headers.           |
-| `prefetchCount` |      ❌       | Maximum number of unacknowledged messages to prefetch. |
-|    `message`    |      ❌       |    The content or payload of the received message.     |
-|     `file`      |      ❌       |      A file to compare the received message with.      |
+|     `queue`     |      ✅       |      The queue from which to receive the message      |
+| `timeoutMillis` |      ❌       | Timeout for waiting for the message (in milliseconds) |
+|    `headers`    |      ❌       |          Whether to include message headers           |
+| `prefetchCount` |      ❌       | Maximum number of unacknowledged messages to prefetch |
+|    `message`    |      ❌       |    The content or payload of the received message     |
+|     `file`      |      ❌       |      A file to compare the received message with      |
 
 #### 🧪 Example Usage — Receive Command
 
@@ -224,11 +224,11 @@ The `<sqs>` tag is used for sending and receiving messages in SQS queues.
 
 | **Parameter** |      **Type**       | **Required** |                         **Description**                         |
 |:-------------:|:-------------------:|:------------:|:---------------------------------------------------------------:|
-|   `comment`   |       String        |      ✅       |                 Description of the SQS action.                  |
-|    `alias`    |       String        |      ✅       |   Unique alias for the SQS integration in `integration.xml`.    |
-|  `commands`   | `send` or `receive` |      ✅       | Defines whether to send or receive messages from the SQS queue. |
-|  `condition`  |       Boolean       |      ❌       |           Optional condition for executing the step.            |
-|  `threshold`  |    Integer (ms)     |      ❌       | Maximum allowed execution time for this step (in milliseconds). |
+|   `comment`   |       String        |      ✅       |                 Description of the SQS action                  |
+|    `alias`    |       String        |      ✅       |   Unique alias for the SQS integration in `integration.xml`    |
+|  `commands`   | `send` or `receive` |      ✅       | Defines whether to send or receive messages from the SQS queue |
+|  `condition`  |       Boolean       |      ❌       |           Optional condition for executing the step            |
+|  `threshold`  |    Integer (ms)     |      ❌       | Maximum allowed execution time for this step (in milliseconds) |
 
 ### 🧩 Send Command
 
@@ -236,12 +236,12 @@ The `send` command is used to **send a message** to an SQS queue.
 
 |      **Parameter**       | **Required** |                         **Description**                         |
 |:------------------------:|:------------:|:---------------------------------------------------------------:|
-|         `queue`          |      ✅       |      The name of the queue where the message will be sent.      |
-|      `delaySeconds`      |      ❌       | Delay in seconds before the message becomes available (min: 1). |
-| `messageDeduplicationId` |      ❌       |              Unique ID for message deduplication.               |
-|     `messageGroupId`     |      ❌       |            Used for message grouping in FIFO queues.            |
-|         `value`          |      ❌       |               Content or payload of the message.                |
-|          `file`          |      ❌       |              File containing the message content.               |
+|         `queue`          |      ✅       |      The name of the queue where the message will be sent      |
+|      `delaySeconds`      |      ❌       | Delay in seconds before the message becomes available (min: 1) |
+| `messageDeduplicationId` |      ❌       |              Unique ID for message deduplication               |
+|     `messageGroupId`     |      ❌       |            Used for message grouping in FIFO queues            |
+|         `value`          |      ❌       |               Content or payload of the message                |
+|          `file`          |      ❌       |              File containing the message content               |
 
 #### 🧪 Example Usage — Send Command
 
@@ -263,13 +263,13 @@ The `receive` command is used to **receive a message** from an SQS queue.
 
 |       **Parameter**       | **Required** |                           **Description**                           |
 |:-------------------------:|:------------:|:-------------------------------------------------------------------:|
-|          `queue`          |      ✅       |      The name of the queue from which to receive the message.       |
-| `receiveRequestAttemptId` |      ❌       |         Unique identifier for the receive request attempt.          |
-|   `maxNumberOfMessages`   |      ❌       |     The maximum number of messages to receive in one operation.     |
-|    `visibilityTimeout`    |      ❌       |   Time during which the message is invisible to other consumers.    |
-|     `waitTimeSeconds`     |      ❌       | Maximum wait time (in seconds) for the message to become available. |
-|         `message`         |      ❌       |           Structure and content of the received message.            |
-|          `file`           |      ❌       |   A file containing the expected results of the received message.   |
+|          `queue`          |      ✅       |      The name of the queue from which to receive the message       |
+| `receiveRequestAttemptId` |      ❌       |         Unique identifier for the receive request attempt          |
+|   `maxNumberOfMessages`   |      ❌       |     The maximum number of messages to receive in one operation     |
+|    `visibilityTimeout`    |      ❌       |   Time during which the message is invisible to other consumers    |
+|     `waitTimeSeconds`     |      ❌       | Maximum wait time (in seconds) for the message to become available |
+|         `message`         |      ❌       |           Structure and content of the received message            |
+|          `file`           |      ❌       |   A file containing the expected results of the received message   |
 
 #### 🧪 Example Usage — Receive Command
 
