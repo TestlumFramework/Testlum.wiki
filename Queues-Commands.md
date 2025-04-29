@@ -59,7 +59,7 @@ The `send` command is used to **send a message** to Kafka.
 >         <key>7</key>
 >         <headers>
 >             <header name="Lviv" value="20"/>
->             <header name="Odessa" value="25"/>
+>             <header name="Odesa" value="25"/>
 >         </headers>
 >     </send>
 > 
@@ -156,7 +156,7 @@ The `send` command is used to **send a message** to RabbitMQ.
 >        </body>
 >        <headers>
 >            <header name="Lviv" value="20"/>
->            <header name="Odessa" value="25"/>
+>            <header name="Odesa" value="25"/>
 >        </headers>
 >    </send>
 > 
