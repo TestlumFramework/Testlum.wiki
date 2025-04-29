@@ -26,9 +26,9 @@ Parallel test running is your unique opportunity to significantly increase the s
 
 | **Attribute** | **Type** | **Required** | **Default** |                             **Description**                              |
 |:-------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------:|
-|    folder     |  String  |     true     |      -      | unique folder name where `ui.xml` and `integration.xml` files are stored |
-|    enable     | Boolean  |     true     |    false    |        a boolean value that enables or disables environment usage        |
-|    threads    | Integer  |     true     |      1      |               attribute to specify the quantity of threads               |
+|    folder     |  String  |     true     |      -      | Unique folder name where `ui.xml` and `integration.xml` files are stored |
+|    enable     | Boolean  |     true     |    false    |        A boolean value that enables or disables environment usage        |
+|    threads    | Integer  |     true     |      1      |               Attribute to specify the quantity of threads               |
 
 > ⚠️ **Warning**
 >
