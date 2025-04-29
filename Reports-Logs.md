@@ -143,20 +143,20 @@ This structure allows you to quickly find errors in the test scenarios, and see 
 > </report>
 > ```
 
-|             **Tag**              |       **Attribute(s)**        |  **Required**  |           **Default**           |                            **Description**                            |
-|:--------------------------------:|:-----------------------------:|:--------------:|:-------------------------------:|:---------------------------------------------------------------------:|
-|        `<extentReports>`         |         `projectName`         |      true      |                -                |                   Indicating a name of the project                   |
-|     `<htmlReportGenerator>`      |           `enabled`           |      true      |                -                |   Turning on/Turning off the local HTML report (`true` \| `false`)   |
-|  `<klovServerReportGenerator>`   |           `enabled`           |      true      |                -                | Turning on/Turning off the report on the server (`true` \| `false`)  |
-|           `<mongoDB>`            |        `host`, `port`         |      true      |      `localhost`, `27017`       |   Passing your host and port to generate the report on the server    |
-|          `<klovServer>`          |             `url`             |      true      |     `http://localhost:1010`     |               Indicating URL of the server for reports               |
+|            **Tag**            | **Attribute(s)** | **Required** |       **Default**       |                           **Description**                           |
+|:-----------------------------:|:----------------:|:------------:|:-----------------------:|:-------------------------------------------------------------------:|
+|       `<extentReports>`       |  `projectName`   |     true     |            -            |                  Indicating a name of the project                   |
+|    `<htmlReportGenerator>`    |    `enabled`     |     true     |            -            |  Turning on/Turning off the local HTML report (`true` \| `false`)   |
+| `<klovServerReportGenerator>` |    `enabled`     |     true     |            -            | Turning on/Turning off the report on the server (`true` \| `false`) |
+|          `<mongoDB>`          |  `host`, `port`  |     true     |  `localhost`, `27017`   |   Passing your host and port to generate the report on the server   |
+|        `<klovServer>`         |      `url`       |     true     | `http://localhost:1010` |              Indicating URL of the server for reports               |
 
 </details>
 
 <details>
 <summary>Local report generation</summary>
 
-> 1. To run a local html report, make sure that <htmlReportGenerator enable="true"/>.
+> 1. To run a local html report, make sure that `<htmlReportGenerator enable="true"/>`.
 > 2. Run your test scenarios.
 > 3. Open the report folder.
 > 4. Open the generated report in the suggested browser:
@@ -223,7 +223,7 @@ Reports dashboard:
 > ```
 
 >Running a report
-> 1. To run a report on the server, make sure that <klovServerReportGenerator enable="true">.
+> 1. To run a report on the server, make sure that `<klovServerReportGenerator enable="true">`.
 > 2. Run your docker-compose-report.file.
 > 3. Go to the specified host in global.config.file - inside the tag <klovServer url="http://localhost:1010"/>.
 > 4. Run the test scenarios.
