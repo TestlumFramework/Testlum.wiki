@@ -145,11 +145,11 @@ This structure allows you to quickly find errors in the test scenarios, and see 
 
 |             **Tag**              |       **Attribute(s)**        |  **Required**  |           **Default**           |                            **Description**                            |
 |:--------------------------------:|:-----------------------------:|:--------------:|:-------------------------------:|:---------------------------------------------------------------------:|
-|        `<extentReports>`         |         `projectName`         |      true      |                -                |                   Indicating a name of the project.                   |
-|     `<htmlReportGenerator>`      |           `enabled`           |      true      |                -                |   Turning on/Turning off the local HTML report (`true` \| `false`).   |
-|  `<klovServerReportGenerator>`   |           `enabled`           |      true      |                -                | Turning on/Turning off the report on the server (`true` \| `false`).  |
-|           `<mongoDB>`            |        `host`, `port`         |      true      |      `localhost`, `27017`       |   Passing your host and port to generate the report on the server.    |
-|          `<klovServer>`          |             `url`             |      true      |     `http://localhost:1010`     |               Indicating URL of the server for reports.               |
+|        `<extentReports>`         |         `projectName`         |      true      |                -                |                   Indicating a name of the project                   |
+|     `<htmlReportGenerator>`      |           `enabled`           |      true      |                -                |   Turning on/Turning off the local HTML report (`true` \| `false`)   |
+|  `<klovServerReportGenerator>`   |           `enabled`           |      true      |                -                | Turning on/Turning off the report on the server (`true` \| `false`)  |
+|           `<mongoDB>`            |        `host`, `port`         |      true      |      `localhost`, `27017`       |   Passing your host and port to generate the report on the server    |
+|          `<klovServer>`          |             `url`             |      true      |     `http://localhost:1010`     |               Indicating URL of the server for reports               |
 
 </details>
 
