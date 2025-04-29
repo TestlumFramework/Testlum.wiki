@@ -161,7 +161,7 @@ For uploading files or sending multipart data formats.
 
 ### ⚙️ Command: `<shell>`
 
-The `<shell>` tag allows you to run shell scripts or specific shell commands as part of your Testlum scenario.
+The `<shell>` tag allows you to run shell scripts or specific shell commands as a part of your Testlum scenario.
 
 ### ⚙️ Parameters
 
