@@ -13,31 +13,31 @@ This section will guide you through the available web commands, their usage patt
 Testlum web commands are grouped into the following functional areas:
 
 > ### 🔹 [Interaction commands](#interaction-commands)
-> - [`click`](#-click)
-> - [`doubleClick`](#-doubleclick)
-> - [`input`](#-input)
-> - [`dropDown`](#-dropdown)
-> - [`hovers`](#-hover)
-> - [`hotKey`](#-hotkey)
-> - [`clear`](#-clear)
-> - [`dragAndDrop`](#-draganddrop)
+> - `click`
+> - `doubleClick`
+> - `input`
+> - `dropDown`
+> - `hovers`
+> - `hotKey`
+> - `clear`
+> - `dragAndDrop`
 
-> ### 🔹 [Navigation and Scrolling]()
-> - [`navigate`]()
-> - [`scroll`]()
-> - [`scrollTo`]()
-> - [`tab`]()
-> - [`switchToFrame`]()
+> ### 🔹 [Navigation and Scrolling](#-navigation-and-scrolling-commands)
+> - `navigate`
+> - `scroll`
+> - `scrollTo`
+> - `tab`
+> - `switchToFrame`
 
-> ### 🔹 [Assertions and Validation]()
-> - [`assert`]()
-> - [`image`]()
+> ### 🔹 [Assertions and Validation](#-assertions-and-validation-commands)
+> - `assert`
+> - `image`
 
-> ### 🔹 [Utilities and Enhancements]()
-> - [`javascript`]()
-> - [`wait`]()
-> - [`repeat`]()
-> - [`include`]()
+> ### 🔹 [Utilities and Enhancements](#-utilities-and-enhancements-commands)
+> - `javascript`
+> - `wait`
+> - `repeat`
+> - `include`
 
 ✅ Each category contains commands tailored to specific test actions, helping you quickly find and apply the right tool during scenario creation.
 
@@ -64,10 +64,11 @@ Testlum web commands are grouped into the following functional areas:
 > ✅ **Tip:**  
 > The `<web>` tag allows you to bundle multiple actions into a single sequence for easy navigation and interaction with a webpage.
 
+### Interaction Commands
+
 <details>
 <summary>Interaction Commands</summary>
 
-### Interaction Commands
 > This section describes commands that simulate user interactions, such as clicking, typing, hovering, and dragging elements.
 
 <details>
@@ -364,10 +365,10 @@ Drag-and-drop actions can also simulate file uploads by specifying the `fileName
 
 </details>
 
+# 🌍 Navigation and Scrolling Commands
+
 <details>
 <summary>Navigation and Scrolling Commands</summary>
-
-# 🌍 Navigation and Scrolling Commands
 
 This section covers commands that help you navigate between pages, scroll through content, and interact with frames.
 
@@ -581,10 +582,10 @@ The `switchToFrame` command allows you to switch the context to an iframe, eithe
 </details>
 </details>
 
+# ✅ Assertions and Validation Commands
+
 <details>
 <summary>Assertions and Validation Commands</summary>
-
-# ✅ Assertions and Validation Commands
 
 This section describes commands that help you validate whether elements are present, data is correct, or actions succeed on the page.
 
@@ -742,10 +743,10 @@ The `image` command captures a screenshot and compares it to an expected image, 
 
 </details>
 
+# ⚙️ Utilities and Enhancements Commands
+
 <details>
 <summary>Utilities and Enhancements</summary>
-
-# ⚙️ Utilities and Enhancements Commands
 
 This section describes commands that provide additional functionalities, such as running custom JavaScript, waiting for elements, and repeating actions.
 

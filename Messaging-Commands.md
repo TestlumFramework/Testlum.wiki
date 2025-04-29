@@ -12,10 +12,10 @@
 - 📤 [SMTP](#-smtp-command)
 - 📞 [Twilio](#-twilio-command)
 
+# 📧 `sendgrid`
+
 <details>
 <summary>SendGrid</summary>
-
-# 📧 `sendgrid`
 
 The `sendgrid` command allows you to interact with the SendGrid API inside your test scenarios.  
 You can send emails, retrieve statistics, manage templates, and more.
@@ -173,10 +173,10 @@ You can also specify URL query parameters:
 
 </details>
 
+# ✉️ SES (Simple Email Service) Command
+
 <details>
 <summary>SES</summary>
-
-# ✉️ SES (Simple Email Service) Command
 
 ## 🛠️ Overview
 
@@ -227,10 +227,10 @@ This tag is used to send an email using SES.
 
 </details>
 
+# 📤 SMTP Command
+
 <details>
 <summary>SMTP</summary>
-
-# 📤 SMTP Command
 
 ## 🛠️ Overview
 
@@ -269,10 +269,10 @@ This tag is responsible for sending SMTP emails with specified parameters.
 
 </details>
 
+# 📞 Twilio Command
+
 <details>
 <summary>Twilio</summary>
-
-# 📞 Twilio Command
 
 ## 🛠️ Overview
 

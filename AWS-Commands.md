@@ -7,10 +7,10 @@ Testlum supports a range of AWS services, including **S3** and **Lambda**, to he
 - 🛠️ [S3](#-s3-command)
 - ⚡ [Lambda](#-lambda-command)
 
+# 🛠️ S3 Command
+
 <details>
 <summary>S3</summary>
-
-# 🛠️ S3 Command
 
 ## 📖 Overview
 
@@ -92,10 +92,10 @@ The `file` commands are used to interact with **files** in S3.
 
 </details>
 
+# ⚡ Lambda Command
+
 <details>
 <summary>Lambda</summary>
-
-# ⚡ Lambda Command
 
 ## 📖 Overview
 

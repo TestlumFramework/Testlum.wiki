@@ -4,8 +4,8 @@ Testlum provides powerful tools for working with **ElasticSearch** and executing
 
 ## Supported Commands
 
-- 🔎 [ElasticSearch](#-elasticsearch-command)
-- 💻 [Shell](#-shell-command)
+- 🔎 `ElasticSearch`
+- 💻 `Shell`
 
 <details>
 <summary>ElasticSearch</summary>

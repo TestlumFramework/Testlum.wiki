@@ -13,10 +13,10 @@ You can query, validate, and manipulate data across several types of databases w
 - 🐘 [PostgreSQL](#-postgresql-database-integration)
 - 🔥 [Redis](#-redis-integration)
 
+# 📊 ClickHouse Database Integration
+
 <details>
 <summary>ClickHouse</summary>
-
-# 📊 ClickHouse Database Integration
 
 ## 📖 Overview
 
@@ -72,10 +72,10 @@ The `<clickhouse>` tag sends SQL queries to a ClickHouse database and optionally
 
 </details>
 
+# 🌿 DynamoDB Database Integration
+
 <details>
 <summary>DynamoDB</summary>
-
-# 🌿 DynamoDB Database Integration
 
 ## 📖 Overview
 
@@ -132,10 +132,10 @@ The `<dynamo>` tag sends operations to a DynamoDB table and optionally validates
 
 </details>
 
+# 🍃 MongoDB Database Integration
+
 <details>
 <summary>MongoDB</summary>
-
-# 🍃 MongoDB Database Integration
 
 ## 📖 Overview
 
@@ -191,10 +191,10 @@ The `<mongo>` tag is used to send operations to a MongoDB database and optionall
 
 </details>
 
+# 🐬 MySQL Database Integration
+
 <details>
 <summary>MySQL</summary>
-
-# 🐬 MySQL Database Integration
 
 ## 📖 Overview
 
@@ -250,10 +250,10 @@ The `<mysql>` tag sends SQL queries to a MySQL database and optionally validates
 
 </details>
 
+# 🏛️ Oracle Database Integration
+
 <details>
 <summary>Oracle DB</summary>
-
-# 🏛️ Oracle Database Integration
 
 ## 📖 Overview
 
@@ -308,10 +308,10 @@ The `<oracle>` tag sends SQL queries to an Oracle database and optionally valida
 
 </details>
 
+# 🐘 PostgreSQL Database Integration
+
 <details>
 <summary>PostgreSQL</summary>
-
-# 🐘 PostgreSQL Database Integration
 
 ## 📖 Overview
 
@@ -366,10 +366,10 @@ The `<postgres>` tag is used to execute SQL queries on a PostgreSQL database and
 
 </details>
 
+# 🔥 Redis Integration
+
 <details>
 <summary>Redis</summary>
-
-# 🔥 Redis Integration
 
 ## 📖 Overview
 

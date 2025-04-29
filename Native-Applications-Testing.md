@@ -6,9 +6,9 @@ The main difference is that all native-specific actions must be wrapped inside t
 
 > ⚡ **[Special for Native Testing:](#special-native-commands)**  
 > Native testing introduces **3 additional commands**:
-> - [`refresh`](#-refresh)
-> - [`swipe`](#-swipe)
-> - [`webview`](#-webview)
+> - `refresh`
+> - `swipe`
+> - `webview`
 
 > ⚠️ **Limitations in Native Testing:**  
 > The following commands available in web testing **are not supported** in native testing:

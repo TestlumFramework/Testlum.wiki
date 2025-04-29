@@ -9,10 +9,10 @@
 - 📦 [RabbitMQ](#-rabbitmq-command)
 - 📬 [SQS](#-sqs-command)
 
+# 🐘 Kafka Command
+
 <details>
 <summary>Kafka</summary>
-
-# 🐘 Kafka Command
 
 ## 📖 Overview
 
@@ -107,10 +107,10 @@ The `receive` command is used to **receive a message** from Kafka.
 
 </details>
 
+# 📦 RabbitMQ Command
+
 <details>
 <summary>RabbitMQ</summary>
-
-# 📦 RabbitMQ Command
 
 ## 📖 Overview
 
@@ -206,10 +206,10 @@ The `receive` command is used to **receive a message** from RabbitMQ.
 
 </details>
 
+# 📬 SQS Command
+
 <details>
 <summary>SQS</summary>
-
-# 📬 SQS Command
 
 ## 📖 Overview
 
