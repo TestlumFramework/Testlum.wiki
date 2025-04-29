@@ -18,10 +18,10 @@ The `elasticsearch` command allows you to perform operations on an Elasticsearch
 
 | **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
 |:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |      -      |       Description of the Elasticsearch operation.     |
-|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup.     |
-|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step.            |
-|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded). |
+|   `comment`   |       String       |      ✅       |      -      |       Description of the Elasticsearch operation     |
+|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup     |
+|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded) |
 
 ## 🛠️ Inside Elasticsearch Methods
 
@@ -39,9 +39,9 @@ Each Elasticsearch method block (`<post>`, `<get>`, `<put>`, `<delete>`, `<head>
 
 | Parameter |                       Description                       |
 |:---------:|:-------------------------------------------------------:|
-|  `code`   |      Expected HTTP response code (e.g., 200, 201).      |
-|  `file`   |    File with expected response data for validation.     |
-| `header`  | Name and expected value for response header validation. |
+|  `code`   |      Expected HTTP response code (e.g., 200, 201)      |
+|  `file`   |    File with expected response data for validation     |
+| `header`  | Name and expected value for response header validation |
 
 > ```xml
 > <response code="201" file="expected_2.json">
@@ -167,12 +167,12 @@ The `<shell>` tag allows you to run shell scripts or specific shell commands as 
 
 | **Parameter**  |   **Type**   | **Required** |                          **Description**                          |
 |:--------------:|:------------:|:------------:|:-----------------------------------------------------------------:|
-|   `comment`    |    String    |      ✅       |        Description of the shell command or script action.         |
-|     `file`     |    String    |      ✅       | Expected file containing results or output for the shell command. |
-|  `shellFile`   |    String    |      ✅       |             Name of the shell script file to execute.             |
-| `shellCommand` |    String    |      ✅       |           List of individual shell commands to execute.           |
-|  `condition`   |   Boolean    |      ❌       |      Condition to determine if this step should be executed.      |
-|  `threshold`   | Integer (ms) |      ❌       |         Maximum allowed execution time (in milliseconds).         |
+|   `comment`    |    String    |      ✅       |        Description of the shell command or script action         |
+|     `file`     |    String    |      ✅       | Expected file containing results or output for the shell command |
+|  `shellFile`   |    String    |      ✅       |             Name of the shell script file to execute             |
+| `shellCommand` |    String    |      ✅       |           List of individual shell commands to execute           |
+|  `condition`   |   Boolean    |      ❌       |      Condition to determine if this step should be executed      |
+|  `threshold`   | Integer (ms) |      ❌       |         Maximum allowed execution time (in milliseconds)         |
 
 ### 🧩 Example Usage — Shell Command
 
