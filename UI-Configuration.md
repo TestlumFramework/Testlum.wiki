@@ -14,7 +14,7 @@ Inside this command, you can configure all settings that needed to conduct the W
 
 Testlum supports testing for [different browsers](./Supported-Technologies#-Browser-Integration).
 
-> Let's quickly check the structure of web configuration and then go through each command
+> Let's quickly check the structure of web configuration and then go through each command.
 > ```xml
 > <web enabled="false">
 >     <baseUrl>http://localhost:3000</baseUrl>
@@ -41,11 +41,11 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```web```
 
-> It is entry point command to set up configurations for web testing
+> It is entry point command to set up configurations for web testing.
 
 | **Attribute** | **Type** | **Required** | **Default** |                       **Description**                       |
 |:-------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the configuration for web testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the configuration for web testing is enabled or not |
 
 ### ```baseUrl```
 
@@ -67,7 +67,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 | **Attribute** | **Type** | **Required** | **Default** |                         **Description**                         |
 |:-------------:|:--------:|:------------:|:-----------:|:---------------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the making screenshot for web testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the making screenshot for web testing is enabled or not |
 
 ### ```elementAutowait```
 
@@ -95,11 +95,11 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 |     **Attribute**      | **Type** | **Required** | **Default** |                                                  **Description**                                                  |
 |:----------------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------:|
-|         alias          |  String  |     true     |   DEFAULT   |                                       you can give an Alias to any browser                                        |
-| maximizedBrowserWindow | Boolean  |     true     |    false    |                  when selected true, test scenarios will be executed on maximized browser window                  |
-|      headlessMode      | Boolean  |     true     |    false    | when selected true, browser window will be shown during test execution (available only for Chrome, Edge, Firefox) |
-|   browserWindowSize    |  String  |    false     |      -      |               when selected true, you can choose any window size for your UI test. Format: 1536x864               |
-|        enabled         | Boolean  |     true     |    false    |                                   whether configured browser is enabled or not                                    |
+|         alias          |  String  |     true     |   DEFAULT   |                                       You can give an Alias to any browser                                        |
+| maximizedBrowserWindow | Boolean  |     true     |    false    |                  When selected true, test scenarios will be executed on maximized browser window                  |
+|      headlessMode      | Boolean  |     true     |    false    | When selected true, browser window will be shown during test execution (available only for Chrome, Edge, Firefox) |
+|   browserWindowSize    |  String  |    false     |      -      |               When selected true, you can choose any window size for your UI test. Format: 1536x864               |
+|        enabled         | Boolean  |     true     |    false    |                                   Whether configured browser is enabled or not                                    |
 
 <details>
 <summary>Browser Types</summary>
@@ -114,24 +114,24 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 | **Attribute** | **Type** | **Required** |        **Default**         |                                        **Description**                                        |
 |:-------------:|:--------:|:------------:|:--------------------------:|:---------------------------------------------------------------------------------------------:|
-| driverVersion |  String  |    false     | last stable driver version | is used to identify driver version of web browser, that you want to use while test execution. |
+| driverVersion |  String  |    false     | last stable driver version | Is used to identify driver version of web browser, that you want to use while test execution |
 
 #### ```remoteBrowser```
 > It is a command to configure remote browser settings that allows execute WEB test scenarios on remote web server.
 
 |  **Attribute**   | **Type** | **Required** | **Default** |                         **Description**                          |
 |:----------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------:|
-|  browserVersion  |  String  |     true     |      -      | here you can enter version of the browser, that you want to use. |
-| remoteBrowserURL |  String  |     true     |      -      |     attribute to place URL Selenium Grid for remote browser.     |
+|  browserVersion  |  String  |     true     |      -      | Here you can enter version of the browser, that you want to use |
+| remoteBrowserURL |  String  |     true     |      -      |     Attribute to place URL Selenium Grid for remote browser     |
 
 #### ```browserInDocker```
 > It is a command to configure browser in dockersettings.
 
 | **Attribute**  | **Type** | **Required** | **Default** |                                                                                                     **Description**                                                                                                     |
 |:--------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
-| browserVersion |  String  |     true     |      -      |                                                                            here you can enter version of the browser, that you want to use.                                                                             |
-| dockerNetwork  |  String  |     true     |      -      |                                                                                            is used to enter docker network.                                                                                             |
-|   enableVNC    | Boolean  |    false     |    false    | when selected true, record of test execution will be saved on your computer and when selected false, record of test execution will not be saved on your computer, but you can see results of tests in logs and reports. |
+| browserVersion |  String  |     true     |      -      |                                                                            Here you can enter version of the browser, that you want to use                                                                             |
+| dockerNetwork  |  String  |     true     |      -      |                                                                                            Is used to enter docker network                                                                                             |
+|   enableVNC    | Boolean  |    false     |    false    | When selected true, record of test execution will be saved on your computer and when selected false, record of test execution will not be saved on your computer, but you can see results of tests in logs and reports |
 
 
 #### ```browserStack```
@@ -139,9 +139,9 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 | **Attribute**  | **Type** | **Required** | **Default** |                         **Description**                          |
 |:--------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------:|
-| browserVersion |  String  |     true     |      -      | here you can enter version of the browser, that you want to use. |
-|       os       |  String  |     true     |      -      |                        is to identify OS.                        |
-|   osVersion    |  String  |     true     |      -      |                    is to identify OS version.                    |
+| browserVersion |  String  |     true     |      -      | Here you can enter version of the browser, that you want to use |
+|       os       |  String  |     true     |      -      |                        Is to identify OS                        |
+|   osVersion    |  String  |     true     |      -      |                    Is to identify OS version                    |
 
 </details>
 
@@ -155,8 +155,8 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 | **Attribute** | **Type** | **Required** | **Default** |          **Description**          |
 |:-------------:|:--------:|:------------:|:-----------:|:---------------------------------:|
-|     name      |  String  |     true     |      -      | is used to enter capability name  |
-|     value     |  String  |     true     |      -      | value for the specific capability |
+|     name      |  String  |     true     |      -      | Is used to enter capability name  |
+|     value     |  String  |     true     |      -      | Value for the specific capability |
 
 
 </details>
