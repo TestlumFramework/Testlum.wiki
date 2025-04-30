@@ -62,6 +62,7 @@
 > - Validity of variations and their correct transfer to the scenario
 > - Matching the paths and names of transferred files
 > - Check for required files and folders to run test scenarios
+
 > All of the above steps are processed and initialized before each test scenario run. If an error is detected, the scenarios will not be launched, with the output of the corresponding error and indication of: directory, path, file name, and the nature of the error.
 > 
 > *Pros:*
