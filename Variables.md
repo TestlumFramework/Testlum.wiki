@@ -34,7 +34,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > ```
 
 #### `constant`
-> You can create constant variables
+> You can create constant variables.
 > ```xml
 > <var comment="Create variable with constant value" name="email">
 >     <constant value="'test@gmail.com'"/>
@@ -42,7 +42,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > ```
 
 #### `expression`
-> You can create variables with expressions. Like in example to store only first letter from email
+> You can create variables with expressions. Like in example to store only first letter from email.
 > ```xml
 > <var comment="Create variable with expression" name="t">
 >     <expression value="'{{email}}'.toString.charAt(0)"/>
@@ -96,7 +96,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > ```
 
 #### `file`
-> You can also create variable from file content
+> You can also create variable from file content.
 > ```xml
 > <var comment="Create variable from file" name="var">
 >     <file fileName="text.txt"/>
@@ -141,7 +141,7 @@ Additional types supported inside `<web>`:
 > ```
 
 #### `element`
-> If `element` is present on the page, then value of the variable will be `true`. Otherwise, value will be `false`.
+> If element is `present` on the page, then value of the variable will be `true`. Otherwise, value will be `false`.
 > ```xml
 > <var comment="Check that element is present on the page" name="elemIsPresent">
 >     <element>
