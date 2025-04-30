@@ -214,34 +214,34 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```mobilebrowser```
 
-> It is entry point command to set up configurations for mobile browser testing
+> It is entry point command to set up configurations for mobile browser testing.
 
 | **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
 |:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the configuration for mobile browser testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the configuration for mobile browser testing is enabled or not |
 
 ### ```baseUrl```
 
 > It is a command for placing the base URL of the system under test.
 >
-> All Your interactions with in each test scenario will start from this mobile browser page.
+> All your interactions with in each test scenario will start from this mobile browser page.
 
 ### ```takeScreenshots```
 
-> It is used to choose whether to make screenshots for each mobile browser test step or not
+> It is used to choose whether to make screenshots for each mobile browser test step or not.
 >
 > Screenshots will be taken after each individual step of the test and will be saved **in the same folder** where the
 > test scenario is found.
 
 | **Attribute** | **Type** | **Required** | **Default** |                              **Description**                               |
 |:-------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the making screenshot for mobile browser testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the making screenshot for mobile browser testing is enabled or not |
 
 ### ```elementAutowait```
 
-> It is a command to configure auto wait for UI elements
+> It is a command to configure auto wait for UI elements.
 >
-> Testlum wil automatically wait provided time in case of failure to immediately find an element on the page before returning an error
+> Testlum will automatically wait provided time in case of failure to immediately find an element on the page before returning an error.
 
 | **Attribute** | **Type** | **Required** | **Default** |   **Description**   |
 |:-------------:|:--------:|:------------:|:-----------:|:-------------------:|
@@ -249,11 +249,11 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```connection```
 
-> It is a command where you can choose different ways to connect and configure device for testing
+> It is a command where you can choose different ways to connect and configure device for testing.
 >
-> Currently, we are supporting next connections: ```browserStack``` ```appium```
+> Currently, we are supporting next connections: ```browserStack```, ```appium```.
 > 
-> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing)
+> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing).
 
 <details>
 <summary>Supported way of Connection</summary>
@@ -264,7 +264,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 ### ```browserStack```
 > This command indicates that this configuration is for using BrowserStack for testing.
 > 
-> [Details how to set up Your BrowserStack account](#browserstack-login)
+> [Details how to set up your BrowserStack account](#browserstack-login).
 
 ### ```appiumServer```
 > This command indicates that this configuration is for using Appium Server for testing.
@@ -276,16 +276,16 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 <summary>Devices</summary>
 
 ### ```devices```
-> Command where you can declare multiple devices and where you can easily switch between them
+> Command where you can declare multiple devices and where you can easily switch between them.
 
 #### ```device```
-> This element may contain configurations or settings related to the devices on which you want to perform mobile testing
+> This element may contain configurations or settings related to the devices on which you want to perform mobile testing.
 
 | **Attribute** | **Type** | **Required** | **Default** |                          **Description**                           |
 |:-------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------:|
-| platformName  |  String  |     true     |      -      |                  option to choose Android or iOS                   |
-|     alias     |  String  |     true     |      -      |                you must give an Alias to any device                |
-|    enabled    | Boolean  |     true     |    false    | he ability to choose whether this device will be connected or not. |
+| platformName  |  String  |     true     |      -      |                  Option to choose Android or iOS                   |
+|     alias     |  String  |     true     |      -      |                You must give an Alias to any device                |
+|    enabled    | Boolean  |     true     |    false    | The ability to choose whether this device will be connected or not |
 
 </details>
 
@@ -293,7 +293,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 <summary>Capabilities</summary>
 
 ### ```appiumCapabilities```
-> This command indicates the Appium server configuration
+> This command indicates the Appium server configuration.
 
 <details>
 <summary>Appium Capabilities</summary>
@@ -305,14 +305,14 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 > Specifies the version of the mobile operating system.
 
 #### ```udid```
-> the UDID (Unique Device Identifier) is typically used for identifying the specific device when running tests.
+> The UDID (Unique Device Identifier) is typically used for identifying the specific device when running tests.
 >
-> If the simulator is running, you can find UDID by executing the command in the terminal - adb devices
+> If the simulator is running, you can find UDID by executing the command in the terminal - adb devices.
 
 </details>
 
 ### ```browserStackCapabilities```
-> This command indicates the Browser Stack configuration
+> This command indicates the Browser Stack configuration.
 
 <details>
 <summary>Browser Stack Capabilities</summary>
@@ -326,7 +326,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 </details>
 
 ### ```capabilities```
-> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports
+> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports.
 
 <details>
 <summary>Capabilities</summary>
@@ -335,8 +335,8 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 | **Attribute** | **Type** | **Required** | **Default** |          **Description**          |
 |:-------------:|:--------:|:------------:|:-----------:|:---------------------------------:|
-|     name      |  String  |     true     |      -      | is used to enter capability name  |
-|     value     |  String  |     true     |      -      | value for the specific capability |
+|     name      |  String  |     true     |      -      | Is used to enter capability name  |
+|     value     |  String  |     true     |      -      | Value for the specific capability |
 
 </details>
 
@@ -349,7 +349,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 > Allows to set and use any browser options argument for test execution.
 
 #### ```argument```
-> here you can enter needed browser options argument
+> Here you can enter needed browser options argument.
 
 </details>
 </details>
@@ -363,7 +363,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 Inside this command you are able to configure all settings that needed to conduct native test scenario.
 
-> Let's quickly check the structure of native configuration and then go through each command
+> Let's quickly check the structure of native configuration and then go through each command.
 > ```xml
 > <native enabled="false">
 >         <takeScreenshots enabled="false"/>
@@ -398,28 +398,28 @@ Inside this command you are able to configure all settings that needed to conduc
 
 ### ```native```
 
-> It is entry point command to set up configurations for native testing
+> It is entry point command to set up configurations for native testing.
 
 | **Attribute** | **Type** | **Required** | **Default** |                        **Description**                         |
 |:-------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the configuration for native testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the configuration for native testing is enabled or not |
 
 ### ```takeScreenshots```
 
-> It is used to choose whether to make screenshots for each native test step or not
+> It is used to choose whether to make screenshots for each native test step or not.
 >
 > Screenshots will be taken after each individual step of the test and will be saved **in the same folder** where the
 > test scenario is found.
 
 | **Attribute** | **Type** | **Required** | **Default** |                          **Description**                           |
 |:-------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------:|
-|    enabled    | Boolean  |     true     |    false    | whether the making screenshot for native testing is enabled or not |
+|    enabled    | Boolean  |     true     |    false    | Whether the making screenshot for native testing is enabled or not |
 
 ### ```elementAutowait```
 
-> It is a command to configure auto wait for UI elements
+> It is a command to configure auto wait for UI elements.
 >
-> Testlum wil automatically wait provided time in case of failure to immediately find an element on the page before returning an error
+> Testlum will automatically wait provided time in case of failure to immediately find an element on the page before returning an error.
 
 | **Attribute** | **Type** | **Required** | **Default** |   **Description**   |
 |:-------------:|:--------:|:------------:|:-----------:|:-------------------:|
@@ -427,11 +427,11 @@ Inside this command you are able to configure all settings that needed to conduc
 
 ### ```connection```
 
-> It is a command where you can choose different ways to connect and configure device for testing
+> It is a command where you can choose different ways to connect and configure device for testing.
 >
-> Currently, we are supporting next connections: ```browserStack``` ```appium```
+> Currently, we are supporting next connections: ```browserStack```, ```appium```.
 >
-> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing)
+> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing).
 
 <details>
 <summary>Supported way of Connection</summary>
@@ -442,7 +442,7 @@ Inside this command you are able to configure all settings that needed to conduc
 ### ```browserStack```
 > This command indicates that this configuration is for using BrowserStack for testing.
 >
-> [Details how to set up Your BrowserStack account]
+> [Details how to set up your BrowserStack account]
 
 ### ```appiumServer```
 > This command indicates that this configuration is for using Appium Server for testing.
@@ -454,16 +454,16 @@ Inside this command you are able to configure all settings that needed to conduc
 <summary>Devices</summary>
 
 ### ```devices```
-> Command where you can declare multiple devices and where you can easily switch between them
+> Command where you can declare multiple devices and where you can easily switch between them.
 
 #### ```device```
-> This element may contain configurations or settings related to the devices on which you want to perform mobile testing
+> This element may contain configurations or settings related to the devices on which you want to perform mobile testing.
 
 | **Attribute** | **Type** | **Required** | **Default** |                          **Description**                           |
 |:-------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------:|
-| platformName  |  String  |     true     |      -      |                  option to choose Android or iOS                   |
-|     alias     |  String  |     true     |      -      |                you must give an Alias to any device                |
-|    enabled    | Boolean  |     true     |    false    | he ability to choose whether this device will be connected or not. |
+| platformName  |  String  |     true     |      -      |                  Option to choose Android or iOS                   |
+|     alias     |  String  |     true     |      -      |                You must give an Alias to any device                |
+|    enabled    | Boolean  |     true     |    false    | The ability to choose whether this device will be connected or not |
 
 </details>
 
@@ -471,7 +471,7 @@ Inside this command you are able to configure all settings that needed to conduc
 <summary>Capabilities</summary>
 
 ### ```appiumCapabilities```
-> This command indicates the Appium server configuration
+> This command indicates the Appium server configuration.
 
 <details>
 <summary>Appium Capabilities</summary>
@@ -483,12 +483,12 @@ Inside this command you are able to configure all settings that needed to conduc
 > Specifies the version of the mobile operating system.
 
 #### ```udid```
-> the UDID (Unique Device Identifier) is typically used for identifying the specific device when running tests.
+> The UDID (Unique Device Identifier) is typically used for identifying the specific device when running tests.
 >
-> If the simulator is running, you can find UDID by executing the command in the terminal - adb devices
+> If the simulator is running, you can find UDID by executing the command in the terminal - adb devices.
 
 #### ```appPackage```
-> specifies the package name of the Android app you want to test. This is required when testing Android apps.
+> Specifies the package name of the Android app you want to test. This is required when testing Android apps.
 
 #### ```appActivity```
 > defines the main activity within the Android app that you want to launch. It's also used in Android app testing.
@@ -496,7 +496,7 @@ Inside this command you are able to configure all settings that needed to conduc
 </details>
 
 ### ```browserStackCapabilities```
-> This command indicates the Browser Stack configuration
+> This command indicates the Browser Stack configuration.
 
 <details>
 <summary>Browser Stack Capabilities</summary>
@@ -508,18 +508,18 @@ Inside this command you are able to configure all settings that needed to conduc
 > Specifies the version of the mobile operating system.
 
 #### ```app```
-> refers to the mobile application (APK or IPA file) you want to test. You provide the key that you get when you download the application to the browser stack.
+> Refers to the mobile application (APK or IPA file) you want to test. You provide the key that you get when you download the application to the browser stack.
 
 #### ```googlePlayLogin```
-> Command to automatically login into your Google Play account
+> Command to automatically login into your Google Play account.
 > 
-> * ```email``` - Email from Google Play account
+> * ```email``` - Email from Google Play account.
 > * ```password``` - Password from Google Play account.
 
 </details>
 
 ### ```capabilities```
-> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports
+> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports.
 
 <details>
 <summary>Capabilities</summary>
@@ -528,8 +528,8 @@ Inside this command you are able to configure all settings that needed to conduc
 
 | **Attribute** | **Type** | **Required** | **Default** |          **Description**          |
 |:-------------:|:--------:|:------------:|:-----------:|:---------------------------------:|
-|     name      |  String  |     true     |      -      | is used to enter capability name  |
-|     value     |  String  |     true     |      -      | value for the specific capability |
+|     name      |  String  |     true     |      -      | Is used to enter capability name  |
+|     value     |  String  |     true     |      -      | Value for the specific capability |
 
 </details>
 
@@ -542,7 +542,7 @@ Inside this command you are able to configure all settings that needed to conduc
 > Allows to set and use any browser options argument for test execution.
 
 #### ```argument```
-> here you can enter needed browser options argument
+> Here you can enter needed browser options argument.
 
 </details>
 </details>
@@ -555,7 +555,7 @@ Inside this command you are able to configure all settings that needed to conduc
 <summary>BrowserStack Login Configuration</summary>
 
 ### ```browserStackLogin```
-> Inside this command you are able to set BrowserStack credentials that needed to conduct test scenario on BrowserStack
+> Inside this command you are able to set BrowserStack credentials that needed to conduct test scenario on BrowserStack.
 > ```xml
 > <browserStackLogin>
 >         <username>...</username>
@@ -564,9 +564,9 @@ Inside this command you are able to configure all settings that needed to conduc
 > ```
 
 #### ```username```
-> Username from the Stack browser which can be found by path: Account & Profile/View profile
+> Username from the Stack browser which can be found by path: Account & Profile/View profile.
 
 #### ```accessKey```
-> Access Key from the Stack browser which can be found by path: Account & Profile/View profile
+> Access Key from the Stack browser which can be found by path: Account & Profile/View profile.
 
 </details>
