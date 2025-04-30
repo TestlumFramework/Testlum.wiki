@@ -162,9 +162,9 @@
 
 > ⚠️ **How to deal with set up errors**
 > 
-> If there is a driver error when launching the emulator for a mobile browser, the following will help you
-> - You need to go to the site https://chromedriver.chromium.org/downloads and download your version of your Chrome driver in the emulator
-> - The downloaded Chrome driver needs to be thrown into this path
+> If there is a driver error when launching the emulator for a mobile browser, the following will help you:
+> - You need to go to the site https://chromedriver.chromium.org/downloads and download your version of your Chrome driver in the emulator.
+> - The downloaded Chrome driver needs to be thrown into this path.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/hlpw1hutbwicrhwzl5eby8qsnalk3sjqn177uwtbfppkauf2ywllbpnj7jxn0qs8.png">
