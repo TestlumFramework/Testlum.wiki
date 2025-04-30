@@ -48,9 +48,9 @@
 
 
 > ## The sequence of running scenarios
-> If the `run scenarios by tag config` is `enabled`, scenarios will be run according to tag groups in alphabetical order of tags, and if multiple tests are related to the same tag, they will also be run in alphabetical order. If there are several tags on one scenario, the first one will be used as a basis
+> If the `run scenarios by tag config` is `enabled`, scenarios will be run according to tag groups in alphabetical order of tags, and if multiple tests are related to the same tag, they will also be run in alphabetical order. If there are several tags on one scenario, the first one will be used as a basis.
 > 
-> If the `run scenarios by tag config` is `disabled`, all necessary scenarios will be launched alphabetically, as they are in folders
+> If the `run scenarios by tag config` is `disabled`, all necessary scenarios will be launched alphabetically, as they are in folders.
 
 > ## Error processing
 > Before checking scenarios for statuses, Testlum performs a global initialization of all test scenarios for validity.
@@ -62,10 +62,10 @@
 > - Validity of variations and their correct transfer to the scenario
 > - Matching the paths and names of transferred files
 > - Check for required files and folders to run test scenarios
-> - All of the above steps are processed and initialized before each test scenario run. If an error is detected, the scenarios will not be launched, with the output of the corresponding error and indication of: directory, path, file name, and the nature of the error.
+> All of the above steps are processed and initialized before each test scenario run. If an error is detected, the scenarios will not be launched, with the output of the corresponding error and indication of: directory, path, file name, and the nature of the error.
 > 
 > *Pros:*
 > 
-> - The user is always aware of the validity of their test scenarios and test data
-> - Elimination of bugs on early stages
-> - Tests’ stability
+> - The user is always aware of the validity of their test scenarios and test data.
+> - Elimination of bugs on early stages.
+> - Tests’ stability.
