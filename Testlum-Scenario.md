@@ -2,7 +2,7 @@
 
 > To move forward, make sure you familiarize yourself with the [Testlum Structure](./Testlum-Strucure)
 
-> Every `scenario.xml` has based initial structure
+> Every `scenario.xml` has based initial structure.
 > ```xml
 > <scenario>
 > 
@@ -21,7 +21,7 @@
 > 
 > </scenario>
 >```
-> And after `settings` section You can add needed commands.
+> And after `settings` section you can add needed commands.
 
 ### `overview`
 |  **Element**  |  **Type**  | **Required** |  **Default**  |                                 **Description**                                 |
