@@ -133,7 +133,7 @@ Stay structured and your automation will scale with no pain! 🚀
 <details>
 <summary>Locators</summary>
 
-> `locators` - folder, where element locators are stored (For interaction with WEB).
+> `locators` - folder, where element locators are stored (for interaction with WEB).
 >```
 > main-test-resources-folder/
 > ├──locators/
