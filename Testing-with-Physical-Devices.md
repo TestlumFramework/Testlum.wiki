@@ -27,7 +27,7 @@ Usually, all the devices install drivers automatically once they are connected t
 
 > If your device manufacturer is Google, you can install your USB drivers from Android Studio.
 > 
-> - Open Android Studio and go to `Settings > Languages&Frameworks > Android SDK`
+> - Open Android Studio and go to `Settings > Languages&Frameworks > Android SDK`.
 > - In the window that opens, select the `SDK Tools` tab, check the box `Google USB Driver`, and click `Apply`.
 
 > For other devices:
@@ -65,9 +65,9 @@ Fill in the following tags:
 
 |       **Tag**       | **Description**                                                       |
 |:-------------------:|:----------------------------------------------------------------------|
-|   `<deviceName>`    | Copy the device name from Android Studio and paste it.                |
-| `<platformVersion>` | Find it on your device (Settings ➔ About phone) or in Android Studio. |
-|      `<udid>`       | Run `adb devices` in your CLI and copy the device ID.                 |
+|   `<deviceName>`    | Copy the device name from Android Studio and paste it                |
+| `<platformVersion>` | Find it on your device (Settings ➔ About phone) or in Android Studio |
+|      `<udid>`       | Run `adb devices` in your CLI and copy the device ID                 |
 
 ⚡ Launch Appium Server
 
