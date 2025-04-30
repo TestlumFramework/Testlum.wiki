@@ -98,7 +98,7 @@ Stay structured and your automation will scale with no pain! 🚀
 > - patches
 > - variations
 
-> `credentials` - Folder for storing system user data for authorization within the test scenario.
+> `credentials` - folder for storing system user data for authorization within the test scenario.
 > ```json
 > {
 >     "password": "Qwerty12@",
@@ -106,13 +106,13 @@ Stay structured and your automation will scale with no pain! 🚀
 > }
 > ```
 
-> `javascript` - Folder to store JS files for `javascript` command that uses these files.
+> `javascript` - folder to store JS files for `javascript` command that uses these files.
 > ```javascript
 > const link = document.querySelector('a[href="/tables"]');
 > link.click();
 > ```
 
-> `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson`, `shell` and others).
+> `patches` - folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson`, `shell` and others).
 > ```sql
 > INSERT INTO t_role (id, name, description, enabled)
 > VALUES (1, 'ADMIN', 'Owner company', true),
@@ -120,7 +120,7 @@ Stay structured and your automation will scale with no pain! 🚀
 > (3, 'SUPERUSER', 'Lawyer company', true);
 > ```
 
-> `variations` - Folder in which a data set is created and stored for interacting with the commands in test scenarios (in the `csv` format).
+> `variations` - folder in which a data set is created and stored for interacting with the commands in test scenarios (in the `csv` format).
 > ```text
 > firstName,lastName
 > John,Jarlet
