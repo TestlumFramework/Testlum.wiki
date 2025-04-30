@@ -56,11 +56,11 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 ### ```browserSettings```
 
 > It is a command where you can set up details for conducting your web test scenario, such as ```takeScreenshots```,
-```elementAutowait``` and ```browsers```
+```elementAutowait``` and ```browsers```.
 
 ### ```takeScreenshots```
 
-> It is used to choose whether to make screenshots for each UI test step or not
+> It is used to choose whether to make screenshots for each UI test step or not.
 >
 > Screenshots will be taken after each individual step of the test and will be saved **in the same folder** where the
 > test scenario is found.
