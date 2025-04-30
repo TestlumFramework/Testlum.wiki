@@ -140,7 +140,7 @@
 > </connection>
 > ```
 
-> Click on “Edit configuration”.
+> Click on “Edit configurations”.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/2c5czzqrz63ccdrmcjd0wnrhnh5n21sqfyf1a1weieqovinzqjy9qgonorx7fa6c.png">
