@@ -146,8 +146,8 @@ Stay structured and your automation will scale with no pain! 🚀
 >```
 
 > Inside of locators folder should be such folders as:
-> - `component` - a folder for storing locators that refers to the footer, and header elements of the pages. (It is recommended to separate these locators for structuredness and ease of use)
-> - `pages` - a folder in which the locators of a particular page are stored
+> - `component` - a folder for storing locators that refers to the footer and header elements of the pages. (It is recommended to separate these locators for structuredness and ease of use).
+> - `pages` - a folder in which the locators of a particular page are stored.
 
 </details>
 
