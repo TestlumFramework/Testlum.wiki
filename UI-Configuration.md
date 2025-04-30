@@ -2,7 +2,7 @@
 
 ```ui.xml``` - is a file, where you can set configurations for the WEB, Native, and Mobile Browser tests.
 
-Below You can find detailed explanation of configuration for [WEB](#WEB), [Mobile Browser](#Mobile-Browser)
+Below you can find detailed explanation of configuration for [WEB](#WEB), [Mobile Browser](#Mobile-Browser)
 and [Native Applications](#Native-Applications) testing.
 
 ## WEB
