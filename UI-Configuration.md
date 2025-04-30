@@ -71,9 +71,9 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```elementAutowait```
 
-> It is a command to configure auto wait for UI elements
+> It is a command to configure auto wait for UI elements.
 >
-> Testlum wil automatically wait provided time in case of failure to immediately find an element on the page before returning an error
+> Testlum will automatically wait provided time in case of failure to immediately find an element on the page before returning an error.
 
 | **Attribute** | **Type** | **Required** | **Default** |   **Description**   |
 |:-------------:|:--------:|:------------:|:-----------:|:-------------------:|
@@ -81,9 +81,9 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```browsers```
 
-> It is a command where you can choose different browsers for your UI test
+> It is a command where you can choose different browsers for your UI test.
 >
-> Currently, we are supporting next browsers: ```chrome``` ```edge``` ```safari``` ```opera``` ```firefox```
+> Currently, we are supporting next browsers: ```chrome```, ```edge```, ```safari```, ```opera```, ```firefox```.
 
 <details>
 <summary>Supported Browsers and Configuration</summary>
