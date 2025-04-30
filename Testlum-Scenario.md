@@ -26,11 +26,11 @@
 ### `overview`
 |  **Element**  |  **Type**  | **Required** |  **Default**  |                                 **Description**                                 |
 |:-------------:|:----------:|:------------:|:-------------:|:-------------------------------------------------------------------------------:|
-| `description` |   String   |     true     |       -       |          A short text describing the purpose or idea of the scenario.           |
-|    `name`     |   String   |     true     |       -       |                    A custom internal name for the scenario.                     |
-|  `developer`  |   String   |    false     |       -       |            Name of the developer or author who created the scenario.            |
-|    `jira`     |   String   |    false     |       -       |  Link to a related JIRA ticket for tracking the scenario's requirement or bug.  |
-|    `link`     |   String   |    false     |       -       |       External link (for example, a documentation or feature spec link).        |
+| `description` |   String   |     true     |       -       |          A short text describing the purpose or idea of the scenario           |
+|    `name`     |   String   |     true     |       -       |                    A custom internal name for the scenario                     |
+|  `developer`  |   String   |    false     |       -       |            Name of the developer or author who created the scenario            |
+|    `jira`     |   String   |    false     |       -       |  Link to a related JIRA ticket for tracking the scenario's requirement or bug  |
+|    `link`     |   String   |    false     |       -       |       External link (for example, a documentation or feature spec link)        |
 
 ### `settings`
 
@@ -41,10 +41,10 @@
 
 |          **Attribute**           |  **Type**  |  **Required**  | **Default** |                                  **Description**                                  |
 |:--------------------------------:|:----------:|:--------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|            `onlyThis`            |  Boolean   |     false      |   `false`   |  If `true`, only this scenario (or multiple scenarios with `onlyThis`) will run.  |
-|             `active`             |  Boolean   |     false      |   `true`    |         Indicates whether the scenario should be collected and executed.          |
-|         `showInRecorder`         |  Boolean   |     false      |   `false`   |          Controls whether the scenario is visible in the Recorder tool.           |
-|        `truncateStorages`        |  Boolean   |     false      |   `false`   |            If `true`, clears all storage before running the scenario.             |
+|            `onlyThis`            |  Boolean   |     false      |   `false`   |  If `true`, only this scenario (or multiple scenarios with `onlyThis`) will run  |
+|             `active`             |  Boolean   |     false      |   `true`    |         Indicates whether the scenario should be collected and executed          |
+|         `showInRecorder`         |  Boolean   |     false      |   `false`   |          Controls whether the scenario is visible in the Recorder tool           |
+|        `truncateStorages`        |  Boolean   |     false      |   `false`   |            If `true`, clears all storage before running the scenario             |
 
 
 > ## The sequence of running scenarios
