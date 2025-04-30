@@ -59,7 +59,7 @@
 > 
 > - `deviceName` – field that represent the name of the emulator. It is setted up automatically by default as the name of the device and API version.
 > - `platformVersion` – version of the Android that is installed on the device.
-> - `udid` – unique Device Identifier. Emulator-5554 is default UDID for an Android device.
+> - `udid` – Unique Device Identifier. Emulator-5554 is default UDID for an Android device.
 > - `appPackage` – app package name.
 > - `appActivity` – app activity that found in 14 steps or if it does not work, then you can download the "apk info" application to the device and find an activity with the name MainActivity or HomeActivity.
 >
