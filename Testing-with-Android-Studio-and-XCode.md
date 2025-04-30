@@ -180,14 +180,14 @@
 
 > ⚠️ **For iOS testing, it is needed to download [appium web driver agent](https://github.com/appium/WebDriverAgent/releases).**
 > - Choose the latest release download it and unzip it.
-> - Go to the Appium server. Right-click on it, choose “Show package content”
-> - Open “Contents”
-> - Open “Resources”
-> - Open “App”
-> - Open “Node modules”
-> - Open “Appium”
-> - Open “Node modules”
-> - Here delete all old files in appium-webdriveragent and paste new ones from that folder which was downloaded in the first step
+> - Go to the Appium server. Right-click on it, choose “Show package content”.
+> - Open “Contents”.
+> - Open “Resources”.
+> - Open “App”.
+> - Open “Node modules”.
+> - Open “Appium”.
+> - Open “Node modules”.
+> - Here delete all old files in appium-webdriveragent and paste new ones from that folder which was downloaded in the first step.
 > 
 > To finish setting up just relaunch Appium server. Start Appium server, fill in the config and the iOS simulator is ready for the test.
 > Type to search, ESC to discardType to search, ESC to discardType to search, ESC to discard.
