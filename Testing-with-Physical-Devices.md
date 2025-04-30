@@ -41,7 +41,7 @@ Usually, all the devices install drivers automatically once they are connected t
 
 > ⚠️ Note: If you have not yet installed and configured [Android Studio](https://developer.android.com/studio), please do it to continue with real device testing.
 
-Open Android Studio and create a new project, then name it
+Open Android Studio and create a new project, then name it.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/tu5y2djzxpzau5teh1u4d0lfjo9jhqzh0kqehc37xfl8ayclwac75ew4uuotwz3b.png">
