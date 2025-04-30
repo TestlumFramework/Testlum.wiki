@@ -7,7 +7,7 @@ Here you will find detailed documentation to help you work with the different ar
 
 > - [Testlum Scenario](./Testlum-Scenario) - Learn how to design, structure, and execute Testlum Scenarios effectively.
 > - [General Commands](./General-Commands) - Core commands used across all platforms and services.
-> - [Web Testing](./UI-Testing) - Learn more about `locators` collecting. Explore guides for `Web`, `Mobile Browser` and `Native` testing with Testlum.
+> - [UI Testing](./UI-Testing) - Learn more about `locators` collecting. Explore guides for `Web`, `Mobile Browser` and `Native` testing with Testlum.
 > - [API Commands](./API-Commands) - Commands for working with APIs (`HTTP`, `GraphQL`, `WebSocket`).
 > - [Databases Commands](./Databases-Commands) - Commands for working with databases (`ClickHouse` `Dynamo DB` `Mongo` `MySQL` `Oracle` `PostgreSQL` `Redis`).
 > - [Messaging Commands](./Messaging-Commands) - Commands for working with messaging services (`SendGrid` `SES` `SMTP` `Twilio`).
