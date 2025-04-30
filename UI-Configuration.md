@@ -106,7 +106,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 ### ```browserType```
 
->  It is a command within which you can choose needed browser type, such as: ```localBrowser```, ```remoteBrowser```, ```browserStack``` and ```browserInDocker```
+>  It is a command within which you can choose needed browser type, such as: ```localBrowser```, ```remoteBrowser```, ```browserStack``` and ```browserInDocker```.
 
 #### ```localBrowser```
 > It is a command, that allows to use locally installed web browser for conducting WEB test scenarios.
