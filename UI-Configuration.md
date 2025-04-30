@@ -149,7 +149,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 <summary>Capabilities</summary>
 
 ### ```capabilities```
-> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports
+> Allows to set and use any capabilities for test execution. The same command is able to use with other browsers, that Testlum supports.
 
 #### ```capability```
 
