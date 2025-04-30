@@ -112,7 +112,7 @@ Stay structured and your automation will scale with no pain! 🚀
 > link.click();
 > ```
 
-> `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson`, `shell` and `others`).
+> `patches` - Folder to store datasets for testing ( `sql`, `csv`, `javascript`, `xlsx`, `partiql`, `bson`, `shell` and others).
 > ```sql
 > INSERT INTO t_role (id, name, description, enabled)
 > VALUES (1, 'ADMIN', 'Owner company', true),
