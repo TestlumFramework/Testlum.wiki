@@ -7,19 +7,19 @@
 
 > Install and launch the application.
 
-> Click `More Actions`
+> Click `More Actions`.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/h9av9vcn12m93eezo4d2d7wjwbjn0c6heu878xztzd6shungukxoy5ociot8t3sg.png">
 </div>
 
-> Click on `Virtual Device Manager`
+> Click on `Virtual Device Manager`.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/ec8fdh1aqatmqvztkj5558ofrre23k2zngrqtvdrf1ls7cdra8mrp6srb6v0gyg5.png">
 </div>
 
-> To create a new device click `Create Virtual Device`
+> To create a new device click `Create Virtual Device`.
 
 <div align="center">
 
@@ -29,7 +29,7 @@
 
 > Choose the appropriate one from the list of all available devices and finish the process of setting up.
 
-> Launch the emulator
+> Launch the emulator.
 
 <div align="center">
 
@@ -41,15 +41,15 @@
 
 >  ⚠️ **Note**: Additional steps for `native` apps:
 
-> Launch the emulator and download the application from the Play Market or download it from third-party resources
+> Launch the emulator and download the application from the Play Market or download it from third-party resources.
 
-> Run the downloaded application and open Logсat
+> Run the downloaded application and open Logсat.
 
-> Clear logs on the left
+> Clear logs on the left.
 
-> Enter the command in the search engine `.android.intent.action.MAIN`
+> Enter the command in the search engine `.android.intent.action.MAIN`.
 
-> Find in the logs the value `cmp=com` We need this value in the config file
+> Find in the logs the value `cmp=com` We need this value in the config file.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/m3jkdypredtkdpflpbsq57l3fu28a4jrztgjyy1z67oaikpzgmd2l67092zomt6z.png">
@@ -57,11 +57,11 @@
 
 > ⚠️ [About Mobile Browser Configuration](./UI-Configuration#Mobile-Browser)
 > 
-> - `deviceName` – field that represent the name of the emulator. It is setted up automatically by defaulted as the name of the device and API version
-> - `platformVersion` – version of the Android that is installed on the device
-> - `udid` – Unique Device Identifier. Emulator-5554 is default UDID for an Android device.
-> - `appPackage` – App package name
-> - `appActivity` – app activity that found in 14 steps or if it does not work, then you can download the "apk info" application to the device and find an activity with the name MainActivity or HomeActivity
+> - `deviceName` – field that represent the name of the emulator. It is setted up automatically by default as the name of the device and API version.
+> - `platformVersion` – version of the Android that is installed on the device.
+> - `udid` – unique Device Identifier. Emulator-5554 is default UDID for an Android device.
+> - `appPackage` – app package name.
+> - `appActivity` – app activity that found in 14 steps or if it does not work, then you can download the "apk info" application to the device and find an activity with the name MainActivity or HomeActivity.
 >
 > ```xml
 > <deviceName>Pixel 5 API 31</deviceName>
@@ -78,7 +78,7 @@
 
 > Download [xcode](https://apps.apple.com/us/app/xcode/id497799835?mt=12).
 
-> Click on Xcode on toolbar
+> Click on Xcode on toolbar.
 
 <div align="center">
 
@@ -86,7 +86,7 @@
 
 </div>
 
-> Click on `Open developer tool` and there choose simulator
+> Click on `Open developer tool` and there choose simulator.
 
 <div align="center">
 
@@ -102,9 +102,9 @@
 
 </div>
 
-> After loading of the iOS. Simulator is ready to be used
+> After loading of the iOS. Simulator is ready to be used.
 
-> To get `UDID` of the iOS simulator you need to go back to Xcode. On the tool bar choose `Window` and choose there `devices and simulators`
+> To get `UDID` of the iOS simulator you need to go back to Xcode. On the tool bar choose `Window` and choose there `devices and simulators`.
 
 <div align="center">
 
@@ -112,7 +112,7 @@
 
 </div>
 
-> Click on the `simulators`, choose needed simulator and get its `UDID`
+> Click on the `simulators`, choose needed simulator and get its `UDID`.
 
 <div align="center">
 
@@ -146,13 +146,13 @@
 <img src="https://uploads.developerhub.io/prod/N9E3/2c5czzqrz63ccdrmcjd0wnrhnh5n21sqfyf1a1weieqovinzqjy9qgonorx7fa6c.png">
 </div>
 
-> Provide path to Java and Android SDK (this folder can be found after installing Android Studio) if they are not declared as global home variables
+> Provide path to Java and Android SDK (this folder can be found after installing Android Studio) if they are not declared as global home variables.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/e1gn74d3xtynuposhvlhkad36u4vpsthtxhehkdn6ex5d6eu7ujoyyf8j0bpj4kf.png">
 </div>
 
-> Click `Save and Restart`
+> Click `Save and Restart`.
 
 > Run simulator and start Appium server - Android testing ready to use.
 
@@ -170,7 +170,7 @@
 <img src="https://uploads.developerhub.io/prod/N9E3/hlpw1hutbwicrhwzl5eby8qsnalk3sjqn177uwtbfppkauf2ywllbpnj7jxn0qs8.png">
 </div>
 
-> Now save your changes Save As Preset and your saved config will show up in Preset
+> Now save your changes Save As Preset and your saved config will show up in Preset.
 
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/kx3qvi5zti8z2yeasihhcwpqqfv6y7v6knavs6vl0oe8rhjeaxbfxwz7xbt6vll8.png">
@@ -190,7 +190,7 @@
 > - Here delete all old files in appium-webdriveragent and paste new ones from that folder which was downloaded in the first step
 > 
 > To finish setting up just relaunch Appium server. Start Appium server, fill in the config and the iOS simulator is ready for the test.
-> Type to search, ESC to discardType to search, ESC to discardType to search, ESC to discard
+> Type to search, ESC to discardType to search, ESC to discardType to search, ESC to discard.
 
 
 </details>
