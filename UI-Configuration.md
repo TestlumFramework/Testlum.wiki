@@ -51,7 +51,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 > It is a command for placing the base URL of the system under test.
 >
-> All Your interactions with in each test scenario will start from this web page.
+> All your interactions with in each test scenario will start from this web page.
 
 ### ```browserSettings```
 
