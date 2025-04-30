@@ -168,7 +168,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 > Allows to set and use any browser options argument for test execution.
 
 #### ```argument```
-> here you can enter needed browser options argument
+> Here you can enter needed browser options argument.
 
 </details>
 </details>
@@ -184,7 +184,7 @@ Inside this command you are able to configure all settings that needed to conduc
 
 Testlum supports testing for [different browsers](./Supported-Technologies#-Browser-Integration).
 
-> Let's quickly check the structure of mobile browser configuration and then go through each command
+> Let's quickly check the structure of mobile browser configuration and then go through each command.
 > ```xml
 >    <mobilebrowser enabled="false">
 >        <baseUrl>http://localhost:3000</baseUrl>
