@@ -3,7 +3,7 @@
 This page contains additional resources and materials related to the project. Below are the links to various sections for further information.
 
 Here you can find the detailed description of the project's video content, including an overview, tutorials, and other relevant information available on our YouTube channel.
-## [YouTube Description](./YouTube)
+## [YouTube](./YouTube)
 
 Looking to connect with other community using our testing framework? Got questions, feedback, or just want to see what others are building?
 ## [Discord](./Discord)
