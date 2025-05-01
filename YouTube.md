@@ -20,4 +20,4 @@ We’ve got you covered with hands-on video content on our official **YouTube ch
 
 Whether you're just starting out or you're a test automation pro, there’s something valuable waiting for you.
 
-Hit that **subscribe** button and never miss an updat
+Hit that **subscribe** button and never miss an update!
