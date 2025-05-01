@@ -82,13 +82,13 @@ The `click` command is used to simulate a user click action on a specific elemen
 
 |   **Parameter**   |        **Type**         | **Required** | **Default** |                                   **Description**                                |
 |:-----------------:|:-----------------------:|:------------:|:-----------:|:--------------------------------------------------------------------------------:|
-|     `comment`     |         String          |      ✅       |      -      |                   Description of the purpose of the click action.                |
-|     `locator`     |         String          |      ✅       |      -      |                Locator ID or strategy to find the element to click.              |
-|     `method`      | `selenium` `javascript` |      ❌       | `selenium`  |                The click method to use (`selenium` or `javascript`).             |
-|    `highlight`    |         Boolean         |      ❌       |   `false`   | Whether to visually highlight the clicked element (grey background, yellow border). |
-|    `condition`    |         Boolean         |      ❌       |      -      |                Condition to decide if this step should be executed.              |
-|    `threshold`    |         Integer         |      ❌       |      -      |                   Maximum allowed execution time in milliseconds.                |
-| `locatorStrategy` |         String          |      ❌       | `locatorId` |  Custom locator strategy if needed (more info in [Locators Guide](./Locators)).  |
+|     `comment`     |         String          |      ✅       |      -      |                   Description of the purpose of the click action                |
+|     `locator`     |         String          |      ✅       |      -      |                Locator ID or strategy to find the element to click              |
+|     `method`      | `selenium` `javascript` |      ❌       | `selenium`  |                The click method to use (`selenium` or `javascript`)             |
+|    `highlight`    |         Boolean         |      ❌       |   `false`   | Whether to visually highlight the clicked element (grey background, yellow border) |
+|    `condition`    |         Boolean         |      ❌       |      -      |                Condition to decide if this step should be executed              |
+|    `threshold`    |         Integer         |      ❌       |      -      |                   Maximum allowed execution time in milliseconds                |
+| `locatorStrategy` |         String          |      ❌       | `locatorId` |  Custom locator strategy if needed (more info in [Locators Guide](./Locators))  |
 
 ### 🧪 Example Usage
 
@@ -114,12 +114,12 @@ The `doubleClick` command simulates a double-click action on a specified element
 
 |   **Parameter**   |      **Type**      | **Required** | **Default** |                                      **Description**                                       |
 |:-----------------:|:------------------:|:------------:|:-----------:|:------------------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                   Description of the purpose of the double-click action.                   |
-|     `locator`     |       String       |      ✅       |      -      |                Locator ID or strategy to find the element to double-click.                 |
-|    `highlight`    |      Boolean       |      ❌       |   `false`   | Whether to visually highlight the double-clicked element (grey background, yellow border). |
-|    `condition`    | Boolean Expression |      ❌       |      -      |                    Condition to decide if this step should be executed.                    |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |                  Maximum allowed execution time; step fails if exceeded.                   |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` |     Custom locator strategy if needed (more info in [Locators Guide](./Locators)).      |
+|     `comment`     |       String       |      ✅       |      -      |                   Description of the purpose of the double-click action                   |
+|     `locator`     |       String       |      ✅       |      -      |                Locator ID or strategy to find the element to double-click                 |
+|    `highlight`    |      Boolean       |      ❌       |   `false`   | Whether to visually highlight the double-clicked element (grey background, yellow border) |
+|    `condition`    | Boolean |      ❌       |      -      |                    Condition to decide if this step should be executed                    |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |                  Maximum allowed execution time; step fails if exceeded                   |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` |     Custom locator strategy if needed (more info in [Locators Guide](./Locators))      |
 
 ### 🧪 Example Usage
 
