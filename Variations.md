@@ -88,7 +88,7 @@ To iterate over multiple data sets within a single scenario, use the `variations
 
 ### 4. Usage variables from 'variations' in the field of `expected` files
 
-> With it we can add flexibility to the script and use different expected files for different runs with variations
+> With it we can add flexibility to the script and use different expected files for different runs with variations.
 
 > 1. It is necessary to create a variations file with data, where the names of the expected files corresponding to one step are written:
 > ```text
