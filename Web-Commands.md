@@ -87,7 +87,7 @@ The `click` command is used to simulate a user click action on a specific elemen
 |     `method`      | `selenium` `javascript` |      ❌       | `selenium`  |                The click method to use (`selenium` or `javascript`)             |
 |    `highlight`    |         Boolean         |      ❌       |   `false`   | Whether to visually highlight the clicked element (grey background, yellow border) |
 |    `condition`    |         Boolean         |      ❌       |      -      |                Condition to decide if this step should be executed              |
-|    `threshold`    |         Integer         |      ❌       |      -      |                   Maximum allowed execution time in milliseconds                |
+|    `threshold`    |         Integer (ms)        |      ❌       |      -      |                   Maximum allowed execution time; step fails if exceeded                |
 | `locatorStrategy` |         String          |      ❌       | `locatorId` |  Custom locator strategy if needed (more info in [Locators Guide](./Locators))  |
 
 ### 🧪 Example Usage
@@ -144,13 +144,13 @@ The `input` command is used to enter text or file data into a specific field bas
 
 |   **Parameter**   |      **Type**      | **Required** | **Default** |                                  **Description**                                  |
 |:-----------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                         Description of the input action.                          |
-|     `locator`     |       String       |      ✅       |      -      |                Locator ID or strategy for the field to input into.                |
-|      `value`      |       String       |      ✅       |      -      |           Value to be entered into the field (text or file reference).            |
-|    `highlight`    |      Boolean       |      ❌       |   `false`   |           Highlight the field during execution (useful for debugging).            |
-|    `condition`    | Boolean Expression |      ❌       |      -      |              Condition to determine if this step should be executed.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
+|     `comment`     |       String       |      ✅       |      -      |                         Description of the input action                          |
+|     `locator`     |       String       |      ✅       |      -      |                Locator ID or strategy for the field to input into                |
+|      `value`      |       String       |      ✅       |      -      |           Value to be entered into the field (text or file reference)            |
+|    `highlight`    |      Boolean       |      ❌       |   `false`   |           Highlight the field during execution (useful for debugging)            |
+|    `condition`    | Boolean |      ❌       |      -      |              Condition to determine if this step should be executed              |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)) |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded              |
 
 ### 🧪 Example: Text Input
 
@@ -193,14 +193,14 @@ The `dropDown` command is used to select or deselect options inside a dropdown m
 
 |             **Parameter**              |      **Type**      |   **Required**    | **Default** |                                  **Description**                                  |
 |:--------------------------------------:|:------------------:|:-----------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|               `comment`                |       String       |         ✅         |      -      |                     Description of the dropdown interaction.                      |
-|               `locator`                |       String       |         ✅         |      -      |                 Locator ID or strategy for the dropdown element.                  |
-| `type` (inside `oneValue`/`allValues`) |       String       |         ✅         |      -      |                    Action to perform: `select` or `deselect`.                     |
-|       `by` (only for `oneValue`)       |       String       | ✅ (if `oneValue`) |      -      |             How to select an option: by `Text`, `Value`, or `Index`.              |
-|     `value` (only for `oneValue`)      |       String       | ✅ (if `oneValue`) |      -      |                Value for selection according to the `by` strategy.                |
-|              `condition`               | Boolean Expression |         ❌         |      -      |               Condition to decide if this step should be executed.                |
-|              `threshold`               |    Integer (ms)    |         ❌         |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-|           `locatorStrategy`            |       String       |         ❌         | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
+|               `comment`                |       String       |         ✅         |      -      |                     Description of the dropdown interaction                      |
+|               `locator`                |       String       |         ✅         |      -      |                 Locator ID or strategy for the dropdown element                  |
+| `type` (inside `oneValue`/`allValues`) |       String       |         ✅         |      -      |                    Action to perform: `select` or `deselect`                     |
+|       `by` (only for `oneValue`)       |       String       | ✅ (if `oneValue`) |      -      |             How to select an option: by `Text`, `Value`, or `Index`              |
+|     `value` (only for `oneValue`)      |       String       | ✅ (if `oneValue`) |      -      |                Value for selection according to the `by` strategy                |
+|              `condition`               | Boolean |         ❌         |      -      |               Condition to decide if this step should be executed                |
+|              `threshold`               |    Integer (ms)    |         ❌         |      -      |              Maximum allowed execution time; step fails if exceeded              |
+|           `locatorStrategy`            |       String       |         ❌         | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)) |
 
 ### 🧪 Example:
 
@@ -230,11 +230,11 @@ The `hover` command moves the mouse cursor over a specific UI element, triggerin
 
 |   **Parameter**   |      **Type**      | **Required** | **Default** |                                  **Description**                                  |
 |:-----------------:|:------------------:|:------------:|:-----------:|:---------------------------------------------------------------------------------:|
-|     `comment`     |       String       |      ✅       |      -      |                         Description of the hover action.                          |
-|     `locator`     |       String       |      ✅       |      -      |               Locator ID or strategy for the element to hover over.               |
-|    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed.                |
-|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded.              |
-| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)). |
+|     `comment`     |       String       |      ✅       |      -      |                         Description of the hover action                          |
+|     `locator`     |       String       |      ✅       |      -      |               Locator ID or strategy for the element to hover over               |
+|    `condition`    | Boolean Expression |      ❌       |      -      |               Condition to decide if this step should be executed                |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |              Maximum allowed execution time; step fails if exceeded              |
+| `locatorStrategy` |       String       |      ❌       | `locatorId` | Custom locator strategy if needed (more info in [Locators Guide](./Locators)) |
 
 ### 🧪 Example Usage
 
