@@ -31,12 +31,12 @@ Let’s explore how to integrate these powerful tools in your setup! 👇
 
 | **Property** | **Type** | **Required** |                 **Description**                  |
 |:------------:|:--------:|:------------:|:------------------------------------------------:|
-|     host     |  String  |     true     |                host for vault URL                |
-|     port     |  String  |     true     |                port for vault URL                |
-|    scheme    |  String  |     true     | scheme for vault URL (For example - http, https) |
-|    token     |  String  |     true     |             token for vault account              |
+|     host     |  String  |     true     |                Host for vault URL                |
+|     port     |  String  |     true     |                Port for vault URL                |
+|    scheme    |  String  |     true     | Scheme for vault URL (For example - http, https) |
+|    token     |  String  |     true     |             Token for vault account              |
 
-> After proper set up You can use secrets from vault in ```integration.xml``` and ```ui.xml``` to any field with the format - {{path_to_vault_variable}}.
+> After proper set up you can use secrets from vault in ```integration.xml``` and ```ui.xml``` to any field with the format - {{path_to_vault_variable}}.
 > 
 > Example with Vault secrets:
 > ```xml
