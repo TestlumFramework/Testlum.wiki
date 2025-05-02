@@ -221,7 +221,7 @@ The `<mysql>` tag sends SQL queries to a MySQL database and optionally validates
 |    `query`    |       String       |      ✅       |          SQL query string to execute          |
 |    `file`     |       String       |      ✅       | Expected result file for automatic validation |
 |  `condition`  | Boolean  |      ❌       |      Conditional execution of the query       |
-|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed query execution time.       |
+|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed query execution time       |
 
 ### 🧪 Example Usage
 
