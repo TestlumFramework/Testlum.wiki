@@ -6,7 +6,7 @@ To get started with Testlum, you need to configure your testing environment prop
 
 To start working with Testlum, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config.xml` file with global configuration settings for your project.
 
-Detailed guide and explanation how to do this you can find right [here](./Testlum-Strucure) 
+Detailed guide and explanation how to do this you can find right [here](./Testlum-Strucure). 
 
 ## Global Configuration
 
@@ -19,7 +19,7 @@ The main entry point for your setup is the `global-config.xml` file. This file c
 
 📁 **Location**: `test-resources-base-folder/global-config.xml`
 
-> Detailed guide for global configuration setup can be found [here](./Global-Configuration)
+> Detailed guide for global configuration setup can be found [here](./Global-Configuration).
 
 > 📁 Example folder structure:
 > ```
@@ -49,7 +49,7 @@ Defines UI-specific settings such as:
 * Mobile Browser testing сonfiguration
 * Native mobile applications configuration
 
-> Detailed guide for ui configuration setup can be found [here](./UI-Configuration)
+> Detailed guide for ui configuration setup can be found [here](./UI-Configuration).
 
 ## Integrations Configuration
 
