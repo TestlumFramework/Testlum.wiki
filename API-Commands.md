@@ -51,7 +51,7 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 | Parameter |                 Description                 |
 |:---------:|:-------------------------------------------:|
 |  `name`   | Name of the header (e.g., `Authorization`) |
-|  `data`   |    Header value (e.g., `Bearer token`).    |
+|  `data`   |    Header value (e.g., `Bearer token`)    |
 
 > ```xml
 > <header name="Authorization" data="Bearer YOUR_TOKEN"/>
@@ -271,21 +271,21 @@ You can easily send, receive, and subscribe to messages in real-time communicati
 
 | **Parameter** |   **Type**   | **Required** | **Default** |                  **Description**                   |
 |:-------------:|:------------:|:------------:|:-----------:|:--------------------------------------------------:|
-|   `comment`   |    String    |      ✅       |      -      |      Describes the purpose of the connection.      |
-|    `alias`    |    String    |      ✅       |      -      | Matches the alias configured in `integration.xml`. |
-| `disconnect`  |   Boolean    |      ❌       |   `true`    | Whether to disconnect after closing `<websocket>`. |
-|  `condition`  |   Boolean    |      ❌       |      -      |    Conditionally execute this connection block.    |
-|  `threshold`  | Integer (ms) |      ❌       |      -      |     Max allowed execution time before timeout.     |
+|   `comment`   |    String    |      ✅       |      -      |      Describes the purpose of the connection      |
+|    `alias`    |    String    |      ✅       |      -      | Matches the alias configured in `integration.xml` |
+| `disconnect`  |   Boolean    |      ❌       |   `true`    | Whether to disconnect after closing `<websocket>` |
+|  `condition`  |   Boolean    |      ❌       |      -      |    Conditionally execute this connection block    |
+|  `threshold`  | Integer (ms) |      ❌       |      -      |     Max allowed execution time before timeout     |
 
 ### 📩 `<receive>` - Receiving Messages
 
 |  **Parameter**  |              **Description**              |
 |:---------------:|:-----------------------------------------:|
-|    `comment`    |      Comment for this receive step.       |
-|  `maxRecords`   |  Maximum number of messages to validate.  |
-| `timeoutMillis` | Max time to wait for receiving a message. |
+|    `comment`    |      Comment for this receive step       |
+|  `maxRecords`   |  Maximum number of messages to validate  |
+| `timeoutMillis` | Max time to wait for receiving a message |
 
-- Messages can be provided inline via `<message>...</message>` or from a file using `<file>expected_X.json</file>`
+- Messages can be provided inline via `<message>...</message>` or from a file using `<file>expected_X.json</file>`.
 
 > Example:
 > 
@@ -302,7 +302,7 @@ You can easily send, receive, and subscribe to messages in real-time communicati
 
 | **Parameter** |       **Description**       |
 |:-------------:|:---------------------------:|
-|   `comment`   | Comment for this send step. |
+|   `comment`   | Comment for this send step |
 
 - Message can be provided inline via `<message>...</message>` or from a file.
 
@@ -356,8 +356,8 @@ Supports the same general parameters and commands, but specialized for STOMP mes
 
 | **Parameter** |                     **Description**                     |
 |:-------------:|:-------------------------------------------------------:|
-|   `comment`   |               Describes the subscription.               |
-|    `topic`    | Topic you want to subscribe to (e.g., `/topic/server`). |
+|   `comment`   |               Describes the subscription               |
+|    `topic`    | Topic you want to subscribe to (e.g., `/topic/server`) |
 
 > Example:
 
@@ -369,10 +369,10 @@ Supports the same general parameters and commands, but specialized for STOMP mes
 
 |  **Parameter**  |          **Description**           |
 |:---------------:|:----------------------------------:|
-|    `comment`    |   Comment for this receive step.   |
-|     `topic`     |    Topic you are listening to.     |
-|  `maxRecords`   |  Number of messages to validate.   |
-| `timeoutMillis` | Max wait time to receive messages. |
+|    `comment`    |   Comment for this receive step   |
+|     `topic`     |    Topic you are listening to     |
+|  `maxRecords`   |  Number of messages to validate   |
+| `timeoutMillis` | Max wait time to receive messages |
 
 - Use either inline `<message>` or `<file>` for expected payload.
 
@@ -391,8 +391,8 @@ Supports the same general parameters and commands, but specialized for STOMP mes
 
 | **Parameter** |                         **Description**                          |
 |:-------------:|:----------------------------------------------------------------:|
-|   `comment`   |                   Comment for this send step.                    |
-|  `endpoint`   | Endpoint where you want to send the message (e.g., `/app/ping`). |
+|   `comment`   |                   Comment for this send step                    |
+|  `endpoint`   | Endpoint where you want to send the message (e.g., `/app/ping`) |
 
 > Example:
 > 
@@ -444,10 +444,10 @@ Testlum makes testing GraphQL APIs intuitive and flexible!
 
 | **Parameter** |   **Type**   | **Required** | **Default** |                 **Description**                 |
 |:-------------:|:------------:|:------------:|:-----------:|:-----------------------------------------------:|
-|   `comment`   |    String    |      ✅       |      -      |        Description of the GraphQL test.         |
-|    `alias`    |    String    |      ✅       |      -      | Unique alias defined in your `integration.xml`. |
-|  `condition`  |   Boolean    |      ❌       |      -      |        Condition to execute the command.        |
-|  `threshold`  | Integer (ms) |      ❌       |      -      | Max allowed time before failing due to timeout. |
+|   `comment`   |    String    |      ✅       |      -      |        Description of the GraphQL test         |
+|    `alias`    |    String    |      ✅       |      -      | Unique alias defined in your `integration.xml` |
+|  `condition`  |   Boolean    |      ❌       |      -      |        Condition to execute the command        |
+|  `threshold`  | Integer (ms) |      ❌       |      -      | Max allowed time before failing due to timeout |
 
 # 🛠️ Inside `<post>` and `<get>` Methods
 
@@ -463,9 +463,9 @@ Testlum makes testing GraphQL APIs intuitive and flexible!
 
 | Parameter |                  Description                  |
 |:---------:|:---------------------------------------------:|
-|  `code`   | Expected HTTP response code (default is 200). |
-|  `file`   |  File containing the expected response body.  |
-| `header`  |   Expected headers (optional, name + data).   |
+|  `code`   | Expected HTTP response code (default is 200) |
+|  `file`   |  File containing the expected response body  |
+| `header`  |   Expected headers (optional, name + data)   |
 
 > Example:
 > 
@@ -481,8 +481,8 @@ You can provide the body either from a file or as raw text:
 
 | Parameter |                    Description                     |
 |:---------:|:--------------------------------------------------:|
-|  `from`   |    Load body from a file like `request_1.json`.    |
-|   `raw`   | Write the query manually inside the scenario file. |
+|  `from`   |    Load body from a file like `request_1.json`    |
+|   `raw`   | Write the query manually inside the scenario file |
 
 > Example using file:
 > 
@@ -510,8 +510,8 @@ In the `<get>` method you use `param` to pass the GraphQL query string.
 
 | Parameter |        Description        |
 |:---------:|:-------------------------:|
-|  `name`   |     Usually `query`.      |
-|  `data`   | The GraphQL query itself. |
+|  `name`   |     Usually `query`      |
+|  `data`   | The GraphQL query itself |
 
 > Example:
 > 
