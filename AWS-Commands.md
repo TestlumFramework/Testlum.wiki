@@ -25,10 +25,10 @@ The `<s3>` tag allows interaction with **S3 buckets** and **files**. It supports
 
 | **Parameter** |   **Type**   | **Required** |                        **Description**                         |
 |:-------------:|:------------:|:------------:|:--------------------------------------------------------------:|
-|   `comment`   |    String    |      ✅       |                 Description of the S3 action.                  |
-|    `alias`    |    String    |      ✅       |   Unique alias for the S3 integration in `integration.xml`.    |
-|  `condition`  |   Boolean    |      ❌       |          Optional condition to execute the test step.          |
-|  `threshold`  | Integer (ms) |      ❌       | Maximum allowed execution time for the step (in milliseconds). |
+|   `comment`   |    String    |      ✅       |                 Description of the S3 action                  |
+|    `alias`    |    String    |      ✅       |   Unique alias for the S3 integration in `integration.xml`    |
+|  `condition`  |   Boolean    |      ❌       |          Optional condition to execute the test step          |
+|  `threshold`  | Integer (ms) |      ❌       | Maximum allowed execution time for the step (in milliseconds) |
 
 ### 🧩 Bucket Commands
 
@@ -36,8 +36,8 @@ The `bucket` commands are used to manage **S3 buckets**.
 
 | **Parameter** | **Required** |            **Description**            |
 |:-------------:|:------------:|:-------------------------------------:|
-|   `create`    |      ✅       |        Create a new S3 bucket.        |
-|   `remove`    |      ✅       | Remove an existing S3 bucket by name. |
+|   `create`    |      ✅       |        Create a new S3 bucket        |
+|   `remove`    |      ✅       | Remove an existing S3 bucket by name |
 
 #### 🧪 Example Usage — Bucket Commands
 
@@ -59,11 +59,11 @@ The `file` commands are used to interact with **files** in S3.
 
 | **Parameter** | **Required** |                        **Description**                         |
 |:-------------:|:------------:|:--------------------------------------------------------------:|
-|   `bucket`    |      ✅       |               The S3 bucket containing the file.               |
-|     `key`     |      ✅       |      The unique key for the file in the selected bucket.       |
-|   `upload`    |      ✅       |        Upload a file from the scenario directory to S3.        |
-|  `download`   |      ✅       | Download a file from S3 and compare it with the expected file. |
-|   `remove`    |      ✅       |          Remove a file from the specified S3 bucket.           |
+|   `bucket`    |      ✅       |               The S3 bucket containing the file               |
+|     `key`     |      ✅       |      The unique key for the file in the selected bucket       |
+|   `upload`    |      ✅       |        Upload a file from the scenario directory to S3        |
+|  `download`   |      ✅       | Download a file from S3 and compare it with the expected file |
+|   `remove`    |      ✅       |          Remove a file from the specified S3 bucket           |
 
 #### 🧪 Example Usage — File Commands
 
@@ -110,11 +110,11 @@ The `<lambda>` command is used to invoke Lambda functions and manage their respo
 
 | **Parameter**  |   **Type**   | **Required** |                         **Description**                         |
 |:--------------:|:------------:|:------------:|:---------------------------------------------------------------:|
-|   `comment`    |    String    |      ✅       |            Description of the Lambda function test.             |
-|    `alias`     |    String    |      ✅       |  Unique alias for the Lambda integration in `integration.xml`.  |
-| `functionName` |    String    |      ✅       |           The name of the Lambda function to invoke.            |
-|  `condition`   |   Boolean    |      ❌       |         Optional condition for executing the test step.         |
-|  `threshold`   | Integer (ms) |      ❌       | Maximum allowed execution time for this step (in milliseconds). |
+|   `comment`    |    String    |      ✅       |            Description of the Lambda function test             |
+|    `alias`     |    String    |      ✅       |  Unique alias for the Lambda integration in `integration.xml`  |
+| `functionName` |    String    |      ✅       |           The name of the Lambda function to invoke            |
+|  `condition`   |   Boolean    |      ❌       |         Optional condition for executing the test step         |
+|  `threshold`   | Integer (ms) |      ❌       | Maximum allowed execution time for this step (in milliseconds) |
 
 ### 🧩 Body Commands
 
@@ -122,8 +122,8 @@ The `body` parameter defines the content that will be passed to the Lambda funct
 
 | **Parameter** | **Required** |                   **Description**                    |
 |:-------------:|:------------:|:----------------------------------------------------:|
-|    `from`     |      ❌       | Specify the file containing the body of the request. |
-|     `raw`     |      ❌       |      Provide the raw content as a JSON string.       |
+|    `from`     |      ❌       | Specify the file containing the body of the request |
+|     `raw`     |      ❌       |      Provide the raw content as a JSON string       |
 
 #### 🧪 Example Usage — Body
 
@@ -141,9 +141,9 @@ The `response` parameter defines how to handle the Lambda function's response.
 
 | **Parameter** | **Required** |                  **Description**                  |
 |:-------------:|:------------:|:-------------------------------------------------:|
-|    `code`     |      ❌       |  Expected HTTP response code. Default is `200`.   |
-|    `file`     |      ❌       |    A file that contains the expected response.    |
-|   `header`    |      ❌       | Header name and data to validate in the response. |
+|    `code`     |      ❌       |  Expected HTTP response code. Default is `200`   |
+|    `file`     |      ❌       |    A file that contains the expected response    |
+|   `header`    |      ❌       | Header name and data to validate in the response |
 
 #### 🧪 Example Usage — Response
 
