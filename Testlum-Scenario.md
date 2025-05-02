@@ -1,6 +1,6 @@
 # All About Testlum Scenario
 
-> To move forward, make sure you familiarize yourself with the [Testlum Structure](./Testlum-Strucure)
+> To move forward, make sure you familiarize yourself with the [Testlum Structure](./Testlum-Strucure).
 
 > Every `scenario.xml` has based initial structure.
 > ```xml
