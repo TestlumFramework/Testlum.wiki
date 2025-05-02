@@ -18,10 +18,10 @@ The `http` command allows you to perform API requests such as `GET`, `POST`, `PU
 
 | **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
 |:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |      -      |           Description of the HTTP request.            |
-|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup.     |
-|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step.            |
-|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded). |
+|   `comment`   |       String       |      ✅       |      -      |           Description of the HTTP request            |
+|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup     |
+|  `condition`  | Boolean  |      ❌       |      -      |            Condition to execute this step            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded) |
 
 ## 🛠️ Inside HTTP Methods
 
@@ -39,8 +39,8 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 
 | Parameter |                  Description                  |
 |:---------:|:---------------------------------------------:|
-|  `code`   | Expected HTTP response code (e.g., 200, 404). |
-|  `file`   |   File with the expected JSON/XML response.   |
+|  `code`   | Expected HTTP response code (e.g., 200, 404) |
+|  `file`   |   File with the expected JSON/XML response   |
 
 > ```xml
 > <response code="200" file="expected_1.json"/>
@@ -50,8 +50,8 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 
 | Parameter |                 Description                 |
 |:---------:|:-------------------------------------------:|
-|  `name`   | Name of the header (e.g., `Authorization`). |
-|  `data`   |    Header value (e.g., `Bearer token`).     |
+|  `name`   | Name of the header (e.g., `Authorization`) |
+|  `data`   |    Header value (e.g., `Bearer token`).    |
 
 > ```xml
 > <header name="Authorization" data="Bearer YOUR_TOKEN"/>
@@ -86,12 +86,12 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 >> </body>
 >> ```
 
-> Or using `param` section
+> Or use `param` section.
 
 | Parameter |           Description            |
 |:---------:|:--------------------------------:|
-|  `name`   | Parameter name (e.g., `userId`). |
-|  `data`   | Parameter value (e.g., `12345`). |
+|  `name`   | Parameter name (e.g., `userId`) |
+|  `data`   | Parameter value (e.g., `12345`) |
 
 >>  The `<param>` tag inside `<body>` allows you to define key-value pairs that will be used to construct the request body.
 >>  
@@ -136,14 +136,14 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 >> ✅ **Tip:**  
 >> Use `<param>` when you need to dynamically build a request body without manually creating a full JSON file, especially useful for form submissions or simple API requests.
 
->  Also Tesltum supports multipart requests (for file uploads)
+>  Also Tesltum supports multipart requests (for file uploads).
 
 |   Parameter   |          Description           |
 |:-------------:|:------------------------------:|
-|    `file`     |       Path to the file.        |
-|    `name`     |      Form field key name.      |
-|  `fileName`   |    File name to upload as.     |
-| `contentType` | MIME type (e.g., `image/png`). |
+|    `file`     |       Path to the file        |
+|    `name`     |      Form field key name      |
+|  `fileName`   |    File name to upload as     |
+| `contentType` | MIME type (e.g., `image/png`) |
 
 >> ```xml
 >> <post endpoint="/post">
@@ -192,7 +192,7 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 
 Testlum provides you with ability to conduct different types of testing within one scenario. So that you can easily increase efficiency and coverage level of your tests.
 
-Here is an example of merge test scenario with WEB and API test steps within one scenario
+Here is an example of merge test scenario with WEB and API test steps within one scenario.
 
 [![Watch the video](https://img.youtube.com/vi/mrpf0fnWid0/0.jpg)](https://www.youtube.com/watch?v=mrpf0fnWid0)
 
