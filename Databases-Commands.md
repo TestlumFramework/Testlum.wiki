@@ -38,12 +38,12 @@ The `<clickhouse>` tag sends SQL queries to a ClickHouse database and optionally
 
 | **Parameter** |      **Type**      | **Required** |                                      **Description**                                      |
 |:-------------:|:------------------:|:------------:|:-----------------------------------------------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |                            Description of the query execution.                            |
-|    `alias`    |       String       |      ✅       |                  Unique database alias configured in `integration.xml`.                   |
-|    `query`    |       String       |      ✅       |                          SQL query to be executed on ClickHouse.                          |
-|    `file`     |       String       |      ✅       | File name `(expected_n.json)` containing the expected query result for comparison (JSON). |
-|  `condition`  | Boolean Expression |      ❌       |                       Optional condition for conditional execution.                       |
-|  `threshold`  |    Integer (ms)    |      ❌       |                      Maximum execution time allowed for the command.                      |
+|   `comment`   |       String       |      ✅       |                            Description of the query execution                            |
+|    `alias`    |       String       |      ✅       |                  Unique database alias configured in `integration.xml`                  |
+|    `query`    |       String       |      ✅       |                          SQL query to be executed on ClickHouse                          |
+|    `file`     |       String       |      ✅       | File name `(expected_n.json)` containing the expected query result for comparison (JSON) |
+|  `condition`  | Boolean Expression |      ❌       |                       Optional condition for conditional execution                       |
+|  `threshold`  |    Integer (ms)    |      ❌       |                      Maximum execution time allowed for the command                      |
 
 ### 🧪 Example Usage
 
@@ -98,12 +98,12 @@ The `<dynamo>` tag sends operations to a DynamoDB table and optionally validates
 
 | **Parameter** |      **Type**      | **Required** |                    **Description**                     |
 |:-------------:|:------------------:|:------------:|:------------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |         Description of the query or operation.         |
-|    `alias`    |       String       |      ✅       | Unique database alias configured in `integration.xml`. |
-|    `query`    |       String       |      ✅       |               DynamoDB query or command.               |
-|    `file`     |       String       |      ✅       |       File with expected results for validation.       |
-|  `condition`  | Boolean Expression |      ❌       |     Optional condition for conditional execution.      |
-|  `threshold`  |    Integer (ms)    |      ❌       |    Maximum allowed execution time for the command.     |
+|   `comment`   |       String       |      ✅       |         Description of the query or operation         |
+|    `alias`    |       String       |      ✅       | Unique database alias configured in `integration.xml` |
+|    `query`    |       String       |      ✅       |               DynamoDB query or command               |
+|    `file`     |       String       |      ✅       |       File with expected results for validation       |
+|  `condition`  | Boolean  |      ❌       |     Optional condition for conditional execution      |
+|  `threshold`  |    Integer (ms)    |      ❌       |    Maximum allowed execution time for the command     |
 
 ### 🧪 Example Usage
 
@@ -157,12 +157,12 @@ The `<mongo>` tag is used to send operations to a MongoDB database and optionall
 
 | **Parameter** |      **Type**      | **Required** |                    **Description**                     |
 |:-------------:|:------------------:|:------------:|:------------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |      Description of the MongoDB query execution.       |
-|    `alias`    |       String       |      ✅       | Unique database alias configured in `integration.xml`. |
-|    `query`    |       String       |      ✅       |             MongoDB query to be executed.              |
-|    `file`     |       String       |      ✅       | Expected result file for comparison (in JSON format).  |
-|  `condition`  | Boolean Expression |      ❌       |           Condition for executing the query.           |
-|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed execution time for the query.        |
+|   `comment`   |       String       |      ✅       |      Description of the MongoDB query execution       |
+|    `alias`    |       String       |      ✅       | Unique database alias configured in `integration.xml` |
+|    `query`    |       String       |      ✅       |             MongoDB query to be executed              |
+|    `file`     |       String       |      ✅       | Expected result file for comparison (in JSON format)  |
+|  `condition`  | Boolean  |      ❌       |           Condition for executing the query           |
+|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed execution time for the query        |
 
 ### 🧪 Example Usage
 
@@ -216,12 +216,12 @@ The `<mysql>` tag sends SQL queries to a MySQL database and optionally validates
 
 | **Parameter** |      **Type**      | **Required** |                **Description**                 |
 |:-------------:|:------------------:|:------------:|:----------------------------------------------:|
-|   `comment`   |       String       |      ✅       |        Description of the query action.        |
-|    `alias`    |       String       |      ✅       |   Unique alias from your `integration.xml`.    |
-|    `query`    |       String       |      ✅       |          SQL query string to execute.          |
-|    `file`     |       String       |      ✅       | Expected result file for automatic validation. |
-|  `condition`  | Boolean Expression |      ❌       |      Conditional execution of the query.       |
-|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed query execution time.        |
+|   `comment`   |       String       |      ✅       |        Description of the query action        |
+|    `alias`    |       String       |      ✅       |   Unique alias from your `integration.xml`    |
+|    `query`    |       String       |      ✅       |          SQL query string to execute          |
+|    `file`     |       String       |      ✅       | Expected result file for automatic validation |
+|  `condition`  | Boolean  |      ❌       |      Conditional execution of the query       |
+|  `threshold`  |    Integer (ms)    |      ❌       |       Max allowed query execution time.       |
 
 ### 🧪 Example Usage
 
@@ -275,12 +275,12 @@ The `<oracle>` tag sends SQL queries to an Oracle database and optionally valida
 
 | **Parameter** |      **Type**      | **Required** |                       **Description**                        |
 |:-------------:|:------------------:|:------------:|:------------------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |            Description of the database operation.            |
-|    `alias`    |       String       |      ✅       | Unique Oracle connection alias defined in `integration.xml`. |
-|    `query`    |       String       |      ✅       |                 SQL query string to execute.                 |
-|    `file`     |       String       |      ✅       |    JSON file with expected query results for validation.     |
-|  `condition`  | Boolean Expression |      ❌       |                Optional execution condition.                 |
-|  `threshold`  |    Integer (ms)    |      ❌       |            Maximum allowed query execution time.             |
+|   `comment`   |       String       |      ✅       |            Description of the database operation            |
+|    `alias`    |       String       |      ✅       | Unique Oracle connection alias defined in `integration.xml` |
+|    `query`    |       String       |      ✅       |                 SQL query string to execute                 |
+|    `file`     |       String       |      ✅       |    JSON file with expected query results for validation     |
+|  `condition`  | Boolean  |      ❌       |                Optional execution condition                 |
+|  `threshold`  |    Integer (ms)    |      ❌       |            Maximum allowed query execution time             |
 
 ### 🧪 Example Usage
 
@@ -333,12 +333,12 @@ The `<postgres>` tag is used to execute SQL queries on a PostgreSQL database and
 
 | **Parameter** |      **Type**      | **Required** |                    **Description**                    |
 |:-------------:|:------------------:|:------------:|:-----------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |          Description of the query execution.          |
-|    `alias`    |       String       |      ✅       |   Unique alias configured inside `integration.xml`.   |
-|    `query`    |       String       |      ✅       |           SQL query string to be executed.            |
-|    `file`     |       String       |      ✅       | JSON file with expected query results for validation. |
-|  `condition`  | Boolean Expression |      ❌       | Condition under which this query should be executed.  |
-|  `threshold`  |    Integer (ms)    |      ❌       |     Maximum execution time allowed for the query.     |
+|   `comment`   |       String       |      ✅       |          Description of the query execution          |
+|    `alias`    |       String       |      ✅       |   Unique alias configured inside `integration.xml`   |
+|    `query`    |       String       |      ✅       |           SQL query string to be executed            |
+|    `file`     |       String       |      ✅       | JSON file with expected query results for validation |
+|  `condition`  | Boolean  |      ❌       | Condition under which this query should be executed  |
+|  `threshold`  |    Integer (ms)    |      ❌       |     Maximum execution time allowed for the query     |
 
 ### 🧪 Example Usage
 
@@ -392,12 +392,12 @@ The `<redis>` tag sends queries (commands) to a Redis server.
 
 | **Parameter** |      **Type**      | **Required** |                        **Description**                         |
 |:-------------:|:------------------:|:------------:|:--------------------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |              Description of the Redis operation.               |
-|    `alias`    |       String       |      ✅       | Unique Redis connection alias configured in `integration.xml`. |
-|    `file`     |       String       |      ✅       |          File containing the expected query results.           |
-|    `query`    | Complex Structure  |      ✅       |      Represents a single Redis command and its arguments.      |
-|  `condition`  | Boolean Expression |      ❌       |             Conditional execution of the command.              |
-|  `threshold`  |    Integer (ms)    |      ❌       |        Maximum allowed execution time for the command.         |
+|   `comment`   |       String       |      ✅       |              Description of the Redis operation               |
+|    `alias`    |       String       |      ✅       | Unique Redis connection alias configured in `integration.xml` |
+|    `file`     |       String       |      ✅       |          File containing the expected query results           |
+|    `query`    | Complex Structure  |      ✅       |      Represents a single Redis command and its arguments      |
+|  `condition`  | Boolean  |      ❌       |             Conditional execution of the command              |
+|  `threshold`  |    Integer (ms)    |      ❌       |        Maximum allowed execution time for the command        |
 
 
 ### 🛠️ Structure Inside `<query>`
@@ -406,8 +406,8 @@ Each `<query>` can contain:
 
 | **Element** |   **Required**   |                 **Description**                 |
 |:-----------:|:----------------:|:-----------------------------------------------:|
-| `<command>` |        ✅         |   Redis command (e.g., `GET`, `SET`, `DEL`).    |
-|   `<arg>`   | ✅ (at least one) | Arguments for the command (e.g., keys, values). |
+| `<command>` |        ✅         |   Redis command (e.g., `GET`, `SET`, `DEL`)    |
+|   `<arg>`   | ✅ (at least one) | Arguments for the command (e.g., keys, values) |
 
 ✅ **Each `<query>` must contain exactly one `<command>` and any number of `<arg>` elements depending on the command needs.
 
