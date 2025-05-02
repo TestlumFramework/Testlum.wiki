@@ -24,10 +24,10 @@ You can send emails, retrieve statistics, manage templates, and more.
 
 | **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
 |:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |      -      |          Description of the SendGrid request.         |
-|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup.     |
-|  `condition`  | Boolean Expression |      ❌       |      -      |            Condition to execute this step.            |
-|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded). |
+|   `comment`   |       String       |      ✅       |      -      |          Description of the SendGrid request         |
+|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup     |
+|  `condition`  | Boolean  |      ❌       |      -      |            Condition to execute this step            |
+|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded) |
 
 ## 🛠️ Inside SendGrid Methods
 
@@ -56,8 +56,8 @@ Each SendGrid method block (`<get>`, `<post>`, `<put>`, `<delete>`, `<patch>`) m
 
 | Parameter |                 Description                 |
 |:---------:|:-------------------------------------------:|
-|  `name`   | Header name (e.g., `Authorization`).         |
-|  `data`   | Header value (e.g., `Bearer YOUR_TOKEN`).     |
+|  `name`   | Header name (e.g., `Authorization`)         |
+|  `data`   | Header value (e.g., `Bearer YOUR_TOKEN`)     |
 
 > ```xml
 > <header name="Authorization" data="Bearer YOUR_TOKEN"/>
@@ -92,8 +92,8 @@ Or, you can write the request body directly:
 
 | Parameter |            Description            |
 |:---------:|:---------------------------------:|
-|  `name`   |   Field name (e.g., `subject`).   |
-|  `data`   | Field value (e.g., `Test Email`). |
+|  `name`   |   Field name (e.g., `subject`)   |
+|  `data`   | Field value (e.g., `Test Email`) |
 
 Use `<param>` inside `<body>` to define key-value pairs dynamically.  
 They are auto-converted based on your request `Content-Type`.
@@ -102,10 +102,10 @@ They are auto-converted based on your request `Content-Type`.
 
 |   Parameter   |          Description           |
 |:-------------:|:------------------------------:|
-|    `file`     |       Path to the file.        |
-|    `name`     | Form field key (e.g., `file`). |
-|  `fileName`   |    File name to upload as.     |
-| `contentType` |     MIME type of the file.     |
+|    `file`     |       Path to the file        |
+|    `name`     | Form field key (e.g., `file`) |
+|  `fileName`   |    File name to upload as     |
+| `contentType` |     MIME type of the file     |
 
 > ```xml
 > <body>
@@ -121,8 +121,8 @@ You can also specify URL query parameters:
 
 | Parameter |      Description       |
 |:---------:|:----------------------:|
-|   `key`   | Query parameter name.  |
-|  `value`  | Query parameter value. |
+|   `key`   | Query parameter name  |
+|  `value`  | Query parameter value |
 
 > ```xml
 > <queryParam key="limit" value="10"/>
@@ -188,21 +188,20 @@ You can also specify URL query parameters:
 This tag is used to send an email using SES.
 
 ### ⚙️ Parameters
-### ⚙️ Parameters
 
 | **Parameter** |   **Type**   | **Required** |                           **Description**                            |
 |:-------------:|:------------:|:------------:|:--------------------------------------------------------------------:|
-|   `comment`   |    String    |      ✅       |           Description of the email action being performed.           |
-|    `alias`    |    String    |      ✅       | Unique alias for the SES connection configured in `integration.xml`. |
-| `destination` |    String    |      ✅       |                 Recipient email(s) for the message.                  |
-|   `source`    |    String    |      ✅       |               Sender's verified email address in SES.                |
-|   `message`   |    Object    |      ✅       |     Contains the email body (`html`, `text`) and the `subject`.      |
-|    `body`     |    Object    |      ✅       | The body content, which can include both `html` and `text` formats.  |
-|    `html`     |    String    |      ❌       |                   HTML body content for the email.                   |
-|    `text`     |    String    |      ❌       |                  Plain-text content for the email.                   |
-|   `subject`   |    String    |      ✅       |                      Subject line of the email.                      |
-|  `condition`  |   Boolean    |      ❌       |  Optional condition to determine when this test step will execute.   |
-|  `threshold`  | Integer (ms) |      ❌       |         Optional time limit for execution (in milliseconds).         |
+|   `comment`   |    String    |      ✅       |           Description of the email action being performed           |
+|    `alias`    |    String    |      ✅       | Unique alias for the SES connection configured in `integration.xml` |
+| `destination` |    String    |      ✅       |                 Recipient email(s) for the message                  |
+|   `source`    |    String    |      ✅       |               Sender's verified email address in SES                |
+|   `message`   |    Object    |      ✅       |     Contains the email body (`html`, `text`) and the `subject`      |
+|    `body`     |    Object    |      ✅       | The body content, which can include both `html` and `text` formats  |
+|    `html`     |    String    |      ❌       |                   HTML body content for the email                   |
+|    `text`     |    String    |      ❌       |                  Plain-text content for the email                   |
+|   `subject`   |    String    |      ✅       |                      Subject line of the email                      |
+|  `condition`  |   Boolean    |      ❌       |  Optional condition to determine when this test step will execute  |
+|  `threshold`  | Integer (ms) |      ❌       |         Optional time limit for execution (in milliseconds).        |
 
 ### 🧪 Example Usage
 
@@ -245,13 +244,13 @@ This tag is responsible for sending SMTP emails with specified parameters.
 
 |  **Parameter**   |   **Type**   | **Required** |                            **Description**                            |
 |:----------------:|:------------:|:------------:|:---------------------------------------------------------------------:|
-|     `alias`      |    String    |      ✅       | Unique alias for the SMTP connection configured in `integration.xml`. |
-|    `comment`     |    String    |      ✅       |           Description of the email action being performed.            |
-| `recipientEmail` |    String    |      ✅       |                     The recipient email address.                      |
-|    `subject`     |    String    |      ✅       |                         Subject of the email.                         |
-|      `text`      |    String    |      ✅       |                         Content of the email.                         |
-|   `condition`    |   Boolean    |      ❌       | Optional condition to determine when this test step will be executed. |
-|   `threshold`    | Integer (ms) |      ❌       |             Maximum allowed execution time for this step.             |
+|     `alias`      |    String    |      ✅       | Unique alias for the SMTP connection configured in `integration.xml` |
+|    `comment`     |    String    |      ✅       |           Description of the email action being performed            |
+| `recipientEmail` |    String    |      ✅       |                     The recipient email address                      |
+|    `subject`     |    String    |      ✅       |                         Subject of the email                         |
+|      `text`      |    String    |      ✅       |                         Content of the email                         |
+|   `condition`    |   Boolean    |      ❌       | Optional condition to determine when this test step will be executed |
+|   `threshold`    | Integer (ms) |      ❌       |             Maximum allowed execution time for this step             |
 
 ### 🧪 Example Usage
 
@@ -287,12 +286,12 @@ This tag is responsible for sending text messages through Twilio’s API.
 
 |      **Parameter**       |   **Type**   | **Required** |                            **Description**                             |
 |:------------------------:|:------------:|:------------:|:----------------------------------------------------------------------:|
-|         `alias`          |    String    |      ✅       |  Unique alias for the Twilio API configuration in `integration.xml`.   |
-|        `comment`         |    String    |      ✅       |                 Description of the SMS sending action.                 |
-| `destinationPhoneNumber` |    String    |      ✅       | The recipient’s phone number (in E.164 format, e.g., `+380631111111`). |
-|        `message`         |    String    |      ✅       |                      Content of the SMS message.                       |
-|       `condition`        |   Boolean    |      ❌       |               Optional condition for executing the step.               |
-|       `threshold`        | Integer (ms) |      ❌       |     Maximum allowed execution time for the step (in milliseconds).     |
+|         `alias`          |    String    |      ✅       |  Unique alias for the Twilio API configuration in `integration.xml`   |
+|        `comment`         |    String    |      ✅       |                 Description of the SMS sending action                 |
+| `destinationPhoneNumber` |    String    |      ✅       | The recipient’s phone number (in E.164 format, e.g., `+380631111111`) |
+|        `message`         |    String    |      ✅       |                      Content of the SMS message                       |
+|       `condition`        |   Boolean    |      ❌       |               Optional condition for executing the step               |
+|       `threshold`        | Integer (ms) |      ❌       |     Maximum allowed execution time for the step (in milliseconds)     |
 
 ### 🧪 Example Usage
 
