@@ -1,8 +1,8 @@
 # Options for installing and running Testlum
 
-> Please note that you need to input your values for the filenames and the absolute path
+> Please note that you need to input your values for the filenames and the absolute path.
 
-Example of test resources can be found also in details of last [release](https://github.com/TestlumFramework/Testlum/releases) (**RESOURCES_EXAMPLE.zip**)
+Example of test resources can be found also in details of last [release](https://github.com/TestlumFramework/Testlum/releases) (**RESOURCES_EXAMPLE.zip**).
 
 ### Run from sources
 1. Clone the repository to your local machine
@@ -12,7 +12,7 @@ Example of test resources can be found also in details of last [release](https:/
 
 
 ### Run from CLI
-You can download .jar file of Testlum from our [releases](https://github.com/TestlumFramework/Testlum/releases)
+You can download .jar file of Testlum from our [releases](https://github.com/TestlumFramework/Testlum/releases).
 
 And then simply execute following command in CLI
 ```shell
