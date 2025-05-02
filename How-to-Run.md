@@ -14,7 +14,7 @@ Example of test resources can be found also in details of last [release](https:/
 ### Run from CLI
 You can download .jar file of Testlum from our [releases](https://github.com/TestlumFramework/Testlum/releases).
 
-And then simply execute following command in CLI
+And then simply execute following command in CLI.
 ```shell
   java -jar testlum-{version}.jar -c={config-file-name}.xml -p=path/to/test-resources
 ```
