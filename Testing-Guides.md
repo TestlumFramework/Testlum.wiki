@@ -1,6 +1,6 @@
-# User Guides
+# Testing Guides
 
-Welcome to the **User Guides** section!  
+Welcome to the **Testing Guides** section!  
 Here you will find detailed documentation to help you work with the different areas of Testlum.
 
 ## 📚 Topics
