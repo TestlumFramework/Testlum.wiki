@@ -8,11 +8,11 @@
 ## Supported Messaging Services
 
 - 📧 [SendGrid](#-sendgrid)
-- ✉️ [SES (Simple Email Service)](#-ses-simple-email-service-command)
+- ✉️ [SES (Simple Email Service)](#-simple-email-service-command)
 - 📤 [SMTP](#-smtp-command)
 - 📞 [Twilio](#-twilio-command)
 
-# 📧 `sendgrid`
+# 📧 Sendgrid
 
 <details>
 <summary>SendGrid</summary>
@@ -173,7 +173,7 @@ You can also specify URL query parameters:
 
 </details>
 
-# ✉️ SES (Simple Email Service) Command
+# ✉️ Simple Email Service Command
 
 <details>
 <summary>SES</summary>
