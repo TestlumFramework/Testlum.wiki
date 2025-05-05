@@ -14,12 +14,6 @@ You can configure screenshot capturing via the `ui.xml` file:
 - Screenshots are saved into a `screenshots` folder in the same folder where `scenario.xml` is placed.
 - They are also visible inside generated reports for easy step-by-step tracking.
 
-> Takes screenshots for each UI test step.
-> 
-> Screenshots will appear in screenshots folder. And they can be check after running the test.
-> 
-> In addition, they can be seen in reports: open the test report in the report folder and see each step of the UI test with an attached screenshot.
-
 <div align="center">
 <img src="https://uploads.developerhub.io/prod/N9E3/0nytyuk2aaby7d5a09phmwpdlykkuxk7h7a1czzwzesovcnjd5wifvr00oozucf8.png">
 </div>
