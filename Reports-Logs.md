@@ -225,7 +225,7 @@ Reports dashboard:
 >Running a report
 > 1. To run a report on the server, make sure that `<klovServerReportGenerator enable="true">`.
 > 2. Run your docker-compose-report.file.
-> 3. Go to the specified host in global.config.file - inside the tag <klovServer url="http://localhost:1010"/>.
+> 3. Go to the specified host in global.config.file - inside the tag `<klovServer url="http://localhost:1010"/>`.
 > 4. Run the test scenarios.
 
 Dashboard Server Report:
