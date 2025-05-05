@@ -102,7 +102,7 @@
 
 </div>
 
-> After loading of the iOS. Simulator is ready to be used.
+> After loading of the iOS simulator is ready to be used.
 
 > To get `UDID` of the iOS simulator you need to go back to Xcode. On the tool bar choose `Window` and choose there `devices and simulators`.
 
