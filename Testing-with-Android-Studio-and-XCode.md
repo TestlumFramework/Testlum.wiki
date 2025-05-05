@@ -131,7 +131,7 @@
 <img src="https://uploads.developerhub.io/prod/N9E3/l76tdl20ld21r5wz72u83kwnoqf8jm23j3rd7pzf2bg3bdbu2ef3uzwr2hz54hcu.png">
 </div>
 
-> [Set up]((./UI-Configuration#Mobile-Browser)) connecting in the config file in Testlum:
+> [Set up](./UI-Configuration#Mobile-Browser) connecting in the config file in Testlum:
 > ```xml
 > <connection>
 >    <appiumServer>
