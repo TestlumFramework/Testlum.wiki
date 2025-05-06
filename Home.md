@@ -22,6 +22,6 @@ If you're stuck or have ideas to improve the project, feel free to:
 - Open an issue on the [main repository](https://github.com/TestlumFramework/Testlum/issues)
 - Start a discussion in our Discord
 
-<a target="_blank" href="https://discord.gg/YJKQcZ4c"><img src="https://dcbadge.limes.pink/api/server/YJKQcZ4c" alt=""></a>
+<a target="_blank" href="https://discord.gg/JxfcZPqBNY"><img src="https://dcbadge.limes.pink/api/server/JxfcZPqBNY" alt=""></a>
 
 Happy testing! 🧪✨
