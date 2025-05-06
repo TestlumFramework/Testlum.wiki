@@ -16,6 +16,6 @@ Come hang out with us in our official **Discord community** – a place built fo
 ### ✅ It’s totally free.
 ### 💙 Super welcoming and beginner-friendly.
 
-<a target="_blank" href="https://discord.gg/YJKQcZ4c"><img src="https://dcbadge.limes.pink/api/server/YJKQcZ4c" alt=""></a>
+<a target="_blank" href="https://discord.gg/JxfcZPqBNY"><img src="https://dcbadge.limes.pink/api/server/JxfcZPqBNY" alt=""></a>
 
 We can’t wait to meet you there!

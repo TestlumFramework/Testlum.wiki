@@ -62,11 +62,13 @@ You can define variables **outside** and **inside** `<web>` blocks.
 #### `path`
 > You can create a variable with a value from the previous `expected` file, using jpath.
 > ```xml
-> <var comment="Create a variable for the value 'product_id Referring via 'jpath' to the previous                         expected_file to get the desired value" name="PRODUCT_ID">
+> <var comment="Create a variable for the value 'product_id Referring via 'jpath' to the previous expected_file" 
+>       name="PRODUCT_ID">
 >     <path value="$.[0].content.[0].PRODUCT_ID"/>
 > </var>
 > 
-> <http comment="Use the received variable in the 'http' request to get information about a specific                      product" alias="SHOPIZER">
+> <http comment="Use the received variable in the 'http' request to get information about a specific product" 
+>       alias="SHOPIZER">
 >     <get endpoint="/api/v1/products/{{PRODUCT_ID}}">
 >         <response code="200" file="expected_4.json"/>
 >     </get>
@@ -156,11 +158,25 @@ Additional types supported inside `<web>`:
 > </var>
 > ```
 
-> With `attribute` you can create a variable from an element attribute.
+> With `attribute` you can extract a value from an element’s attribute and store it as a variable.
+>
+> This is useful when you want to assert or reuse dynamic values from the UI (e.g., button text, links, data-* attributes).
+>
 > ```xml
 > <var comment="Check that element isn't present on the page" name="openModaName">
 >     <element>
->          <attribute name="innerHTML" locator="modal.openModalBtn"/>
+>         <attribute name="innerHTML" locator="modal.openModalBtn"/>
 >     </element>
 > </var>
 > ```
+> 
+> 💡 **Tips on common attribute names:**
+> 
+> - `innerHTML`: Captures the HTML content inside an element (e.g., button text).
+> - `value`: Often used for input fields (e.g., `<input value="Test">`).
+> - `href`: For anchor links (e.g., `<a href="/home">Home</a>`).
+> - `src`: For image or script sources.
+> - `data-*`: Custom attributes like `data-id`, `data-name` — helpful for dynamic data.
+> - `class`: Can be used to check if a specific style or state (like `active`, `error`) is applied.
+> 
+> ✅ Use attributes to dynamically extract values for assertions, reuse in other steps, or debugging unexpected behavior.

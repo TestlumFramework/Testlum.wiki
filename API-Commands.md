@@ -12,16 +12,16 @@
 
 ## 🌐 `http`
 
-The `http` command allows you to perform API requests such as `GET`, `POST`, `PUT`, `DELETE`, and more within your test scenarios.
+The `http` command allows you to perform API requests such as `GET`, `POST`, `PUT`, `DELETE`, `PATCH`, `OPTIONS`, `TRACE`, `HEAD` within your test scenarios.
 
 ### ⚙️ General Parameters
 
-| **Parameter** |      **Type**      | **Required** | **Default** |                    **Description**                    |
-|:-------------:|:------------------:|:------------:|:-----------:|:-----------------------------------------------------:|
-|   `comment`   |       String       |      ✅       |      -      |           Description of the HTTP request            |
-|    `alias`    |       String       |      ✅       |      -      |    Unique name from your `integration.xml` setup     |
-|  `condition`  | Boolean  |      ❌       |      -      |            Condition to execute this step            |
-|  `threshold`  |    Integer (ms)    |      ❌       |      -      | Max allowed time for execution (failure if exceeded) |
+| **Parameter** |   **Type**   | **Required** | **Default** |                   **Description**                    |
+|:-------------:|:------------:|:------------:|:-----------:|:----------------------------------------------------:|
+|   `comment`   |    String    |      ✅       |      -      |           Description of the HTTP request            |
+|    `alias`    |    String    |      ✅       |      -      |    Unique name from your `integration.xml` setup     |
+|  `condition`  |   Boolean    |      ❌       |      -      |            Condition to execute this step            |
+|  `threshold`  | Integer (ms) |      ❌       |      -      | Max allowed time for execution (failure if exceeded) |
 
 ## 🛠️ Inside HTTP Methods
 

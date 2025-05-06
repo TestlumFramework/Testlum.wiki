@@ -414,7 +414,8 @@ Each `<query>` can contain:
 ### 🧪 Example Usage — Single Query
 
 > ```xml
-> <redis comment="Check ability to get key-value pair using GET command" alias="MY_REDIS" file="expected_1.json">
+> <redis comment="Check ability to get key-value pair using GET command" 
+>          alias="MY_REDIS" file="expected_1.json">
 >     <query>
 >         <command>GET</command>
 >         <arg>name</arg>
@@ -425,7 +426,8 @@ Each `<query>` can contain:
 ### 🧪 Example Usage — Multiple Queries
 
 > ```xml
-> <redis comment="Check ability to execute two queries inside one 'redis' command" alias="MY_REDIS" file="expected_2.json">
+> <redis comment="Check ability to execute two queries inside one 'redis' command" 
+>       alias="MY_REDIS" file="expected_2.json">
 >     <query>
 >         <command>SET</command>
 >         <arg>name</arg>

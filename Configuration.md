@@ -6,7 +6,7 @@ To get started with Testlum, you need to configure your testing environment prop
 
 To start working with Testlum, you need to create a directory with your project's resources which will contain the main folders of your directory and `global-config.xml` file with global configuration settings for your project.
 
-Detailed guide and explanation how to do this you can find right [here](./Testlum-Strucure). 
+Detailed guide and explanation how to do this you can find right [here](./Testlum-Structure). 
 
 ## Global Configuration
 

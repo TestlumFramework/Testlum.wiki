@@ -61,7 +61,7 @@
 > - `platformVersion` – version of the Android that is installed on the device.
 > - `udid` – Unique Device Identifier. Emulator-5554 is default UDID for an Android device.
 > - `appPackage` – app package name.
-> - `appActivity` – app activity that found in 14 steps or if it does not work, then you can download the "apk info" application to the device and find an activity with the name MainActivity or HomeActivity.
+> - `appActivity` – app activity that found in previous screenshot or if it does not work, then you can download the "apk info" application to the device and find an activity with the name MainActivity or HomeActivity.
 >
 > ```xml
 > <deviceName>Pixel 5 API 31</deviceName>

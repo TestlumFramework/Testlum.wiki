@@ -27,9 +27,9 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ```xml
 
-<globalTestConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-                         xmlns="http://www.knubisoft.com/testlum/testing/model/global-config"
-                         xsi:schemaLocation="http://www.knubisoft.com/testlum/testing/model/global-config global-config.xsd">
+<globalTestConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xmlns="http://www.knubisoft.com/testlum/testing/model/global-config"
+    xsi:schemaLocation="http://www.knubisoft.com/testlum/testing/model/global-config global-config.xsd">
 
     <parallelExecution>false</parallelExecution>
     <stopScenarioOnFailure>false</stopScenarioOnFailure>
@@ -183,7 +183,7 @@ The default set of basic commands for configuration ```global-config.xml```:
 |    threads    | Integer  |    false     |      1      | Parallel execution allow to run tests concurrently, however, in the case of tests that affect each other, the tests will fail because of the same environment. |
 
 ### Vault
-> It is a command for interaction with the Volt service and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
+> It is a command for interaction with the Vault service and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
 > ```xml
 > <vault>
 >     <host>HOST</host>

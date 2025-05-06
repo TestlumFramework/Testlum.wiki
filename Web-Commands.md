@@ -56,7 +56,8 @@ Testlum web commands are grouped into the following functional areas:
 > 
 >     <wait comment="Wait for visualizing a click" time="2" unit="seconds"/>
 > 
->     <click comment="Click on the 'Shopizer' website link which opens in a new window" locator="shopizer.webSiteShopizer"/>
+>     <click comment="Click on the 'Shopizer' website link which opens in a new window" 
+>               locator="shopizer.webSiteShopizer"/>
 >   
 > </web>
 > ```
@@ -208,7 +209,7 @@ The `dropDown` command is used to select or deselect options inside a dropdown m
 > <dropDown comment="Deselect all countries" locator="registration.country">
 >     <allValues type="deselect"/>
 > </dropDown>
-> <dropDown comment="" locator="">
+> <dropDown comment="Select first value from dropDown" locator="registration.country">
 >     <oneValue type="select" by="index" value="1"/>
 > </dropDown>
 > ```
@@ -251,8 +252,7 @@ The `hover` command moves the mouse cursor over a specific UI element, triggerin
 <summary>hotkey</summary>
 
 ## ⌨️ `hotKey`
-
-The `hotKey` command simulates pressing individual keys or key combinations on the keyboard, such as `Tab`, `Enter`, `Space`, and more.
+The `hotKey` command simulates pressing individual keys or key combinations on the keyboard, such as `backSpace` `copy` `cut` `enter` `escape` `highlight` `paste` `space` `tab`.
 
 ### 📋 Parameters
 
@@ -356,9 +356,6 @@ The `dragAndDrop` command allows you to drag an element from one location and dr
 > ```
 
 - Use `fileName` to upload a file during the drag-and-drop action. The file must be located in the same folder as the test scenario.
-
-✅ **Tip:**  
-Drag-and-drop actions can also simulate file uploads by specifying the `fileName` parameter. This is useful for testing file upload interfaces.
 
 
 </details>
@@ -611,12 +608,23 @@ The `assert` command is used to verify conditions on the page, such as checking 
 > ```xml
 > <assert comment="Check that element is present on the page">
 >     <attribute comment="Assert 'password' field"
->                name="name"
+>                name="class"
 >                locator="registration.inputPassword">
 >         <content>password</content>
 >     </attribute>
 > </assert>
 > ```
+
+> 💡 **Tips on common attribute names:**
+> 
+> - `innerHTML`: Captures the HTML content inside an element (e.g., button text).
+> - `value`: Often used for input fields (e.g., `<input value="Test">`).
+> - `href`: For anchor links (e.g., `<a href="/home">Home</a>`).
+> - `src`: For image or script sources.
+> - `data-*`: Custom attributes like `data-id`, `data-name` — helpful for dynamic data.
+> - `class`: Can be used to check if a specific style or state (like `active`, `error`) is applied.
+> 
+> ✅ Use attributes to dynamically extract values for assertions, reuse in other steps, or debugging unexpected behavior.
 
 ### 🧪 Example Usage: Assert Multiple Elements
 
@@ -642,7 +650,8 @@ The `assert` command is used to verify conditions on the page, such as checking 
 >     </equal>
 > 
 >     <present comment="Check that element is present on page" locator="forms.save"/>
->     <present comment="Check that element is NOT present on page" locator=".//img[@alt='Sunset in the mountains']" locatorStrategy="xpath" negative="true"/>
+>     <present comment="Check that element is NOT present on page" 
+>               locator=".//img[@alt='Sunset in the mountains']" locatorStrategy="xpath" negative="true"/>
 >     <checked comment="Check that checkbox is NOT chosen" locator="uiElements.checkbox" negative="true"/>
 >     <checked comment="Check that checkbox is chosen" locator="uiElements.checkbox" negative="false"/>
 >     <alert comment="Check that alert text is equal to expected content">
@@ -729,11 +738,12 @@ The `image` command captures a screenshot and compares it to an expected image, 
 
 > ```xml
 > <image comment="Compare image from the page" file="compare2.png">
->     <picture locator="image.compare"/>
+>     <picture locator="image.compare" attribute="src"/>
 > </image>
 > ```
 
-- This compares the image from the page (`locator="image.compare"`) with the expected image file.
+- This command **downloads the image from the page using the `src` attribute** of the element found by `locator="image.compare"`, and then compares it **pixel-by-pixel** with the local image file `compare2.png`.
+- The `attribute="src"` is used to extract the image URL from the page.
 
 > ✅ **Tip:**
 > - Image comparison works best with specific elements and smaller portions of the page (use `part` instead of `fullScreen` for better accuracy).
@@ -827,6 +837,11 @@ The `wait` command pauses the execution of the scenario for a specified time, al
 > ✅ **Tip:**  
 > Use `threshold` to limit the execution time, ensuring the test fails if the element is not found or the action does not complete within the allowed time.
 
+> ⚠️ Note:
+> The `wait` command is not the same as the global `autowait` setting in your configuration file.
+> While `autowait` defines the default timeout for all element lookups, the `wait` command gives you explicit control over pauses and wait conditions inside the test scenario.
+
+
 </details>
 
 <details>
@@ -852,8 +867,8 @@ The `repeat` command allows you to repeat any action or sequence of commands mul
 > ```xml
 > <web comment="Start web scripts">
 >     <repeat comment="Check the ability to run variations in repeat" variations="variations_2.csv">
->         <click comment="Click on drop-down field" locator="uiElements.dropDownField"/>
->         <click comment="Click on first option" locator="uiElements.firstOptions"/>
+>         <click comment="Click on registration button" locator="uiElements.register"/>
+>         <input comment="Input user email" locator="uiElements.email" value="{{variableFromVariationFile}}"/>
 >         <wait comment="Wait for 1 second" time="1"/>
 >     </repeat>
 > </web>

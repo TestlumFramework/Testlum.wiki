@@ -279,7 +279,8 @@ The `receive` command is used to **receive a message** from an SQS queue.
 >     <file>expected_10.json</file>
 >   </receive>
 >   
->   <receive queue="queue1" receiveRequestAttemptId="1" maxNumberOfMessages="1" visibilityTimeout="1" waitTimeSeconds="1">
+>   <receive queue="queue1" receiveRequestAttemptId="1" maxNumberOfMessages="1" 
+>               visibilityTimeout="1" waitTimeSeconds="1">
 >     <value>
 >         [ "Hello World!" ]
 >     </value>

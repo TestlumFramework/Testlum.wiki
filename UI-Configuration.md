@@ -22,7 +22,8 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 >         <takeScreenshots enabled="false"/>
 >         <elementAutowait seconds="5"/>
 >         <browsers>
->             <chrome alias="CHROME_0" enabled="true" maximizedBrowserWindow="false" headlessMode="false"
+>             <chrome alias="CHROME_0" enabled="true" 
+>                     maximizedBrowserWindow="false" headlessMode="false"
 >                     browserWindowSize="1536x864">
 >                 <browserType>
 >                     <localBrowser driverVersion="123"/>
@@ -93,13 +94,13 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 > Allows to configure different types of Google Chrome, Opera, Safari, Microsoft Edge and Firefox browsers, such as
 > ```localBrowser```, ```remoteBrowser``` and ```browserInDocker```.
 
-|     **Attribute**      | **Type** | **Required** | **Default** |                                                  **Description**                                                  |
-|:----------------------:|:--------:|:------------:|:-----------:|:-----------------------------------------------------------------------------------------------------------------:|
-|         alias          |  String  |     true     |   DEFAULT   |                                       You can give an Alias to any browser                                        |
-| maximizedBrowserWindow | Boolean  |     true     |    false    |                  When selected true, test scenarios will be executed on maximized browser window                  |
-|      headlessMode      | Boolean  |     true     |    false    | When selected true, browser window will be shown during test execution (available only for Chrome, Edge, Firefox) |
-|   browserWindowSize    |  String  |    false     |      -      |               When selected true, you can choose any window size for your UI test. Format: 1536x864               |
-|        enabled         | Boolean  |     true     |    false    |                                   Whether configured browser is enabled or not                                    |
+|     **Attribute**      | **Type** | **Required** | **Default** |                                                  **Description**                                                   |
+|:----------------------:|:--------:|:------------:|:-----------:|:------------------------------------------------------------------------------------------------------------------:|
+|         alias          |  String  |     true     |   DEFAULT   |                                        You can give an Alias to any browser                                        |
+| maximizedBrowserWindow | Boolean  |     true     |    false    |                  When selected true, test scenarios will be executed on maximized browser window                   |
+|      headlessMode      | Boolean  |     true     |    false    | When selected false, browser window will be shown during test execution (available only for Chrome, Edge, Firefox) |
+|   browserWindowSize    |  String  |    false     |      -      |               When selected true, you can choose any window size for your UI test. Format: 1536x864                |
+|        enabled         | Boolean  |     true     |    false    |                                    Whether configured browser is enabled or not                                    |
 
 <details>
 <summary>Browser Types</summary>
@@ -253,7 +254,7 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 >
 > Currently, we are supporting next connections: ```browserStack```, ```appium```.
 > 
-> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing).
+> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Browser-Testing).
 
 <details>
 <summary>Supported way of Connection</summary>
@@ -431,7 +432,7 @@ Inside this command you are able to configure all settings that needed to conduc
 >
 > Currently, we are supporting next connections: ```browserStack```, ```appium```.
 >
-> Detailed guide for set up for mobile and native testing can be found [here](./Mobile-Testing).
+> Detailed guide for set up for mobile and native testing can be found [here](./Native-Applications-Testing).
 
 <details>
 <summary>Supported way of Connection</summary>
@@ -442,7 +443,7 @@ Inside this command you are able to configure all settings that needed to conduc
 ### ```browserStack```
 > This command indicates that this configuration is for using BrowserStack for testing.
 >
-> [Details how to set up your BrowserStack account]
+> [Details how to set up your BrowserStack account](./Testing-with-BrowserStack)
 
 ### ```appiumServer```
 > This command indicates that this configuration is for using Appium Server for testing.

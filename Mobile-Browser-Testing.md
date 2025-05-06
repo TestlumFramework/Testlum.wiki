@@ -14,7 +14,8 @@ Please note that the following commands are **not supported** in mobile browser 
 ### Example:
 
 > ```xml
-> <mobilebrowser comment="Test mobile browser behavior" threshold="500" condition="true" clearCookiesAfterExecution="false" clearLocalStorageByKey="test">
+> <mobilebrowser comment="Test mobile browser behavior" threshold="500" condition="true" 
+>                   clearCookiesAfterExecution="false" clearLocalStorageByKey="test">
 >     <input comment="Input user email" locator="login.email" value="test@testlum.com"/>
 > </mobilebrowser>
 > ```

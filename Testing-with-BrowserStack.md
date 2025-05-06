@@ -27,7 +27,7 @@ Follow these simple steps:
 
 #### 📥 Step 1: Download the BrowserStack Local Binary
 
-- Download the [Local Binary](https://www.browserstack.com/docs/automate/selenium/local-testing-binary) suitable for your operating system (Windows, Mac, or Linux).
+- Download the [Local Binary](https://www.browserstack.com/docs/local-testing/releases-and-downloads) suitable for your operating system (Windows, Mac, or Linux).
 - After downloading, **unzip** the file.
 
 

@@ -34,14 +34,9 @@ Includes examples of using variation files, organizing tests into folders, and h
 
 ## ⚖️ [Comparison](./Comparison)
 
-See how **Testlum** stacks up against other testing tools:
+🧪 **In-test result comparison:**
 
-- No-code approach vs traditional automation
-- Unified scripting across test types
-- Handling of dynamic content (e.g., React IDs)
-- Built-in scheduling and CI/CD integration
-
-> Great for explaining the value of Testlum to your team or stakeholders.
+Testlum compares **expected** and **actual** results after each test step. For each request or query, if an `expected` file is defined, Testlum automatically generates the corresponding `actual` file and compares them. It supports both **strict** (exact match) and **lenient** (flexible match) modes, making it ideal for verifying dynamic systems while maintaining reliability.
 
 ---
 

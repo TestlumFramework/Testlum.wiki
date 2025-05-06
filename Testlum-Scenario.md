@@ -1,6 +1,6 @@
 # All About Testlum Scenario
 
-> To move forward, make sure you familiarize yourself with the [Testlum Structure](./Testlum-Strucure).
+> To move forward, make sure you familiarize yourself with the [Testlum Structure](./Testlum-Structure).
 
 > Every `scenario.xml` has based initial structure.
 > ```xml
@@ -37,7 +37,7 @@
 | **Element**  | **Type** | **Required** | **Default** |                           **Description**                            |
 |:------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------:|
 | `variations` |  String  |    false     |      -      |    Check [Variations](./Variations) page for detailed explanation    |
-|    `tags`    |  String  |     true     |      -      | Check [Scenario Tags](./Scenario-Tags) page for detailed explanation |
+|    `tags`    |  String  |     true     |      -      | Check [Scenario Tags](./Tags) page for detailed explanation |
 
 |          **Attribute**           |  **Type**  |  **Required**  | **Default** |                                  **Description**                                  |
 |:--------------------------------:|:----------:|:--------------:|:-----------:|:---------------------------------------------------------------------------------:|

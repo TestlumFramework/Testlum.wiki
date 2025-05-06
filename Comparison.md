@@ -32,6 +32,84 @@ Having the structure `expected_1.json`, `actual_1.json` - the number is put, dep
 - After running the test scenario and executing this query, comparison will automatically generate an `actual_file` with the scenario step number, see an empty file `expected_11.json` and compare it with the query result received in `actual_11.json`. If the result of the request is satisfactory to the user, it will transfer all data from the actual file to the expected file, for further comparison and successful completion of the test scenario.
 - `comparison` - will generate the `actual` file only if the content between `actual` and `expected` does not match.
 
+### Comparison modes
+
+Testlum supports two modes for comparison. Let's dive deeper into `strict` and `lenient` comparison modes in Testlum
+
+#### `strict` mode
+
+`Strict` mode means everything must match exactly — including:
+- All fields must be present.
+- Order of elements (especially in arrays/lists) must match.
+- Data types must be exactly the same.
+- Values must be identical.
+
+> ```xml
+> <http comment="Check ability to login added user with valid credentials" 
+>       alias="MEGA_APP_BASIC">
+>     <post endpoint="/basic/login">
+>         <response code="200" file="expected_3.json" mode="strict"/>
+>         <header name="Authorization"
+>                 data="Basic dGVzdGx1b"/>
+>         <body>
+>             <raw>
+>                 {
+>                 "username": "testlum",
+>                 "password": "$2a$10$S"
+>                 }
+>             </raw>
+>         </body>
+>     </post>
+> </http>
+> ```
+
+#### `lenient` mode
+
+Lenient mode is more forgiving:
+- Extra fields are usually ignored.
+- Order may not matter (especially in JSON objects or arrays).
+- Minor type mismatches may be tolerated (e.g., "123" vs. 123).
+- Only relevant or expected fields are compared.
+
+> ```xml
+> <http comment="Check ability to login added user with valid credentials" 
+>       alias="MEGA_APP_BASIC">
+>     <post endpoint="/basic/login">
+>         <response code="200" file="expected_3.json" mode="lenient"/>
+>         <header name="Authorization"
+>                 data="Basic dGVzdGx1b"/>
+>         <body>
+>             <raw>
+>                 {
+>                 "username": "testlum",
+>                 "password": "$2a$10$S"
+>                 }
+>             </raw>
+>         </body>
+>     </post>
+> </http>
+> ```
+
+> ✅ **Tips:**  
+>> `strict` mode is useful for verifying exact structure (e.g., schema validation).
+> 
+>> `lenient` mode is better for checking essential correctness without enforcing formatting or extras.
+> 
+>> `strict` is default mode for comparison in Testlum
+
+### Comparison Modes Summary
+
+|        **Feature**        |                                  **Strict Mode**                                   |                             **Lenient Mode**                             |
+|:-------------------------:|:----------------------------------------------------------------------------------:|:------------------------------------------------------------------------:|
+|      Field presence       |                             All fields must be present                             |                       Missing fields are tolerated                       |
+|        Field order        |                     Must match exactly (especially for arrays)                     |                             Order can differ                             |
+|         Data type         |          Must match exactly (e.g., `"123"` vs `123` considered different)          |    Minor mismatches allowed (e.g., `"123"` vs `123` considered equal)    |
+|       Extra fields        |                                    Not allowed                                     |                                 Ignored                                  |
+|       Default mode        |                                       ✅ Yes                                        |                                   ❌ No                                   |
+|       Suitable for        |                     Schema validation, exact structural match                      |            Functional correctness without strict enforcement             |
+|       Example usage       |            `<response code="200" file="expected.json" mode="strict"/>`             |       `<response code="200" file="expected.json" mode="lenient"/>`       |
+
+
 <details open>
 <summary>Regular Expressions</summary>
 

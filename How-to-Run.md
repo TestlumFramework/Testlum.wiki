@@ -66,25 +66,3 @@ Or you can use our official docker image from [Docker Hub](https://hub.docker.co
 ```shell
   docker pull testlum/testlum
 ```
-
-### Run via Testlum IDE
-1. You need to create an account on the Testlum website https://testlum.com/sign-up.
-2. Download a necessary build for your OS from https://testlum.com/account/builds.
-
-<div align="center">
-    <img src="https://uploads.developerhub.io/prod/N9E3/akrq0euw0ovg2iqx9yz46gc0431h9o0ovteg5eto5d8rkfly04yw584so887ztr1.png" alt="AWS" width="1000"/>
-</div>
-
-3. Open the downloaded Testlum on the laptop (if necessary, give access in System Settings to open an app that was downloaded not from the official app store).
-4. Login with your credentials from the Testlum website.
-5. Create a new project (it’s recommended to use JDK 11+). If you want to have an example of the scenario, mark the checkbox "Add sample code". It includes an example of test resources containing the required folder structure, a configuration file with minimal settings, a few simple test scenarios, and other needed data (e.g., db patches, web element locators, etc.).
-
-<div align="center">
-    <img src="https://uploads.developerhub.io/prod/N9E3/zsdonjbf4laps4ov31ckb761535m7f838tinovg8lp3yfoi63allsjuygkam5513.png" alt="AWS" width="1000"/>
-</div>
-
-6. That’s all. Now you can create and run the first test scenarios by clicking the Run button:
-
-<div align="center">
-    <img src="https://uploads.developerhub.io/prod/N9E3/r4xcggpnl0nlb7lfxe57k8z8s4cixas7d4qcv8abwwf9r6ofu28jk5c2tdn5j4a1.png" alt="AWS" width="1000"/>
-</div>

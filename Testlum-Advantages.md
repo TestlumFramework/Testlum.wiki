@@ -48,7 +48,6 @@ The test scenario has a very clean and readable look due to the structure of com
     </title>
 </assert>
 ```
-➡️ **[Test UI Builder](./Test-UI-Builder)** – We've created special UI builder for tests creation to simplify everything even more.
 
 Test scenarios are living test cases.
 

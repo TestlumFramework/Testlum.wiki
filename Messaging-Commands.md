@@ -8,7 +8,7 @@
 ## Supported Messaging Services
 
 - 📧 [SendGrid](#-sendgrid)
-- ✉️ [SES (Simple Email Service)](#-simple-email-service-command)
+- ✉️ [SES (Simple Email Service)](#-ses-command)
 - 📤 [SMTP](#-smtp-command)
 - 📞 [Twilio](#-twilio-command)
 
@@ -173,7 +173,7 @@ You can also specify URL query parameters:
 
 </details>
 
-# ✉️ Simple Email Service Command
+# ✉️ SES Command
 
 <details>
 <summary>SES</summary>
@@ -268,7 +268,7 @@ This tag is responsible for sending SMTP emails with specified parameters.
 
 </details>
 
-# 📞 Twilio Command
+# 📱 Twilio Command
 
 <details>
 <summary>Twilio</summary>
