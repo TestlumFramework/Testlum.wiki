@@ -252,7 +252,7 @@ The `hover` command moves the mouse cursor over a specific UI element, triggerin
 <summary>hotkey</summary>
 
 ## ⌨️ `hotKey`
-The `hotKey` command simulates pressing individual keys or key combinations on the keyboard, such as `backSpace` `copy` `cut` `enter` `escape` `highlight` `paste` `space` `tab`.
+The `hotKey` command simulates pressing individual keys or key combinations on the keyboard, such as `backSpace`, `copy`, `cut`, `enter`, `escape`, `highlight`, `paste`, `space`, `tab`.
 
 ### 📋 Parameters
 
