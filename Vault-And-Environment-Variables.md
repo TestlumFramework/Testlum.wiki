@@ -17,7 +17,7 @@ These features allow you to:
 Let’s explore how to integrate these powerful tools in your setup! 👇
 
 ## Vault
-> It is a command, for interaction with the Volt service, and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
+> It is a command, for interaction with the Vault service, and creation of variables for configurations. It offers features for secret storage, dynamic secret generation, authentication.
 > ```xml
 > <vault>
 >     <host>HOST</host>
