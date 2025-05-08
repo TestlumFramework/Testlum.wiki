@@ -29,6 +29,6 @@ Learn how to configure mobile profiles, emulate user behavior, and address the s
 Discover how to automate native Android and iOS apps using Appium.  
 Understand app installation, working with native elements, handling gestures like swipe and tap, and setting up test runs on emulators or real devices.
 
-## [3-in-1 Scenario](./3-in-1-Scenario.md)
+## [3-in-1 Scenario](./3-in-1-Scenario)
 
 Testlum can also be used in 3-in-1 scenarios. You can use `web`, `mobilebrowser`, and `native` in one scenario and run it in one scenario. To start, you just need a raised Appium server, Android studio, and a configured config file.
