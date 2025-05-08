@@ -34,7 +34,7 @@ Having the structure `expected_1.json`, `actual_1.json` - the number is put, dep
 
 ### Comparison modes
 
-Testlum supports two modes for comparison. Let's dive deeper into `strict` and `lenient` comparison modes in Testlum
+Testlum supports two modes for comparison. Let's dive deeper into `strict` and `lenient` comparison modes in Testlum.
 
 #### `strict` mode
 
