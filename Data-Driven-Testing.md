@@ -39,9 +39,9 @@ After the data has been uploaded to the selected database, the QA specialist can
 
 Data-driven testing is also great for WEB testing. It allows you to track down a large number of bugs at an early stage of development. Especially effective for:
 
-- Detection of functionality bugs
-- Detection of unhandled exceptions when interacting with the interface
-- Detection of loss or distortion of data transmitted through interface elements;
+- Detection of functionality bugs;
+- Detection of unhandled exceptions when interacting with the interface;
+- Detection of loss or distortion of data transmitted through interface elements.
 
 Files available for migration:
 
