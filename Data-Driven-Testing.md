@@ -14,7 +14,7 @@ This method allows a QA specialist to prepare a set of test data at the early st
 
 To create a dataset, the tester only needs to create a file with the required extension and put it in the data folder (storage for test data).
 
-Migration to any of the databases is easy to do with the global tag <migrate>.
+Migration to any of the databases is easy to do with the global tag `migrate`.
 
 > ```xml
 > <migrate comment="Add data set for database" alias="ALIAS" name="MYSQL">

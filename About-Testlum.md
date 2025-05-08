@@ -19,4 +19,6 @@ Testlum's test cycle provides a centralized solution for collecting, analyzing, 
 
 ➡️ **[Data-Driven Testing](./Data-Driven-Testing)** – Test individual applications in multiple environments with large data sets and stable test cases
 
-➡️ **[3-In-1-Scenario](./3-in-1-Scenario)** – Automate whatever You need in terms of one testing scenario
+➡️ **[3-In-1-Scenario](./3-in-1-Scenario)** – Automate web, mobile browser and native in terms of one testing scenario
+
+➡️ **[End-to-End testing](./End-To-End-Testing)** – Automate whatever You need in terms of one testing scenario
