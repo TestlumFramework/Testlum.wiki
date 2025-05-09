@@ -68,7 +68,7 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 >>  ```xml
 >>  <post endpoint="/jwt/users">
 >>      <body>
->>          <from file="expected_1.json"/>
+>>          <from file="request_1.json"/>
 >>      </body>
 >>  </post>
 >>  ```
