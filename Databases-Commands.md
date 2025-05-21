@@ -58,7 +58,7 @@ The `<clickhouse>` tag sends SQL queries to a ClickHouse database and optionally
 ### Example with multiple queries:
 
 > ```xml
-> <clickhouse comment="Run multiple queries" alias="ALIAS">
+> <clickhouse comment="Run multiple queries" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </clickhouse>

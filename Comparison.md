@@ -27,7 +27,7 @@ Having the structure `expected_1.json`, `actual_1.json` - the number is put, dep
 ### Steps
 - Make a request specifying the expected file (with the scenario step number, in this case `expected_11.json`).
 - Create a file in the scenario folder with the name specified inside the postgres request (in this case, `expected_11.json`).
-- Leave generated `expected_11.json` empty.
+- Write to generated `expected_11.json` - `{}`.
 - Run test scenario.
 - After running the test scenario and executing this query, comparison will automatically generate an `actual_file` with the scenario step number, see an empty file `expected_11.json` and compare it with the query result received in `actual_11.json`. If the result of the request is satisfactory to the user, it will transfer all data from the actual file to the expected file, for further comparison and successful completion of the test scenario.
 - `comparison` - will generate the `actual` file only if the content between `actual` and `expected` does not match.
