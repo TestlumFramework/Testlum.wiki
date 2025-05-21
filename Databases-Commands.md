@@ -118,7 +118,7 @@ The `<dynamo>` tag sends operations to a DynamoDB table and optionally validates
 ### Example with multiple queries:
 
 > ```xml
-> <dynamo comment="Run multiple queries on DynamoDB" alias="ALIAS">
+> <dynamo comment="Run multiple queries on DynamoDB" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </dynamo>
@@ -177,7 +177,7 @@ The `<mongo>` tag is used to send operations to a MongoDB database and optionall
 ### Example with multiple queries:
 
 > ```xml
-> <mongo comment="Run multiple queries on MongoDB" alias="ALIAS">
+> <mongo comment="Run multiple queries on MongoDB" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </mongo>
@@ -236,7 +236,7 @@ The `<mysql>` tag sends SQL queries to a MySQL database and optionally validates
 ### Example with multiple queries:
 
 > ```xml
-> <mysql comment="Run multiple queries on MySQL" alias="ALIAS">
+> <mysql comment="Run multiple queries on MySQL" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </mysql>
@@ -295,7 +295,7 @@ The `<oracle>` tag sends SQL queries to an Oracle database and optionally valida
 ### Example with multiple queries:
 
 > ```xml
-> <oracle comment="Run multiple queries on Oracle" alias="ALIAS">
+> <oracle comment="Run multiple queries on Oracle" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </oracle>
@@ -353,7 +353,7 @@ The `<postgres>` tag is used to execute SQL queries on a PostgreSQL database and
 ### Example with multiple queries:
 
 > ```xml
-> <postgres comment="Run multiple queries on PostgreSQL" alias="ALIAS">
+> <postgres comment="Run multiple queries on PostgreSQL" alias="ALIAS" file="expected_1.json">
 >     <query>SELECT * FROM t_user</query>
 >     <query>SELECT * FROM t_orders</query>
 > </postgres>
