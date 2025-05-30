@@ -279,30 +279,33 @@ You can easily send, receive, and subscribe to messages in real-time communicati
 
 ### 📩 `<receive>` - Receiving Messages
 
-|  **Parameter**  |              **Description**              |
-|:---------------:|:-----------------------------------------:|
-|    `comment`    |      Comment for this receive step       |
-|  `maxRecords`   |  Maximum number of messages to validate  |
-| `timeoutMillis` | Max time to wait for receiving a message |
+|  **Parameter**  |   **Type**   | **Required** | **Default** |              **Description**              |
+|:---------------:|:------------:|:------------:|:-----------:|:-----------------------------------------:|
+|    `comment`    |    String    |      ✅       |      -      |       Comment for this receive step       |
+|     `limit`     |   Integer    |      ❌       |      -      |  Maximum number of messages to validate   |
+| `timeoutMillis` |   Integer    |      ❌       |      -      | Max time to wait for receiving a message  |
+|     `topic`     |    String    |      ❌       |      -      |    Topic name for receiving a message     |
 
 - Messages can be provided inline via `<message>...</message>` or from a file using `<file>expected_X.json</file>`.
 
 > Example:
 > 
 > ```xml
-> <receive comment="Receive a message" maxRecords="1" timeoutMillis="3000">
+> <receive comment="Receive a message" limit="1" timeoutMillis="3000">
 >     <message>[{"some": "payload"}]</message>
 > </receive>
-> <receive comment="Receive a message" maxRecords="1" timeoutMillis="3000">
+> <receive comment="Receive a message" limit="1" timeoutMillis="3000">
 >     <file>expected_2.json</file>
 > </receive>
 > ```
 
 ### 📤 `<send>` - Sending Messages
 
-| **Parameter** |       **Description**       |
-|:-------------:|:---------------------------:|
-|   `comment`   | Comment for this send step |
+
+|  **Parameter**  |   **Type**   | **Required** | **Default** |          **Description**          |
+|:---------------:|:------------:|:------------:|:-----------:|:---------------------------------:|
+|    `comment`    |    String    |      ✅       |      -      |     Comment for this send step    |
+|   `endpoint`    |    String    |      ❌       |      -      | WS endpoint where to send message |
 
 - Message can be provided inline via `<message>...</message>` or from a file.
 

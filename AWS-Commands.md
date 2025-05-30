@@ -139,11 +139,12 @@ The `body` parameter defines the content that will be passed to the Lambda funct
 
 The `response` parameter defines how to handle the Lambda function's response.
 
-| **Parameter** | **Required** |                  **Description**                  |
-|:-------------:|:------------:|:-------------------------------------------------:|
-|    `code`     |      ❌       |  Expected HTTP response code. Default is `200`   |
-|    `file`     |      ❌       |    A file that contains the expected response    |
-|   `header`    |      ❌       | Header name and data to validate in the response |
+| **Parameter** | **Required** |                   **Description**                   |
+|:-------------:|:------------:|:---------------------------------------------------:|
+|    `code`     |      ❌       |    Expected HTTP response code. Default is `200`    |
+|    `file`     |      ❌       |     A file that contains the expected response      |
+|    `mode`     |      ❌       | A mode for response comparison (`lenient` `strict`) |
+|   `header`    |      ❌       |  Header name and data to validate in the response   |
 
 #### 🧪 Example Usage — Response
 
