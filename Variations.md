@@ -93,8 +93,8 @@ To iterate over multiple data sets within a single scenario, use the `variations
 > 1. It is necessary to create a variations file with data, where the names of the expected files corresponding to one step are written:
 > ```text
 > firstName,expected_1
-> Bohdan,expected_1_1.json
-> Anna,expected_1_2.json
+> Bohdan,expected_1_1
+> Anna,expected_1_2
 > ```
 >
 > 2. Next to the scenario, expected files are created according to the name specified in the variations file:
