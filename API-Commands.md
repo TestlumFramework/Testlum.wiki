@@ -37,10 +37,11 @@ Each HTTP method block (like `<get>`, `<post>`, etc.) may contain the following 
 
 ### 📩 Response Validation
 
-| Parameter |                  Description                  |
-|:---------:|:---------------------------------------------:|
-|  `code`   | Expected HTTP response code (e.g., 200, 404) |
-|  `file`   |   File with the expected JSON/XML response   |
+| Parameter |                     Description                     |
+|:---------:|:---------------------------------------------------:|
+|  `code`   |    Expected HTTP response code (e.g., 200, 404)     |
+|  `file`   |      File with the expected JSON/XML response       |
+|  `mode`   | A mode for response comparison (`lenient` `strict`) |
 
 > ```xml
 > <response code="200" file="expected_1.json"/>
@@ -464,11 +465,12 @@ Testlum makes testing GraphQL APIs intuitive and flexible!
 
 ### 📩 Response Validation
 
-| Parameter |                  Description                  |
-|:---------:|:---------------------------------------------:|
-|  `code`   | Expected HTTP response code (default is 200) |
-|  `file`   |  File containing the expected response body  |
-| `header`  |   Expected headers (optional, name + data)   |
+| Parameter |                     Description                     |
+|:---------:|:---------------------------------------------------:|
+|  `code`   |    Expected HTTP response code (default is 200)     |
+|  `file`   |     File containing the expected response body      |
+|  `mode`   | A mode for response comparison (`lenient` `strict`) |
+| `header`  |      Expected headers (optional, name + data)       |
 
 > Example:
 > 
