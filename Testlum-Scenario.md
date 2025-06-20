@@ -14,7 +14,7 @@
 >         <link>https://testlum.com/</link>
 >     </overview>
 > 
->     <settings onlyThis="false" active="true" showInRecorder="true" truncateStorages="true">
+>     <settings onlyThis="false" active="true" truncateStorages="true">
 >         <variations>test.csv</variations>
 >         <tags>testlum</tags>
 >     </settings>
@@ -43,7 +43,6 @@
 |:--------------------------------:|:----------:|:--------------:|:-----------:|:---------------------------------------------------------------------------------:|
 |            `onlyThis`            |  Boolean   |     false      |   `false`   |  If `true`, only this scenario (or multiple scenarios with `onlyThis`) will run  |
 |             `active`             |  Boolean   |     false      |   `true`    |         Indicates whether the scenario should be collected and executed          |
-|         `showInRecorder`         |  Boolean   |     false      |   `false`   |          Controls whether the scenario is visible in the Recorder tool           |
 |        `truncateStorages`        |  Boolean   |     false      |   `false`   |            If `true`, clears all storage before running the scenario             |
 
 
