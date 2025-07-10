@@ -147,43 +147,30 @@
 > </connection>
 > ```
 
-> Click on “Edit configurations”.
+> After completing all the steps, you should see a similar result, which means you are ready to build tests for native applications.
 
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/2c5czzqrz63ccdrmcjd0wnrhnh5n21sqfyf1a1weieqovinzqjy9qgonorx7fa6c.png">
-</div>
-
-> Provide path to Java and Android SDK (this folder can be found after installing Android Studio) if they are not declared as global home variables.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/e1gn74d3xtynuposhvlhkad36u4vpsthtxhehkdn6ex5d6eu7ujoyyf8j0bpj4kf.png">
-</div>
-
-> Click `Save and Restart`.
-
-> Run simulator and start Appium server - Android testing ready to use.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/pfiilzcrgim8lpr3kwiv6v52t9by70id1tvdyzjtushyh4mrw8a068ks1gnej220.png">
-</div>
-
-> ⚠️ **How to deal with set up errors**
-> 
-> If there is a driver error when launching the emulator for a mobile browser, the following will help you:
-> - You need to go to the site https://chromedriver.chromium.org/downloads and download your version of your Chrome driver in the emulator.
-> - The downloaded Chrome driver needs to be thrown into this path.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/hlpw1hutbwicrhwzl5eby8qsnalk3sjqn177uwtbfppkauf2ywllbpnj7jxn0qs8.png">
-</div>
-
-> Now save your changes Save As Preset and your saved config will show up in Preset.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/kx3qvi5zti8z2yeasihhcwpqqfv6y7v6knavs6vl0oe8rhjeaxbfxwz7xbt6vll8.png">
-</div>
-
-> Run the simulator and start the Appium server - Android testing ready to use.
+```shell
+appium --allow-insecure chromedriver_autodownload
+[Appium] Welcome to Appium v2.15.0
+[Appium] Non-default server args:
+[Appium] {
+  allowInsecure: [
+    'chromedriver_autodownload'
+  ]
+}
+[Appium] The autodetected Appium home path: /Users/bodyashah/.appium
+[Appium] Attempting to load driver uiautomator2...
+[Appium] Requiring driver at /Users/bodyashah/.appium/node_modules/appium-uiautomator2-driver/build/index.js
+[Appium] AndroidUiautomator2Driver has been successfully loaded in 0.322s
+[Appium] Appium REST http interface listener started on http://0.0.0.0:4723
+[Appium] You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:4723/ (only accessible from the same host)
+	http://192.168.88.58:4723/
+	http://192.168.64.1:4723/
+[Appium] Available drivers:
+[Appium]   - uiautomator2@3.10.0 (automationName 'UiAutomator2')
+[Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
+```
 
 > ⚠️ **For iOS testing, it is needed to download [appium web driver agent](https://github.com/appium/WebDriverAgent/releases).**
 > - Choose the latest release download it and unzip it.
