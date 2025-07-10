@@ -125,11 +125,18 @@
 <details open>
 <summary>Simulator connection to Appium</summary>
 
+> Make sure that You have installed [node](https://nodejs.org/en/download).
 > To connect Testlum to the simulator you need to download additional software – [appium](https://appium.io/docs/en/2.0/quickstart/install/) server.
 
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/l76tdl20ld21r5wz72u83kwnoqf8jm23j3rd7pzf2bg3bdbu2ef3uzwr2hz54hcu.png">
-</div>
+> After Appium installation install additional Appium driver
+> ```shell
+> sudo appium driver install uiautomator2
+> ```
+
+> And launch Appium with permission for chromedriver autodownload
+> ```shell
+> appium --allow-insecure chromedriver_autodownload
+> ```
 
 > [Set up](./UI-Configuration#Mobile-Browser) connecting in the config file in Testlum:
 > ```xml
