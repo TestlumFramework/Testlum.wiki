@@ -1,66 +1,5 @@
 # Collection of mobile locators
 
-### How to use uiautomatorviewer
-
-> To interact, you will need to run the file `uiautomatorviewer`.
-> The file path is in the Android folder `/home/admin/Android/Sdk/tools/bin`.
-> For Linux users, you need to enable the feature in order for it to run as an application.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/25qto3ruw7vumvyatw02czuio7dcbmn1qlme5n95ldxuftj81fqpajm5da0y72ac.png">
-</div>
-
-> Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
-> - upload saved screenshots from folder;
-> - take a screenshot of the screen, provided that Android Studio is running;
-> - save screenshots in folders.
-> 
-> After launching the emulator and application the Android Studio in uiautomatorviewer needs to take a screenshot of the device.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/9awngvzbrs9qwgo5z3uc3ahtfomwjl17tap9t738kn6ub13u9j14gzd00xtd5nfe.png">
-</div>
-
-#### After taking a screenshot of the screen, you have the opportunity to select locators
-
-> For `id` locator select `resource-id` just need to copy and paste it into the locator
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/dej9uhiowmp4l4pc19e5bci1omo4c34w54sv1awwwcwqp4fxnmgoffed8gc7wgbk.png">
-</div>
-
-```xml
-<locator locatorId="name">
-         <id>com.todoist:id/fab</id>
-</locator>
-```
-
-> It is also possible to use `xpath` as a locator. This locators is divided into two types:
->
-> 1. Using `//` with class with `[@content-desc='name']`.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/bpiorzp3tjf8cx4r14ktgdr4t45sk3y1uc271x0j1cy0fbnbcu5b3ys3ye8kk51r.png">
-</div>
-
-```xml
-<locator locatorId="name">
-       <xpath>//android.widget.nameClass[@content-desc='name']</xpath>
-</locator>
-```
-
-> 2. Using `//` with class with `[@text='name']`.
-
-<div align="center">
-<img src="https://uploads.developerhub.io/prod/N9E3/2puu0n8hqy0094vl6yygvvu57yo9pmmesfswk9obmkisbhk30ddwi58e8c788v5h.png">
-</div>
-
-```xml
-<locator locatorId="name">
-       <xpath>//android.widget.nameClass[@text='name']</xpath>
-</locator>
-```
-
 ### How to use Appium Inspector
 > 1. **Prerequisites:**
 > - **Install Node.js:** Appium requires Node.js to run. If you haven’t already, download and install Node.js from the official website: https://nodejs.org/
@@ -115,3 +54,64 @@
 
 > 8. **Identify Elements:**
 > - Use Appium Inspector to identify the elements you want to automate. Take note of the element properties, such as resource IDs, accessibility IDs, class names, etc.
+
+### How to use uiautomatorviewer
+
+> To interact, you will need to run the file `uiautomatorviewer`.
+> The file path is in the Android folder `/home/admin/Android/Sdk/tools/bin`.
+> For Linux users, you need to enable the feature in order for it to run as an application.
+
+<div align="center">
+<img src="https://uploads.developerhub.io/prod/N9E3/25qto3ruw7vumvyatw02czuio7dcbmn1qlme5n95ldxuftj81fqpajm5da0y72ac.png">
+</div>
+
+> Thanks to `uiautomatorviewer` you can select locators by simply clicking on one of the elements, you can also:
+> - upload saved screenshots from folder;
+> - take a screenshot of the screen, provided that Android Studio is running;
+> - save screenshots in folders.
+>
+> After launching the emulator and application the Android Studio in uiautomatorviewer needs to take a screenshot of the device.
+
+<div align="center">
+<img src="https://uploads.developerhub.io/prod/N9E3/9awngvzbrs9qwgo5z3uc3ahtfomwjl17tap9t738kn6ub13u9j14gzd00xtd5nfe.png">
+</div>
+
+#### After taking a screenshot of the screen, you have the opportunity to select locators
+
+> For `id` locator select `resource-id` just need to copy and paste it into the locator
+
+<div align="center">
+<img src="https://uploads.developerhub.io/prod/N9E3/dej9uhiowmp4l4pc19e5bci1omo4c34w54sv1awwwcwqp4fxnmgoffed8gc7wgbk.png">
+</div>
+
+```xml
+<locator locatorId="name">
+         <id>com.todoist:id/fab</id>
+</locator>
+```
+
+> It is also possible to use `xpath` as a locator. This locators is divided into two types:
+>
+> 1. Using `//` with class with `[@content-desc='name']`.
+
+<div align="center">
+<img src="https://uploads.developerhub.io/prod/N9E3/bpiorzp3tjf8cx4r14ktgdr4t45sk3y1uc271x0j1cy0fbnbcu5b3ys3ye8kk51r.png">
+</div>
+
+```xml
+<locator locatorId="name">
+       <xpath>//android.widget.nameClass[@content-desc='name']</xpath>
+</locator>
+```
+
+> 2. Using `//` with class with `[@text='name']`.
+
+<div align="center">
+<img src="https://uploads.developerhub.io/prod/N9E3/2puu0n8hqy0094vl6yygvvu57yo9pmmesfswk9obmkisbhk30ddwi58e8c788v5h.png">
+</div>
+
+```xml
+<locator locatorId="name">
+       <xpath>//android.widget.nameClass[@text='name']</xpath>
+</locator>
+```
