@@ -12,6 +12,7 @@ You can query, validate, and manipulate data across several types of databases w
 - 🏛️ [Oracle DB](#-oracle-database-integration)
 - 🐘 [PostgreSQL](#-postgresql-database-integration)
 - 🔥 [Redis](#-redis-integration)
+- 🛠️ [AnySqlDatabase](#-sql-database-integration)
 
 # 📊 ClickHouse Database Integration
 
@@ -450,6 +451,63 @@ Each `<query>` can contain:
 
 </details>
 
+# 📊 Sql Database Integration
+
+<details>
+<summary>Any other database integration</summary>
+
+## 📖 Overview
+
+> **Type:** Columnar Database
+
+> **Description:**  
+> This allows you to execute tests against any SQL database without being tied to a particular database implementation. This command is designed to be flexible, enabling you to test a variety of databases by simply adding the appropriate JDBC driver for the database of your choice.
+
+## 🛠️ How to Send a Query
+
+Testlum allows executing sql queries within your testing scenarios.
+
+### 🧩 Command: `<sqlDatabase>`
+
+The `<sqlDatabase>` tag sends SQL queries to a any sql database and optionally validates the result.
+
+### ⚙️ Parameters
+
+| **Parameter** |      **Type**      | **Required** |                                      **Description**                                      |
+|:-------------:|:------------------:|:------------:|:-----------------------------------------------------------------------------------------:|
+|   `comment`   |       String       |      ✅       |                            Description of the query execution                            |
+|    `alias`    |       String       |      ✅       |                  Unique database alias configured in `integration.xml`                  |
+|    `query`    |       String       |      ✅       |                          SQL query to be executed on ClickHouse                          |
+|    `file`     |       String       |      ✅       | File name `(expected_n.json)` containing the expected query result for comparison (JSON) |
+|  `condition`  | Boolean Expression |      ❌       |                       Optional condition for conditional execution                       |
+|  `threshold`  |    Integer (ms)    |      ❌       |                      Maximum execution time allowed for the command                      |
+
+### 🧪 Example Usage
+
+> ```xml
+> <sqlDatabase comment="Get all users from system" alias="ALIAS" file="expected_1.json">
+>     <query>SELECT * FROM t_user</query>
+> </sqlDatabase>
+> ```
+
+> ✅ **You can include multiple `<query>` blocks inside a single `<sqlDatabase>` command** if you need to perform several queries in sequence.
+
+### Example with multiple queries:
+
+> ```xml
+> <sqlDatabase comment="Run multiple queries" alias="ALIAS" file="expected_1.json">
+>     <query>SELECT * FROM t_user</query>
+>     <query>SELECT * FROM t_orders</query>
+> </sqlDatabase>
+> ```
+
+> ✅ **Tips:**
+> - Use the `file` parameter to validate query results automatically.
+> - Use `threshold` to ensure query execution time is within acceptable limits.
+> - `alias` must match the configuration in your `integration.xml`.
+> - Multiple `<query>` blocks can be executed sequentially within one `<sqlDatabase>` command.
+
+</details>
 
 > ✅ **Tip:**  
 > Database commands can be combined with API, Web, or Mobile scenarios to create full end-to-end test workflows!
