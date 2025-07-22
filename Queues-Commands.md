@@ -176,7 +176,7 @@ The `receive` command is used to **receive a message** from RabbitMQ.
 | `timeoutMillis` |      ❌       | Timeout for waiting for the message (in milliseconds) |
 |    `headers`    |      ❌       |          Whether to include message headers           |
 | `prefetchCount` |      ❌       | Maximum number of unacknowledged messages to prefetch |
-|    `message`    |      ❌       |    The content or payload of the received message     |
+|    `value`    |      ❌       |    The content or payload of the received message     |
 |     `file`      |      ❌       |      A file to compare the received message with      |
 
 #### 🧪 Example Usage — Receive Command
@@ -184,17 +184,17 @@ The `receive` command is used to **receive a message** from RabbitMQ.
 > ```xml
 > <rabbit comment="Receive a command" alias="RABBIT_0">
 >    <receive queue="weather" timeoutMillis="2000" headers="true" prefetchCount="2">
->        <message>
+>        <value>
 >            [   
 >                "city": "Houston"  
 >            ]
->        </message>
+>        </value>
 >    </receive>
 > 
 >    <receive queue="weather">
->       <message>
+>       <value>
 >           <file>expected_223.json</file>
->       </message>
+>       </value>
 >    </receive>
 > </rabbit>
 > ```
