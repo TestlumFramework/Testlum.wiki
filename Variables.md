@@ -18,7 +18,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 - `constant`: Static value.
 - `expression`: Evaluate expressions.
 - `generate`: Random values (alphabetic, numeric, regex).
-- `path`: Extract from previous JSON results.
+- `path`: Extract from previous JSON or variable results.
 - `file`: Load content from files.
 
 ### Example:
@@ -60,7 +60,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > ```
 
 #### `path`
-> You can create a variable with a value from the previous `expected` file, using jpath.
+> You can create a variable from previous execution results (expected files or other variables) using xpath or jpath
 > ```xml
 > <var comment="Create a variable for the value 'product_id Referring via 'jpath' to the previous expected_file" 
 >       name="PRODUCT_ID">
@@ -82,11 +82,11 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > </var>
 > 
 > <var comment="Create var for html content from jsonFromFile variable" name="htmlFromExpectedVar">
->     <path value="$.[0].content.[0].html" from="jsonFromFile"/>
+>     <path value="$.[0].content.[0].html" fromFile="jsonFromFile"/>
 > </var>
 > 
 > <var comment="Create var for url inside html from htmlFromExpectedVar variable" name="urlFromHtml">
->     <path value="//a[@href='https://example.com']/@href" from="htmlFromExpectedVar"/>
+>     <path value="//a[@href='https://example.com']/@href" fromVar="htmlFromExpectedVar"/>
 > </var>
 > 
 > <assert comment="Assert that urlFromHtml variable equals to actual url from html content">
