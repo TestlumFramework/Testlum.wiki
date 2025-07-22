@@ -43,6 +43,9 @@
 > **[```redis```](#redis)**  
 > Test your caching and message brokering with the `Redis` integration.
 
+> **[```sqlDatabase```](#sqlDatabase)**  
+> `SqlDatabase` allows you to execute tests against any SQL database without being tied to a particular database implementation. This command is designed to be flexible, enabling you to test a variety of databases by simply adding the appropriate JDBC driver for the database of your choice.
+
 > **[```s3```](#s3)**  
 > Use `S3` integration to perform tests on scalable object storage with Amazon S3-compatible systems.
 
@@ -479,6 +482,65 @@
 |     hikari.autoCommit      | Boolean  |    false     |      -      |                  Whether to automatically commit database transactions                  |
 
 </details>
+
+<details>
+<summary>SqlDatabase</summary>
+
+#### SqlDatabase
+
+> `sqlDatabaseIntegration` -  is a command for any Sql database integration.
+>
+> ```xml
+> <sqlDatabaseIntegration>
+>        <sqlDatabase alias="MARIA_DB" enabled="true" truncate="true">
+>            <jdbcDriver>org.mariadb.jdbc.Driver</jdbcDriver>
+>            <username>root</username>
+>            <password>rootpassword</password>
+>            <connectionUrl>jdbc:mariadb://localhost:3307/mydatabase</connectionUrl>
+>            <hikari>
+>                <connectionTimeout>45000</connectionTimeout>
+>               <idleTimeout>60000</idleTimeout>
+>                <maxLifetime>180000</maxLifetime>
+>               <maximumPoolSize>50</maximumPoolSize>
+>               <minimumIdle>5</minimumIdle>
+>                <connectionInitSql>SELECT 1</connectionInitSql>
+>                <connectionTestQuery>SELECT 1</connectionTestQuery>
+>                <poolName>core-mariadb-db-pool</poolName>
+>               <autoCommit>true</autoCommit>
+>           </hikari>
+>
+>            <customTruncate>
+>                <truncateFile>truncate.sql</truncateFile>
+>            </customTruncate>
+>        </sqlDatabase>
+>
+>    </sqlDatabaseIntegration>
+> ```
+
+🧾 Attributes
+
+|        **Attribute**        | **Type** | **Required** | **Default** |                                 **Description**                                  |
+|:---------------------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------:|
+|            alias            |  String  |     true     |   DEFAULT   |      Unique alias, that you can come up with and use in your test scenarios      |
+|          truncate           | Boolean  |     true     |    false    |             Whether data will be cleared before each test run or not             |
+|         jdbcDriver          |  String  |     true     |      -      |          Fully qualified name of the choosen database JDBC driver class          |
+|          username           |  String  |     true     |      -      |                   Username for connecting to the sql database                    |
+|          password           |  String  |     true     |      -      |                   Password for connecting to the sql database                    |
+|        connectionUrl        |  String  |     true     |      -      | JDBC connection URL to the sql database (includes host, port, and database name) |
+|           schema            |  String  |     true     |      -      |     Database schema name to use after connection (default usually `public`)      |
+|  hikari.connectionTimeout   | Integer  |    false     |      -      |      Maximum number of milliseconds to wait for a connection from the pool       |
+|     hikari.idleTimeout      | Integer  |    false     |      -      |                  Maximum idle time for connections in the pool                   |
+|     hikari.maxLifetime      | Integer  |    false     |      -      |                   Maximum lifetime of a connection in the pool                   |
+|   hikari.maximumPoolSize    | Integer  |    false     |      -      |                       Maximum size of the connection pool                        |
+|     hikari.minimumIdle      | Integer  |    false     |      -      |            Minimum number of idle connections maintained in the pool             |
+|  hikari.connectionInitSql   |  String  |    false     |      -      |      SQL query executed when a new connection is created (e.g., `SELECT 1`)      |
+| hikari.connectionTestQuery  |  String  |    false     |      -      |        SQL query to validate connections from the pool (e.g., `SELECT 1`)        |
+|       hikari.poolName       |  String  |    false     |      -      |                       Custom name for the connection pool                        |
+|      hikari.autoCommit      | Boolean  |    false     |      -      |              Whether to automatically commit database transactions               |
+| customTruncate.truncateFile |  String  |    false     |      -      |   Name of file inside `data` folder with sql queries to perform truncate logic   |
+
+</details>
+
 
 <details>
 <summary>RabbitMQ</summary>
