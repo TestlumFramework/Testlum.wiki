@@ -12,7 +12,7 @@ You can query, validate, and manipulate data across several types of databases w
 - 🏛️ [Oracle DB](#-oracle-database-integration)
 - 🐘 [PostgreSQL](#-postgresql-database-integration)
 - 🔥 [Redis](#-redis-integration)
-- 🛠️ [AnySqlDatabase](#-sql-database-integration)
+- 🛠️ [Any Sql Database](#-sql-database-integration)
 
 # 📊 ClickHouse Database Integration
 
