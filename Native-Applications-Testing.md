@@ -7,7 +7,7 @@ The main difference is that all native-specific actions must be wrapped inside t
 > ⚡ **[Special for Native Testing:](#special-native-commands)**  
 > Native testing introduces **3 additional commands**:
 > - `refresh`
-> - `swipe`
+> - `swipeNative`
 > - `webview`
 
 > ⚠️ **Limitations in Native Testing:**  
@@ -68,11 +68,11 @@ The `refresh` command is used to refresh the app interface if it supports "pull-
 </details>
 
 <details>
-<summary>swipe</summary>
+<summary>swipeNative</summary>
 
-## 👆 `swipe`
+## 👆 `swipeNative`
 
-The `swipe` command simulates a swipe gesture, allowing you to swipe either across the entire page or inside a specific element.
+The `swipeNative` command simulates a swipe gesture, allowing you to swipe either across the entire page or inside a specific element.
 
 ### ⚙️ Parameters
 
@@ -93,17 +93,17 @@ The `swipe` command simulates a swipe gesture, allowing you to swipe either acro
 #### Swipe on an Element
 
 ```xml
-<swipe comment="Swipe an element to the right">
+<swipeNative comment="Swipe an element to the right">
     <element comment="Swipe right on element" locator="profile.card" direction="right" percent="70" quantity="1"/>
-</swipe>
+</swipeNative>
 ```
 
 #### Swipe Across the Page
 
 > ```xml
-> <swipe comment="Swipe the page to the left">
+> <swipeNative comment="Swipe the page to the left">
 >     <page comment="Swipe left across the page" direction="left" percent="70" quantity="1"/>
-> </swipe>
+> </swipeNative>
 > ```
 
 > ✅ **Tip:**
