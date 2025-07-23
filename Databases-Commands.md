@@ -477,7 +477,7 @@ The `<sqlDatabase>` tag sends SQL queries to a any sql database and optionally v
 |:-------------:|:------------------:|:------------:|:-----------------------------------------------------------------------------------------:|
 |   `comment`   |       String       |      ✅       |                            Description of the query execution                            |
 |    `alias`    |       String       |      ✅       |                  Unique database alias configured in `integration.xml`                  |
-|    `query`    |       String       |      ✅       |                          SQL query to be executed on ClickHouse                          |
+|    `query`    |       String       |      ✅       |                          SQL query to be executed on any relational database                          |
 |    `file`     |       String       |      ✅       | File name `(expected_n.json)` containing the expected query result for comparison (JSON) |
 |  `condition`  | Boolean Expression |      ❌       |                       Optional condition for conditional execution                       |
 |  `threshold`  |    Integer (ms)    |      ❌       |                      Maximum execution time allowed for the command                      |
