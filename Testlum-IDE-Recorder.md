@@ -72,7 +72,7 @@ After recording:
 
 ## 🧪 Configuration Tab
 
-Fron `Configuration Tab` in the left Recorder window You can:
+From `Configuration Tab` in the left Recorder window You can:
 
 - Record such actions as: `tab` (`switch`, `open`, `close`), `navigate` (by clicking on **Go** button). All these steps will be recorded only when recording is enabled from right window of the Recorder
 - Configure automatic `wait` command adding with configured time to wait after each recorded step
@@ -93,3 +93,19 @@ without writing code — simply select what you want to validate.
 5. Click the element to record assetion of web element presence
 
 ![recorder-6.png](images/recorder-6.png)
+
+## 🔍 Customizing Locators
+
+> When recording user actions, our tool automatically generates locator IDs (used to identify elements in your tests). By default, these IDs follow a standard pattern, but you can customize both the format and the storage location.
+
+After recording of particular step You can open generated details of the recorded command and change generated locator id using `Locator Id` input field.
+
+Or change Locator File to existing file in Your project in IDE from the drop down or input a new file location inside `pages` folder and we will automatically create file with locator in specified place
+
+Custom locator IDs help:
+
+* Improve test readability
+* Reduce test fragility
+* Match existing project naming conventions
+
+![recorder-7.png](images/recorder-7.png)
