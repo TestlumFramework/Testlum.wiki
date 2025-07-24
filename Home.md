@@ -13,7 +13,6 @@ This wiki provides all the documentation, setup instructions, and guides you nee
 
 - 🚀 [About Testlum](./About-Testlum)
 - 🧩 [User Guide](./User-Guide)
-- 🚀 [Testlum IDE](./Testlum-IDE)
 - 🧪 [Additional Materials](./Additional-Materials)
 - 🛠️ [Testlum IDE](./Testlum-IDE)
 
