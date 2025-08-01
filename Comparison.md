@@ -165,6 +165,8 @@ Here is the list of symbols you need to escape:
 - \-
 - {}
 - []
+- <>
+- &
 
 > The way of symbol escaping depends on where you need to escape them. If you need to escape symbol in JSON file or in scenario, you need to follow the rules of escaping for specific format you're using (JSON, XML and so on).
 
