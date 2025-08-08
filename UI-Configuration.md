@@ -84,14 +84,14 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 
 > It is a command where you can choose different browsers for your UI test.
 >
-> Currently, we are supporting next browsers: ```chrome```, ```edge```, ```safari```, ```opera```, ```firefox```.
+> Currently, we are supporting next browsers: ```chrome```, ```edge```, ```safari```, ```firefox```.
 
 <details>
 <summary>Supported Browsers and Configuration</summary>
 
-### ```chrome```, ```edge```, ```safari```, ```opera```, ```firefox```
+### ```chrome```, ```edge```, ```safari```, ```firefox```
 
-> Allows to configure different types of Google Chrome, Opera, Safari, Microsoft Edge and Firefox browsers, such as
+> Allows to configure different types of Google Chrome, Safari, Microsoft Edge and Firefox browsers, such as
 > ```localBrowser```, ```remoteBrowser``` and ```browserInDocker```.
 
 |     **Attribute**      | **Type** | **Required** | **Default** |                                                  **Description**                                                   |

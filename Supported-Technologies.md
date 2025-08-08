@@ -6,9 +6,9 @@ Testlum supports a wide variety of integrations out-of-the-box — from browsers
 
 Testlum supports the following modern browsers:
 
-| ![Chrome](https://img.icons8.com/color/48/chrome--v1.png) | ![Firefox](https://img.icons8.com/color/48/firefox.png) | ![Edge](https://img.icons8.com/color/48/ms-edge-new.png) | ![Safari](https://img.icons8.com/color/48/safari--v1.png) | ![Opera](https://img.icons8.com/color/48/opera--v1.png) |
-|:---------------------------------------------------------:|:-------------------------------------------------------:|:--------------------------------------------------------:|:---------------------------------------------------------:|:-------------------------------------------------------:|
-|                          Chrome                           |                         Firefox                         |                           Edge                           |                          Safari                           |                          Opera                          |
+| ![Chrome](https://img.icons8.com/color/48/chrome--v1.png) | ![Firefox](https://img.icons8.com/color/48/firefox.png) | ![Edge](https://img.icons8.com/color/48/ms-edge-new.png) | ![Safari](https://img.icons8.com/color/48/safari--v1.png) |
+|:---------------------------------------------------------:|:-------------------------------------------------------:|:--------------------------------------------------------:|:---------------------------------------------------------:|
+|                          Chrome                           |                         Firefox                         |                           Edge                           |                          Safari                           |
 
 > 💡 **Note:** We recommend using the **latest versions** of all supported browsers for the best experience.
 
