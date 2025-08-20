@@ -17,6 +17,21 @@ Whether you're a manual tester, a QA engineer, or a developer, Testlum IDE enabl
 
 ---
 
+## ⚠️ Important Requirements
+
+Before using **Testlum IDE**, please make sure the following dependencies are available on your system:
+
+- **Git** – required for project initialization and version control integration.  
+- **Java 17 or higher** – the IDE requires at least Java 17 to run properly.  
+
+### Java Installation Notes
+- If you already have Java 17+ installed on your system, the IDE will use it automatically.  
+- If you don’t have the required version, you can install the needed Java runtime **directly inside the IDE** during project creation. The IDE will guide you through the installation process.
+
+✅ Make sure both **Git** and **Java 17+** are available before starting your first project in Testlum IDE.
+
+---
+
 ## 📚 Getting Started
 
 Explore the key workflows of Testlum IDE through the pages below:
