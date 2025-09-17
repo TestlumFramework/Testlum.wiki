@@ -39,7 +39,8 @@ In UI Builder tab you can construct tests by drag and dropping process from left
 
 In the left panel, you can see All commands in Testlum. You can star them (by clicking on the star near the corresponding command) and later filter commands only by starred. To switch to Starred commands click on the star in the top of the Commands palette.
 
-![test-creation-3](./images/test-creation-3.png)
+<img width="279" height="508" alt="star" src="https://github.com/user-attachments/assets/f9b4ce30-634c-4c73-9a0b-454dc257d2ee" />
+
 
 ![test-creation-4](./images/test-creation-4.png)
 
