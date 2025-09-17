@@ -90,7 +90,7 @@ Some commands - such as complex integrations or page object abstractions - may r
 
 - Do you use command that require comparing results from responses? IDE will automatically create and name the needed expected file after adding the corresponding command to the scenario tree. You can find the expected file in the scenario folder. Number in file name corresponds to the number of step in the scenario tree. And will be updated after some changes in the tree (deleting/moving/adding command) accordingly.
 
-<img width="1000" height="400" alt="number of file" src="https://github.com/user-attachments/assets/21d985b8-7088-4a2d-a528-815e2fa79cd0" />
+<img width="1000" height="350" alt="number of file" src="https://github.com/user-attachments/assets/21d985b8-7088-4a2d-a528-815e2fa79cd0" />
 
 
 - Do you want to send a request from a file? IDE will automatically create and name the needed body file (if you chose “file” body type) after adding the corresponding command to the scenario tree. You can find the body file in the scenario folder.
