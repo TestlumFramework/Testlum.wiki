@@ -39,13 +39,16 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 ![recorder-2.png](images/recorder-2.png)
 
 
-After that 2 Recorder windows will be opened: Configuration window and Project Editor. Configuration window consists of 2 tabs: Configuration tab and Website tab. Recorder will automatically open website from ui.xml settings. So make sure that you provided needed website URL.
+3. After that 2 Recorder windows will be opened: Configuration window and Project Editor. Configuration window consists of 2 tabs: Configuration tab and Website tab. Recorder will automatically open website from ui.xml settings. So make sure that you provided needed website URL.
 
-3. After that recorder will automatically open website from `ui.xml` settings. So make sure that You provided needed website URL.
 
 ![recorder-3.png](images/recorder-3.png)
 
-4. Choose an existing testing scenario in right window (or create a new one right in the Recorder by clicking on `Add` button and fill necessary information, such as name, description and location). Click on `Record` button and start doing interactions with website 
+4. Configure test recording if needed.
+From Configuration Tab in the left Recorder window you can:
+Configure automatic wait command adding with configured time to wait after each recorded step (тут посилання на інструкцію до використання команди wait)
+Automatic screenshots capturing after each recorded step with configured match percentage and flexible screen resolution changing (тут посилання на інструкцію по використанню скріншотів)
+Also, you can record such actions as: tab (switch, open, close) (тут посилання на інструкцію до використання команди tab by clicking + and navigate (by clicking on Go button).(тут посилання на інструкцію до використання команди navigate) from here. All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
 
 ![recorder-4.png](images/recorder-4.png)
 
