@@ -27,7 +27,7 @@ A **test scenario** (also called a **test case**) simulates how a user or system
 ## ✏️ Switching between test scenario views  
 
 Teslum IDE provides a flexible way of working with test scenarios. You can construct them using XML format or using UI Builder.
-For switching between these two views, You can choose needed in the bottom of scenario structure
+For switching between these two views, you can choose needed in the bottom of scenario structure
 
 ![test-creation-2](./images/test-creation-2.png)
 
@@ -35,9 +35,9 @@ For switching between these two views, You can choose needed in the bottom of sc
 
 ## 🧪 Commands List
  
-In UI Builder tab You can construct tests by drag and dropping process from left panels with all commands to middle area with all tests commands 
+In UI Builder tab you can construct tests by drag and dropping process from left panels with All commands to middle area with all tests scenario 
 
-In the left panel, You can see all commands in Testlum. You can star them and later filter commands only by starred
+In the left panel, you can see All commands in Testlum. You can star them (by clicking on the star near the corresponding command) and later filter commands only by starred. To switch to Starred commands click on the star in the top of the Commands palette.
 
 ![test-creation-3](./images/test-creation-3.png)
 
