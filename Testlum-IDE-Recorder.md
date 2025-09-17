@@ -49,10 +49,12 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 
 
 4. Configure test recording if needed.
+
 From Configuration Tab in the left Recorder window you can:
-Configure automatic wait command adding with configured time to wait after each recorded step. 
-Automatic screenshots capturing after each recorded step with configured match percentage and flexible screen resolution changing (тут посилання на інструкцію по використанню скріншотів)
-Also, you can record such actions as: tab (switch, open, close) and navigate (by clicking on Go button). All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
+* Configure automatic wait command adding with configured time to wait after each recorded step. 
+* Automatic screenshots capturing after each recorded step with configured match percentage and flexible screen resolution changing 
+https://github.com/TestlumFramework/Testlum/wiki/Screenshots
+* Also, you can record such actions as: tab (switch, open, close) and navigate (by clicking on Go button). All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
 
 
 
@@ -116,14 +118,14 @@ it will notify user with alert, that no valid locators were found.
 
 The web commands that Recorder can capture and generate steps in Testlum:
 
-Navigate - To record the Navigate command, you need to click on the Configuration tab. In the Enter URL field insert destination url. Then click on the "Go" button and go to the web site tab. The Navigate command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Navigate command appears in the XML Editor and UI Builder.
+**Navigate** - To record the Navigate command, you need to click on the Configuration tab. In the Enter URL field insert destination url. Then click on the "Go" button and go to the web site tab. The Navigate command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Navigate command appears in the XML Editor and UI Builder.
 
-Screenshots - To record the Screenshots, you need to click on the Configuration tab. In the Screenshot configuration, you need to click on the "Automatically add screenshot comparison after each command" checkbox. Input values in the Screenshot match percentage, Screenshots width and Screenshots height fields. By default Screenshot match percentage is 95, Screenshots width is 1728, Screenshots height is 992. Click on the "SET BROWSER RESOLUTION" button. Image command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Image command appears in the XML Editor and UI Builder. Screenshots appear in the folder with tests.
+**Screenshots** - To record the Screenshots, you need to click on the Configuration tab. In the Screenshot configuration, you need to click on the "Automatically add screenshot comparison after each command" checkbox. Input values in the Screenshot match percentage, Screenshots width and Screenshots height fields. By default Screenshot match percentage is 95, Screenshots width is 1728, Screenshots height is 992. Click on the "SET BROWSER RESOLUTION" button. Image command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Image command appears in the XML Editor and UI Builder. Screenshots appear in the folder with tests.
 
-Wait - To record the Wait, you need to click on the Configuration tab. To turn on wait adding it needs to tick the checkbox "Add wait after command" and specify the time for wait. During the recording it's possible to turn on and turn off wait adding when needed. Wait command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Wait command appears in the XML Editor and UI Builder.
+**Wait** - To record the Wait, you need to click on the Configuration tab. To turn on wait adding it needs to tick the checkbox "Add wait after command" and specify the time for wait. During the recording it's possible to turn on and turn off wait adding when needed. Wait command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Wait command appears in the XML Editor and UI Builder.
 Tab - To record the Tab command, you need to click on the Configuration tab. Click on the “Plus” button. The web site is displayed. The  Browser Tab Open command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs). Click on the previous tab in the Configuration tab. The  Browser Tab Switch command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs). Close the tab in the Configuration tab. The  Browser Tab Close command is displayed in the Project Editor and displayed in TestlumIDE (XML and UI tabs).
 
-Hot key - To record the Hot Key command, you need to:
+**Hot key** - To record the Hot Key command, you need to:
 Click Cmd + A - Hot Key Highlight command. 
 Click Cmd + X - Hot Key Cut command. 
 Click Cmd + C - Hot Key Copy command. 
@@ -135,12 +137,12 @@ Click tab key - Hot Key Tab command.
 Click esc key - Hot Key Escape command.
 The Hot Key command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs).
 
-Drop down - Drop Down One value is recorded by Recorder only if it is realized in HTML structure by <select> tag. In another way, it will be recorded as Click.
+**Drop down** - Drop Down One value is recorded by Recorder only if it is realized in HTML structure by <select> tag. In another way, it will be recorded as Click.
 
 Other web commands can also be recorded by Recorder, except the list below.
 
 
-[Pay attention] Web commands that the Recorder doesn’t capture and doesn’t generate steps in Testlum:
+**!!Pay attention!!** Web commands that the Recorder doesn’t capture and doesn’t generate steps in Testlum:
 
 - `javascript`
 - `repeat`
@@ -159,8 +161,8 @@ After recording:
 
 ## ✅ Assertion Mode
 
-> Assertion Mode allows you to **quickly verify elements, values, and behaviors** in your application  
-without writing code — simply select what you want to validate.
+ Assertion Mode allows you to **quickly verify elements, values, and behaviors** in your application  **
+**without writing code — simply select what you want to validate.**
 
 ### 🚀 How to Use Assertion Mode
 
@@ -183,7 +185,7 @@ Information about Locators here:
 https://github.com/TestlumFramework/Testlum/wiki/Locators
 
 
-> When recording user actions, our tool automatically generates locator IDs (used to identify elements in your tests). By default, these IDs follow a standard pattern, but you can customize both the format and the storage location.
+When recording user actions, our tool automatically generates locator IDs (used to identify elements in your tests). By default, these IDs follow a standard pattern, but you can customize both the format and the storage location.**
 
 After recording of particular step You can open generated details of the recorded command and change generated locator id using `Locator Id` input field.
 
