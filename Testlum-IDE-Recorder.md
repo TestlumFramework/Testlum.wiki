@@ -50,6 +50,9 @@ Configure automatic wait command adding with configured time to wait after each 
 Automatic screenshots capturing after each recorded step with configured match percentage and flexible screen resolution changing (тут посилання на інструкцію по використанню скріншотів)
 Also, you can record such actions as: tab (switch, open, close) (тут посилання на інструкцію до використання команди tab by clicking + and navigate (by clicking on Go button).(тут посилання на інструкцію до використання команди navigate) from here. All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
 
+
+![recorder-5.png](images/recorder-5.png)
+
 ![recorder-4.png](images/recorder-4.png)
 
 5. After that You can verify recorded actions. Make some changes right in recorder and switch back to IDE to verify that all recorded actions were successfully transfered to Your automation test. 
