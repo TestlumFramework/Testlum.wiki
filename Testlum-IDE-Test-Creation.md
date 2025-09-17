@@ -84,12 +84,17 @@ This ensures consistency across your tests and eliminates guesswork or typos. Yo
 
 ### 📄 Automatic File Generation
 
-Some commands — such as complex integrations or page object abstractions — may require supporting files. When you use such a command, the IDE can **automatically generate** the necessary files or folders for you.
+Some commands - such as complex integrations or page object abstractions - may require supporting files. When you use such a command, the IDE can **automatically generate** the necessary files or folders for you.
 
 **Examples:**
 
-- Using a command that requires comparing results from responses? IDE will automatically create and name needed `expected` file 
-- Want to send a request from file? IDE will automatically create and name needed `body` file
+- Do you use command that require comparing results from responses? IDE will automatically create and name the needed expected file after adding the corresponding command to the scenario tree. You can find the expected file in the scenario folder. Number in file name corresponds to the number of step in the scenario tree. And will be updated after some changes in the tree (deleting/moving/adding command) accordingly.
+
+<img width="1263" height="440" alt="number of file" src="https://github.com/user-attachments/assets/21d985b8-7088-4a2d-a528-815e2fa79cd0" />
+
+
+- Do you want to send a request from a file? IDE will automatically create and name the needed body file (if you chose “file” body type) after adding the corresponding command to the scenario tree. You can find the body file in the scenario folder.
+
 - After deletion or restructuring we take care about such files deletion and renaming, You need to focus only on test's logic
 
 > ⚙️ The goal is to **reduce boilerplate** and keep your project structure consistent and ready-to-run.
