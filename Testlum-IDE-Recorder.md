@@ -165,7 +165,10 @@ You can use assert only for one element. If you want use assert for another elem
 
 ## 🔍 Customizing Locators
 
+
+Information about Locators here:
 https://github.com/TestlumFramework/Testlum/wiki/Locators
+
 
 > When recording user actions, our tool automatically generates locator IDs (used to identify elements in your tests). By default, these IDs follow a standard pattern, but you can customize both the format and the storage location.
 
