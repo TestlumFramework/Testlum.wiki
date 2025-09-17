@@ -23,7 +23,9 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 
 > !****IMPORTANT** In opened Recorder you would see only valid scenarios (Valid scenario is a scenario that contains  “Settings” and “Overview” and at least one added tag with all required fields filled with correct data).**
 
+
 <img width="850" height="420" alt="valid scenario" src="https://github.com/user-attachments/assets/f4aebf65-41b1-45c1-b39d-fbb3d07e9791" />
+
 
 1. Click on the special button to launch the Recorder modal window
 
@@ -31,9 +33,13 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 ![recorder-1.png](images/recorder-1.png)
 
 
-2. Click on Start button in opened app
+2. Click on Start button in opened modal window
+
 
 ![recorder-2.png](images/recorder-2.png)
+
+
+After that 2 Recorder windows will be opened: Configuration window and Project Editor. Configuration window consists of 2 tabs: Configuration tab and Website tab. Recorder will automatically open website from ui.xml settings. So make sure that you provided needed website URL.
 
 3. After that recorder will automatically open website from `ui.xml` settings. So make sure that You provided needed website URL.
 
