@@ -95,18 +95,23 @@ Some commands - such as complex integrations or page object abstractions - may r
 
 - Do you want to send a request from a file? IDE will automatically create and name the needed body file (if you chose “file” body type) after adding the corresponding command to the scenario tree. You can find the body file in the scenario folder.
 
-- After deletion or restructuring we take care about such files deletion and renaming, You need to focus only on test's logic
+- After deletion or restructuring we take care about such files deletion and renaming, you need to focus only on test's logic
 
-> ⚙️ The goal is to **reduce boilerplate** and keep your project structure consistent and ready-to-run.
+ ⚙️ **The goal is to **reduce boilerplate** and keep your project structure consistent and ready-to-run.**
 
 
 # ▶️ Running Tests in Testlum IDE
 
-> Once your test scenarios are ready, running them is as simple as a single click. Just click on `Run` button in the right upper corner
+ **Once your test scenarios are ready, running them is as simple as a single click. Just click on `Run` button in the right upper corner**
 
-During a test run, You will see live results of each step
+<img width="210" height="49" alt="run" src="https://github.com/user-attachments/assets/099055c6-5fd2-4e76-a538-4853605e0f4b" />
+
+
+During a test run, you will see live results of each step
 
 ![test-creation-6.png](images/test-creation-6.png)
 
-Additionally, to logs about test execution You will see a result for each step right in your testing scenario  
+Additionally, to logs about test execution you will see a result for each step right in your testing scenario. Green colored steps passed successfully. Red colored steps failed.
+
+ 
 ***
