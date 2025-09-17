@@ -118,14 +118,14 @@ it will notify user with alert, that no valid locators were found.
 
 The web commands that Recorder can capture and generate steps in Testlum:
 
-**Navigate** - To record the Navigate command, you need to click on the Configuration tab. In the Enter URL field insert destination url. Then click on the "Go" button and go to the web site tab. The Navigate command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Navigate command appears in the XML Editor and UI Builder.
+ **Navigate** - To record the Navigate command, you need to click on the Configuration tab. In the Enter URL field insert destination url. Then click on the "Go" button and go to the web site tab. The Navigate command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Navigate command appears in the XML Editor and UI Builder.
 
-**Screenshots** - To record the Screenshots, you need to click on the Configuration tab. In the Screenshot configuration, you need to click on the "Automatically add screenshot comparison after each command" checkbox. Input values in the Screenshot match percentage, Screenshots width and Screenshots height fields. By default Screenshot match percentage is 95, Screenshots width is 1728, Screenshots height is 992. Click on the "SET BROWSER RESOLUTION" button. Image command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Image command appears in the XML Editor and UI Builder. Screenshots appear in the folder with tests.
+ **Screenshots** - To record the Screenshots, you need to click on the Configuration tab. In the Screenshot configuration, you need to click on the "Automatically add screenshot comparison after each command" checkbox. Input values in the Screenshot match percentage, Screenshots width and Screenshots height fields. By default Screenshot match percentage is 95, Screenshots width is 1728, Screenshots height is 992. Click on the "SET BROWSER RESOLUTION" button. Image command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Image command appears in the XML Editor and UI Builder. Screenshots appear in the folder with tests.
 
-**Wait** - To record the Wait, you need to click on the Configuration tab. To turn on wait adding it needs to tick the checkbox "Add wait after command" and specify the time for wait. During the recording it's possible to turn on and turn off wait adding when needed. Wait command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Wait command appears in the XML Editor and UI Builder.
+ **Wait** - To record the Wait, you need to click on the Configuration tab. To turn on wait adding it needs to tick the checkbox "Add wait after command" and specify the time for wait. During the recording it's possible to turn on and turn off wait adding when needed. Wait command that was recorded by the Recorder, appears in the scenario in Recorder with all the necessary attributes. Wait command appears in the XML Editor and UI Builder.
 Tab - To record the Tab command, you need to click on the Configuration tab. Click on the “Plus” button. The web site is displayed. The  Browser Tab Open command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs). Click on the previous tab in the Configuration tab. The  Browser Tab Switch command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs). Close the tab in the Configuration tab. The  Browser Tab Close command is displayed in the Project Editor and displayed in TestlumIDE (XML and UI tabs).
 
-**Hot key** - To record the Hot Key command, you need to:
+ **Hot key** - To record the Hot Key command, you need to:
 Click Cmd + A - Hot Key Highlight command. 
 Click Cmd + X - Hot Key Cut command. 
 Click Cmd + C - Hot Key Copy command. 
@@ -137,7 +137,7 @@ Click tab key - Hot Key Tab command.
 Click esc key - Hot Key Escape command.
 The Hot Key command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs).
 
-**Drop down** - Drop Down One value is recorded by Recorder only if it is realized in HTML structure by <select> tag. In another way, it will be recorded as Click.
+ **Drop down** - Drop Down One value is recorded by Recorder only if it is realized in HTML structure by <select> tag. In another way, it will be recorded as Click.
 
 Other web commands can also be recorded by Recorder, except the list below.
 
