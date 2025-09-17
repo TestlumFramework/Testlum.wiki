@@ -48,10 +48,10 @@ In the left panel, you can see All commands in Testlum. You can star them (by cl
 
 ## ✏️ Adding, Editing and Maintaining Scenarios
 
--Drag and drop commands from the left panel to needed places to add a new step in your test. Allowed places for dropping commands are highlighted with a green line. Pay attention, that you can drop general commands in any place, but child commands should be dropped only inside the corresponding parent.
--Drag and drop steps inside the test structure to reorder.
--Click on the delete icon to remove a certain step (it appears in the right upper corner of the command node after hovering there).
--Click on any step to open the panel with commands details and change it if needed (Attribute palette will be opened).
+* -Drag and drop commands from the left panel to needed places to add a new step in your test. Allowed places for dropping commands are highlighted with a green line. Pay attention, that you can drop general commands in any place, but child commands should be dropped only inside the corresponding parent.
+* -Drag and drop steps inside the test structure to reorder.
+* -Click on the delete icon to remove a certain step (it appears in the right upper corner of the command node after hovering there).
+* -Click on any step to open the panel with commands details and change it if needed (Attribute palette will be opened).
 
 
 ![test-creation-5.png](images/test-creation-5.png)
