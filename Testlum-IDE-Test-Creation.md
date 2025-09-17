@@ -1,7 +1,7 @@
 # ✍️ Creating, Maintaining and Running Test Scenarios
 
-> A **test scenario** is a visual, step-by-step representation of a user journey or an automated flow.  
-In Testlum IDE, scenarios are built using a no-code interface, making test creation accessible to both QA engineers and non-technical users.
+A **test scenario** is a visual, step-by-step representation of a user journey or an automated flow. 
+************In Testlum IDE, scenarios are built using a no-code interface, making test creation accessible to both QA engineers and non-technical users.************
 
 ---
 
