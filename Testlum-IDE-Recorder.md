@@ -14,7 +14,7 @@ The Web Recorder is a built-in tool that:
 - 🧠 **Auto-detects actions, elements, inputs, waits, and assertions**
 - 💾 Saves all steps directly into the Testlum IDE
 
-This allows anyone — even without coding skills — to quickly build reliable test scenarios by example.
+This allows anyone, even without coding skills, to quickly build reliable test scenarios by example!
 
 ---
 
