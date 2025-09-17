@@ -21,11 +21,15 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 
 ## 🚀 How to Start Recording
 
-1. Click on the special button to launch recorder app
+> !****IMPORTANT** In opened Recorder you would see only valid scenarios (Valid scenario is a scenario that contains  “Settings” and “Overview” and at least one added tag with all required fields filled with correct data).**
+
+<img width="1000" height="430" alt="valid scenario" src="https://github.com/user-attachments/assets/f4aebf65-41b1-45c1-b39d-fbb3d07e9791" />
+
+1. Click on the special button to launch the Recorder modal window
+
 
 ![recorder-1.png](images/recorder-1.png)
 
-> !**IMPORTANT** In opened recorder You would see only scenarios without semantic errors. So make sure that test scenario which You want to see in recorder is valid
 
 2. Click on Start button in opened app
 
