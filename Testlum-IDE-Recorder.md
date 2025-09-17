@@ -47,9 +47,18 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 
 4. Configure test recording if needed.
 From Configuration Tab in the left Recorder window you can:
-Configure automatic wait command adding with configured time to wait after each recorded step (тут посилання на інструкцію до використання команди wait)
+Configure automatic wait command adding with configured time to wait after each recorded step. 
 Automatic screenshots capturing after each recorded step with configured match percentage and flexible screen resolution changing (тут посилання на інструкцію по використанню скріншотів)
-Also, you can record such actions as: tab (switch, open, close) (тут посилання на інструкцію до використання команди tab by clicking + and navigate (by clicking on Go button).(тут посилання на інструкцію до використання команди navigate) from here. All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
+Also, you can record such actions as: tab (switch, open, close) and navigate (by clicking on Go button). All these steps will be recorded only when recording is enabled from Project Editor of the Recorder.
+
+
+
+Information about Web commands are here:
+https://github.com/TestlumFramework/Testlum/wiki/Web-Commands
+
+
+Information about Tab and Navigate commands are in ## 💡 What Gets Captured?
+
 
 
 ![recorder-5.png](images/recorder-5.png)
