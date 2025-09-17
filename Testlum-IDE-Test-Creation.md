@@ -29,7 +29,9 @@ A **test scenario** (also called a **test case**) simulates how a user or system
 Teslum IDE provides a flexible way of working with test scenarios. You can construct them using XML format or using UI Builder.
 For switching between these two views, you can choose needed in the bottom of scenario structure
 
-![test-creation-2](./images/test-creation-2.png)
+<img width="818" height="539" alt="switch" src="https://github.com/user-attachments/assets/660b5091-6618-4951-aec2-84e28593c2d4" />
+
+
 
 ---
 
