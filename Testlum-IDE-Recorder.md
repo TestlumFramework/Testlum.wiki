@@ -57,7 +57,8 @@ Information about Web commands are here:
 https://github.com/TestlumFramework/Testlum/wiki/Web-Commands
 
 
-Information about Tab and Navigate commands are in ## 💡 What Gets Captured?
+Information about Tab and Navigate commands are here:
+https://github.com/TestlumFramework/Testlum/wiki/Testlum-IDE-Recorder#-what-gets-captured
 
 
 
