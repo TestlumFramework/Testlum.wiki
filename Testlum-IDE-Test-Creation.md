@@ -14,9 +14,9 @@ A **test scenario** (also called a **test case**) simulates how a user or system
 ## 🧱 Creating a New Scenario
 
 1. Open your project in **Testlum IDE**
-2. Create a new subfolder inside `scenarios` folder with representative name of Your test scenario. **Please avoid using spaces in folder names**
+2. Create a new subfolder inside `scenarios` folder with representative name of your test scenario. **Please avoid using spaces in folder names**
 3. Right click on created folder or press (`Cmd (Alt) + N`)
-4. Choose `Scenario` option
+4. Choose the `Scenario` option
 
 ![test-creation-1](./images/test-creation-1.png)
 
