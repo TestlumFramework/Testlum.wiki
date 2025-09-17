@@ -77,6 +77,8 @@ As you add steps to your test scenario, Testlum IDE provides **real-time suggest
 
 This ensures consistency across your tests and eliminates guesswork or typos. You can use smart inputs for variations and variables suggestions by typing {{, then suggestions will appear. Suggestions for conditions, tags and locators work without {{.
 
+<img width="853" height="551" alt="{{" src="https://github.com/user-attachments/assets/6c5d5c00-c663-4dad-b56a-5a523acbeb5e" />
+
 
 <img width="852" height="558" alt="suggestions" src="https://github.com/user-attachments/assets/f3701d5d-da02-4b71-bc7c-0360e5a2603f" />
 
