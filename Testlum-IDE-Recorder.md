@@ -24,7 +24,10 @@ This allows anyone, even without coding skills, to quickly build reliable test s
 **!****IMPORTANT** In opened Recorder you would see only valid scenarios (Valid scenario is a scenario that contains  “Settings” and “Overview” and at least one added tag with all required fields filled with correct data).****
 
 
-<img width="650" height="300" alt="valid scenario" src="https://github.com/user-attachments/assets/f4aebf65-41b1-45c1-b39d-fbb3d07e9791" />
+<img width="700" height="300" alt="valid scenario" src="https://github.com/user-attachments/assets/f4aebf65-41b1-45c1-b39d-fbb3d07e9791" />
+
+
+---
 
 
 1. Click on the special button to launch the Recorder modal window
