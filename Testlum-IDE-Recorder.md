@@ -1,7 +1,7 @@
 # 🎥 Using the Web Recorder
 
-> The **Web Recorder** in Testlum IDE helps you build test scenarios by simply interacting with your website.  
-No need to manually add steps — just click, type, and navigate as a user would, and the recorder will capture everything for you.
+The **Web Recorder** in Testlum IDE helps you build test scenarios by simply interacting with your website.  
+**No need to manually add steps — just click, type, and navigate as a user would, and the recorder will capture everything for you.**
 
 ---
 
