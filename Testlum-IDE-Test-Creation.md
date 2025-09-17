@@ -40,8 +40,6 @@ In UI Builder tab you can construct tests by drag and dropping process from left
 In the left panel, you can see All commands in Testlum. You can star them (by clicking on the star near the corresponding command) and later filter commands only by starred. To switch to Starred commands click on the star in the top of the Commands palette.
 
 <img width="279" height="508" alt="star" src="https://github.com/user-attachments/assets/f9b4ce30-634c-4c73-9a0b-454dc257d2ee" />
-***
-
 
 
 ![test-creation-4](./images/test-creation-4.png)
@@ -65,16 +63,20 @@ In the left panel, you can see All commands in Testlum. You can star them (by cl
 
 ## 🤖 Smart Step Editor & Context-Aware Autocompletion
 
-Testlum IDE isn't just a visual no-code editor — it's also a **smart assistant** that helps you write high-quality tests faster and more accurately.
+Testlum IDE isn't just a visual no-code editor - it's also a **smart assistant** that helps you write high-quality tests faster and more accurately.
 
 ### 🧠 Context-Aware Autocompletion
 
 As you add steps to your test scenario, Testlum IDE provides **real-time suggestions** based on:
 
 - ✅ Project structure (existing variations, variables, tags, etc.)
-- ✅ Unique UI identifiers of available elements on the current page (via the recorder)
+- ✅ Unique UI identifiers of available elements collected in file with locators (locator IDs). 
+- ✅ Condition suggestions for execution step (if condition was specified before).
 
-This ensures consistency across your tests and eliminates guesswork or typos.
+This ensures consistency across your tests and eliminates guesswork or typos. You can use smart inputs for variations and variables suggestions by typing {{, then suggestions will appear. Suggestions for conditions, tags and locators work without {{.
+
+
+<img width="852" height="558" alt="suggestions" src="https://github.com/user-attachments/assets/f3701d5d-da02-4b71-bc7c-0360e5a2603f" />
 
 ### 📄 Automatic File Generation
 
