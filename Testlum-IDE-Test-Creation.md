@@ -42,10 +42,6 @@ In the left panel, you can see All commands in Testlum. You can star them (by cl
 <img width="279" height="508" alt="star" src="https://github.com/user-attachments/assets/f9b4ce30-634c-4c73-9a0b-454dc257d2ee" />
 
 
-
-
-
-
 ![test-creation-4](./images/test-creation-4.png)
 
 ---
