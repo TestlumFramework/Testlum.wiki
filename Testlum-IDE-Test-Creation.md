@@ -40,6 +40,8 @@ In UI Builder tab you can construct tests by drag and dropping process from left
 In the left panel, you can see All commands in Testlum. You can star them (by clicking on the star near the corresponding command) and later filter commands only by starred. To switch to Starred commands click on the star in the top of the Commands palette.
 
 <img width="279" height="508" alt="star" src="https://github.com/user-attachments/assets/f9b4ce30-634c-4c73-9a0b-454dc257d2ee" />
+***
+
 
 
 ![test-creation-4](./images/test-creation-4.png)
@@ -48,10 +50,11 @@ In the left panel, you can see All commands in Testlum. You can star them (by cl
 
 ## ✏️ Adding, Editing and Maintaining Scenarios
 
-* -Drag and drop commands from the left panel to needed places to add a new step in your test. Allowed places for dropping commands are highlighted with a green line. Pay attention, that you can drop general commands in any place, but child commands should be dropped only inside the corresponding parent.
-* -Drag and drop steps inside the test structure to reorder.
-* -Click on the delete icon to remove a certain step (it appears in the right upper corner of the command node after hovering there).
-* -Click on any step to open the panel with commands details and change it if needed (Attribute palette will be opened).
+*  Drag and drop commands from the left panel to needed places to add a new step in your test. Allowed places for dropping commands are highlighted with a green line. Pay attention, that you can drop general commands in any place, but child commands should be dropped only inside the corresponding parent.
+*  Drag and drop steps inside the test structure to reorder.
+*  Click on the delete icon to remove a certain step (it appears in the right upper corner of the command node after hovering there).
+*  Click on any step to open the panel with commands details and change it if needed (Attribute palette will be opened).
+
 
 
 ![test-creation-5.png](images/test-creation-5.png)
@@ -95,3 +98,4 @@ During a test run, You will see live results of each step
 ![test-creation-6.png](images/test-creation-6.png)
 
 Additionally, to logs about test execution You will see a result for each step right in your testing scenario  
+***
