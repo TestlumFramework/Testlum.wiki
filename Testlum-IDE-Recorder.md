@@ -139,6 +139,10 @@ The Hot Key command is displayed in the Project Editor  and displayed in Testlum
 
  **Drop down** - Drop Down One value is recorded by Recorder only if it is realized in HTML structure by <select> tag. In another way, it will be recorded as Click.
 
+**Image Part** - To record the Image Part command, need to click on the “Image Part” button in Project Editor.
+Select an element to record image and click an element.
+The Image Part command is displayed in the Project Editor  and displayed in TestlumIDE (XML and UI tabs).
+
 Other web commands can also be recorded by Recorder, except the list below.
 
 
