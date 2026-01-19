@@ -92,9 +92,12 @@ You can see excluded areas coordinates in scenario tree or XML Editor accordingl
 3.Use undo/redo buttons or remove button if needed. 
 
 
+<img width="700" height="600" alt="step 4" src="https://github.com/user-attachments/assets/2b748ac3-db95-41f3-b06a-1149faf485e7" />
+
 4.Click “Save” button
 
 
 
 
 Selected areas will be excluded from comparison while test run
+
