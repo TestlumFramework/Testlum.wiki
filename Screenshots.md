@@ -29,3 +29,30 @@ You can configure screenshot capturing via the `ui.xml` file:
 
 Testlum enhances debugging by capturing the exact step where an error occurs.  
 The `<screenshotsLogging>` feature ensures that exceptions are visually traceable, especially across different browser configurations.
+
+**### Screenshot Masking in Visual Comparison**
+**## Overview**
+Screenshot masking is a feature used in UI testing to exclude specific areas of a screenshot from visual comparison.
+Masked areas are ignored during image comparison, allowing tests to focus only on meaningful UI changes.
+This functionality is especially useful when parts of the UI change dynamically and cause false test failures
+What Masking Covers
+
+Masking allows excluding any rectangular area of a screenshot from comparison, including:
+
+* Dynamic text blocks (dates, counters, IDs)
+
+
+* User avatars or profile photos
+
+
+* Advertisements and third-party widgets
+
+
+* Animated UI elements
+
+
+* Content that differs across environments (dev / staging / prod)
+
+
+Masked areas are ignored completely during the comparison process.
+
