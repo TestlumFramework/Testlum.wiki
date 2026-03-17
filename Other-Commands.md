@@ -114,7 +114,7 @@ For uploading files or sending multipart data formats.
 > Inside Elasticsearch methods, always follow this sequence:
 > 1. response
 > 2. header
-> 3. body (from, raw, param, multipart)
+> 3. body (from file, raw, param, multipart)
 > 4. param (URL params)
 
 ✅ Following this ensures clean and predictable request execution!
