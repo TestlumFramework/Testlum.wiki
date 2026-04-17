@@ -70,6 +70,9 @@
 > **[```twilioIntegration```](#twilio)**  
 > `Twilio` integration enables you to test SMS and voice functionalities using the Twilio API.
 
+> **[```aiIntegration```](#ai)**  
+> `AI` integration enables you to connect to AI-agent API.
+
 </details>
 
 > When setting up a `integration.xml` file, for each integration tag in the structure there is a mandatory and unique `alias` parameter, with the help of which we get interaction with databases and APIs within the test scenario.
@@ -833,5 +836,34 @@
 |  accountSid   |  String  |     true     |      -      |              Twilio Account SID used for authentication               |
 |   authToken   |  String  |     true     |      -      |               Twilio Auth Token used for authentication               |
 | twilioNumber  |  String  |     true     |      -      |       Twilio phone number used for sending SMS or making calls        |
+
+</details>
+
+<details>
+<summary>AI</summary>
+
+#### AI
+
+> `aiIntegration` -  is a command for AI integration.
+>
+> ```xml
+> <aiIntegration>
+>        <ai alias="OLLAMA"
+>           enabled="true">
+>           <apiKey>87552cffdsd89sd7136ea5a.AOudgC8jkdskkKRXdsd9qESH7VDG</apiKey>
+>           <modelName>gemma3</modelName>
+>           <baseUrl>http://localhost:11434/v1</baseUrl>
+>       </ai>
+> </aiIntegration>
+> ```
+
+🧾 Attributes
+
+| **Attribute** | **Type** | **Required** | **Default** |                            **Description**                             |
+|:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------:|
+|     alias     |  String  |     true     |   DEFAULT   | Unique alias, that you can come up with and use in your test scenarios |
+|  apiKey   |  String  |     true     |      -      |              Personal api-key used for authentication               |
+|  modelName   |  String  |     true     |      -      |               Name of the allowed AI-model               |
+| baseURL  |  String  |     true     |      -      |       URL used for connection to the AI-agent        |
 
 </details>
