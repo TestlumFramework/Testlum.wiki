@@ -118,6 +118,9 @@ Required One-Time Setup: Safari blocks automated downloads by default. You must 
 Go to Safari -> Settings... -> Websites.
 Select Downloads in the left sidebar.
 Find your test URL and set it to Allow.
+
+Also, for Safari could be necessary to untick "Open 'safe' files after downloading" checkbox in General settings, so that all downloaded files will appear in scenario folder
+
 <details>
 <summary>Browser Types</summary>
 
