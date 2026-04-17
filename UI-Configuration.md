@@ -24,7 +24,8 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 >         <browsers>
 >             <chrome alias="CHROME_0" enabled="true" 
 >                     maximizedBrowserWindow="false" headlessMode="false"
->                     browserWindowSize="1536x864">
+>                     browserWindowSize="1536x864" 
+>                     keepDownloadedFiles="true">
 >                 <browserType>
 >                     <localBrowser driverVersion="123"/>
 >                 </browserType>
@@ -101,6 +102,22 @@ Testlum supports testing for [different browsers](./Supported-Technologies#-Brow
 |      headlessMode      | Boolean  |     true     |    false    | When selected false, browser window will be shown during test execution (available only for Chrome, Edge, Firefox) |
 |   browserWindowSize    |  String  |    false     |      -      |               When selected true, you can choose any window size for your UI test. Format: 1536x864                |
 |        enabled         | Boolean  |     true     |    false    |                                    Whether configured browser is enabled or not                                    |
+|        keepDownloadedFiles         | Boolean  |     true     |    false    |                                    Whether downloaded files will be kept or not in scenario folder 
+<details>
+<summary>File downloading</summary>
+
+### ```keepDownloadedFiles```
+
+The framework now automatically manages download locations, waits for completion, and cleans up files.
+By default, downloaded files are deleted after the test finishes to keep directories clean. To keep files, update the keepDownloadedFiles flag in your ui.xml. Works out-of-the-box for Chrome, Firefox, and Edge.
+
+Safari requires a different approach due to security restrictions.
+Behavior: Files download to the system Downloads folder first, then the framework moves them to your scenario folder.
+Required One-Time Setup: Safari blocks automated downloads by default. You must allow them manually:
+
+Go to Safari -> Settings... -> Websites.
+Select Downloads in the left sidebar.
+Find your test URL and set it to Allow.
 
 <details>
 <summary>Browser Types</summary>
