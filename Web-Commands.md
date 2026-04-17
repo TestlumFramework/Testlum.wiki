@@ -21,6 +21,7 @@ Testlum web commands are grouped into the following functional areas:
 > - `hotKey`
 > - `clear`
 > - `dragAndDrop`
+> - `alert`
 
 > ### 🔹 [Navigation and Scrolling](#-navigation-and-scrolling-commands)
 > - `navigate`
@@ -361,6 +362,50 @@ The `dragAndDrop` command allows you to drag an element from one location and dr
 </details>
 
 </details>
+<summary>alert</summary>
+
+## :warning: `alert`
+
+### 📋 Parameters
+
+|   **Parameter**   |      **Type**      | **Required** | **Default** |                                       **Description**                                       |
+|:-----------------:|:------------------:|:------------:|:-----------:|:-------------------------------------------------------------------------------------------:|
+|     `comment`     |       String       |      ✅       |      -      |                          Description of the alert action                           |
+|    `action`    |       enum (accept/dismiss)       |      ✅       |     accept     |               Specifies alert action |
+|   `option`   |       enum (alert/prompt)       |      ✅       |     alert    |                             Specifies alert type   |
+|    `condition`    | Boolean  |      ❌       |      -      |                    Condition to decide if this step should be executed                     |
+|    `threshold`    |    Integer (ms)    |      ❌       |      -      |                   Maximum allowed execution time; step fails if exceeded                   |
+| `timeout` |             |      ❌       |     -      |            |
+|    `waitUntilVisible`    |    Boolean    |      ❌       |      -      |                   Allow to wait time before alert becomes visible
+
+
+### 🧪 Example Usage: Alert (alert) - simple alert with confirmation action
+
+> ```xml
+> <alert action="accept"
+>               comment="Accept alert"
+>               condition="condition"
+>               type="alert"
+>               waitUntilVisible="true"/>
+> <alert action="dismiss"
+>               comment="Dismiss alert action"
+>               type="alert"/>
+> ```
+
+### 🖼️ Example Usage: Alert (prompt) - alert which requires entering some value
+
+> ```xml
+> <alert action="accept"
+>               comment="Enter value into alert"
+>               text="1000"
+>               type="prompt"/>
+> ```
+
+
+
+
+
+
 
 # 🌍 Navigation and Scrolling Commands
 
