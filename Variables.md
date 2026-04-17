@@ -147,6 +147,7 @@ Additional types supported inside `<web>`:
 - `url`: Get the current page URL.
 - `cookie`: Retrieve browser cookies.
 - `element`: Check element presence or attribute.
+- `alert`: Create variable from value inside alert.
 
 #### `dom`
 > You can create variable with full DOM of the current page or with DOM of the specific element from the current page.
@@ -176,6 +177,18 @@ Additional types supported inside `<web>`:
 > </var>
 > ```
 
+#### `alert`
+> Also, you can fetch text from alert and create variable with it as well.
+> ```xml
+> <var comment="Create variable from alert value"
+>             name="alert">
+>            <alert/>
+>        </var>
+>        <alert action="accept"
+>               comment="Perform webAlert with accept action"
+>               type="alert"/>
+> ```
+
 #### `element`
 > If element is `present` on the page, then value of the variable will be `true`. Otherwise, value will be `false`.
 > ```xml
@@ -197,7 +210,7 @@ Additional types supported inside `<web>`:
 > This is useful when you want to assert or reuse dynamic values from the UI (e.g., button text, links, data-* attributes).
 >
 > ```xml
-> <var comment="Check that element isn't present on the page" name="openModaName">
+> <var comment="Check that element isn't present on the page" name="openModalName">
 >     <element>
 >         <attribute name="innerHTML" locator="modal.openModalBtn"/>
 >     </element>
