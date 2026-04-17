@@ -204,4 +204,29 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 |  `alias`   |  String  |     true     |      -      | Path to the scenario you need to launch. Since all scenarios must be stored in 'scenarios' folder, in this parameter you need specify path to your scenario from 'scenario' folder |
 
 
+### `ai`
+> Command that allows you to interact with set up AI-agent (should be set up in integration.xml)
+> ```xml
+> <ai alias="OLLAMA"
+>        comment="Requesting AI model to create var from AI response"
+>        name="randomCountry"
+>        prompt="Generate random country name"/>
+> <web comment="Starting web script">
+>        <input comment="Fill in field with random country"
+>               locator="registration.countryInput"
+>               locatorStrategy="locatorId"
+>              value="{{randomCountry}}"/>
+> </web>
+> ```
+
+**Attributes:**
+
+| **Attribute** | **Type** | **Required** | **Default** |                                                                                  **Description**                                                                                   |
+|:-------------:|:--------:|:------------:|:-----------:|:----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+|  `alias`   |  String  |     true     |      -      | Unique name from your integration.xml setup |
+|  `name`   |  String  |     true     |      -      | The name which will be used as variable name |
+|  `prompt`   |  String  |     true     |      -      | Your prompt requesting AI |
+
+
+
 ✅ **Tip:** General commands are simple yet extremely powerful, allowing you to create dynamic and robust scenarios with ease!
