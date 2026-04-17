@@ -118,7 +118,6 @@ Required One-Time Setup: Safari blocks automated downloads by default. You must 
 Go to Safari -> Settings... -> Websites.
 Select Downloads in the left sidebar.
 Find your test URL and set it to Allow.
-
 <details>
 <summary>Browser Types</summary>
 
@@ -189,7 +188,8 @@ Find your test URL and set it to Allow.
 > Here you can enter needed browser options argument.
 
 </details>
-
+</details>
+</details>
 </details>
 
 ## Mobile Browser
