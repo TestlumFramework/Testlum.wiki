@@ -20,6 +20,7 @@ You can define variables **outside** and **inside** `<web>` blocks.
 - `generate`: Random values (alphabetic, numeric, regex).
 - `path`: Extract from previous JSON or variable results.
 - `file`: Load content from files.
+- `date`: Create variable from date.
 
 ### Example:
 
@@ -103,6 +104,39 @@ You can define variables **outside** and **inside** `<web>` blocks.
 > <var comment="Create variable from file" name="var">
 >     <file fileName="text.txt"/>
 > </var>
+> ```
+
+#### `date`
+> You can also create variable from current/past/future/constant date.
+> ```xml
+> <var comment="Create variable with current date"
+>         name="myVar">
+>        <date format="yyyy-MM-dd HH:mm:ss"
+>              timezone="UTC+3">
+>            <now/>
+>        </date>
+>    </var>
+>    <var comment="Create variable with past date"
+>         name="myVar">
+>        <date format="yyyy-MM-dd HH:mm:ss"
+>              timezone="UTC+3">
+>            <beforeNow unit="hours" value="1"/>
+>        </date>
+>    </var>
+>    <var comment="Create variable with future date"
+>         name="myVar">
+>        <date format="yyyy-MM-dd HH:mm:ss"
+>              timezone="UTC+3">
+>            <afterNow unit="days" value="1"/>
+>        </date>
+>    </var>
+>    <var comment="Create variable with constant date"
+>         name="myVar">
+>        <date format="yyyy-MM-dd HH:mm:ss"
+>              timezone="UTC+3">
+>            <constant value="2026-04-17 17:04:21"/>
+>        </date>
+>    </var>
 > ```
 
 ## 🌐 Variables Inside `<web>`
