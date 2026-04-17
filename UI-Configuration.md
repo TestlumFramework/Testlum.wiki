@@ -189,7 +189,6 @@ Find your test URL and set it to Allow.
 > Here you can enter needed browser options argument.
 
 </details>
-</details>
 
 </details>
 
