@@ -169,7 +169,7 @@ The `<mongo>` tag is used to send operations to a MongoDB database and optionall
 
 > ```xml
 > <mongo comment="Get all users from system" alias="ALIAS" file="expected_1.json">
->     <query>SELECT * FROM t_user</query>
+>     <query>{ "find": "users", "filter": {} }</query>
 > </mongo>
 > ```
 
@@ -179,8 +179,8 @@ The `<mongo>` tag is used to send operations to a MongoDB database and optionall
 
 > ```xml
 > <mongo comment="Run multiple queries on MongoDB" alias="ALIAS" file="expected_1.json">
->     <query>SELECT * FROM t_user</query>
->     <query>SELECT * FROM t_orders</query>
+>     <query>{ "insert": "users", "documents": [ { "name": "John" } ] }</query>
+>     <query>{ "find": "users", "filter": {} }</query>
 > </mongo>
 > ```
 
