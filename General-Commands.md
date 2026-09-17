@@ -36,7 +36,13 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 |    [`repeat`](#repeat)    |
 |   [`include`](#include)   |
 |    [`assert`](#assert)    |
-|    [`ai`](#ai)    |
+|    [`ai`](#ai)    
+| [`var`](Variables) |
+| [`web`](Web-Commands) |
+| [`auth`](API-Commands#auth) |
+| [`http`](API-Commands#http) |
+| [`mobilebrowser`](Mobile-Browser-Testing) |
+| [`native`](Native-Applications-Testing) ||
 
 > Almost all commands in Testlum have provided attributes:
 
