@@ -39,8 +39,8 @@ Once you're familiar with the concepts above, here are the general-purpose comma
 |    [`ai`](#ai)    
 | [`var`](Variables) |
 | [`web`](Web-Commands) |
-| [`auth`](API-Commands#auth) |
-| [`http`](API-Commands#http) |
+| [`auth`](API-Commands#-authorization-with-auth-command) |
+| [`http`](API-Commands#-http) |
 | [`mobilebrowser`](Mobile-Browser-Testing) |
 | [`native`](Native-Applications-Testing) ||
 
