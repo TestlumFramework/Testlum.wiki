@@ -7,8 +7,9 @@ Example of test resources can be found also in details of last [release](https:/
 ### Run from sources
 1. Clone the repository to your local machine.
 2. Open project in your favourite IDE.
-3. Setup required program arguments -c={config-file-name}.xml -p=path/to/test-resources.
-4. Launch main java class - ```com.testlum.starter.TESTLUMStarter```.
+3. Setup required program arguments -c={config-file-name}.xml -p=path/to/test-resources. (Also full parameters name can be used --config and --path)
+4. Optional program arguments -s=/apiTests (or --scenarios=/apiTests) can be used to specify folder with test(s) to run.
+5. Launch main java class - ```com.testlum.starter.TESTLUMStarter```.
 
 
 ### Run from CLI
