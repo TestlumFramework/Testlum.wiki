@@ -8,7 +8,7 @@ Example of test resources can be found also in details of last [release](https:/
 1. Clone the repository to your local machine.
 2. Open project in your favourite IDE.
 3. Setup required program arguments -c={config-file-name}.xml -p=path/to/test-resources.
-4. Launch main java class - ```com.knubisoft.testlum.starter.TESTLUMStarter```.
+4. Launch main java class - ```com.testlum.starter.TESTLUMStarter```.
 
 
 ### Run from CLI
@@ -26,7 +26,7 @@ And then simply execute following command in CLI.
     <repository>
         <id>testlum</id>
         <name>Testlum Releases</name>
-        <url>https://mvnrepository.knubisoft.com/artifactory/testlum</url>
+        <url>https://mvnrepository.volyatechinc.com/artifactory/testlum</url>
     </repository>
 </repositories>
 
