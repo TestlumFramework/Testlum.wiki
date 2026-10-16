@@ -35,7 +35,7 @@ And then simply execute following command in CLI.
     <dependency>
       <groupId>com.testlum</groupId>
       <artifactId>tesltum-engine</artifactId>
-      <version>1.0.0</version>
+      <version>2.0.0</version>
     </dependency>
 </dependencies>
 ```
@@ -52,14 +52,14 @@ After cloning repository to your local machine:
 - build image from **Dockerfile**
 
 ```shell
-  docker build -t testlum:1.0 .
+  docker build -t testlum:2.0.0 .
 ```
 
 - execute **run-docker-local** bash script by passing test resources location
 
 ```shell 
   sh run-docker-local imageName configFileName testResourcesPath
-  sh run-docker-local testlum:1.0 global-config.xml ~/Users/user/test-resources 
+  sh run-docker-local testlum:2.0.0 global-config.xml ~/Users/user/test-resources 
 ```
 
 Or you can use our official docker image from [GitHub Registry](ghcr.io/testlumframework/testlum).
