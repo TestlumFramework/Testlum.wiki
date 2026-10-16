@@ -7,7 +7,6 @@ To start working with Testlum, you need to create a directory with your project'
 > - `config`
 > - `data`
 > - `locators`
-> - `report`
 
 <details>
 <summary>Scenarios</summary>
@@ -55,7 +54,41 @@ Stay structured and your automation will scale with no pain! 🚀
 <details>
 <summary>Config</summary>
 
-> The `config` folder contains environment-specific settings. Each environment (like dev or prod) has its own integration.xml and ui.xml files for flexible configuration.
+> The `config` folder contains environment-specific settings. Each environment (like dev or prod) has its own integration.xml and ui.xml files for flexible configuration. Name of the folder which contains `integration.xml` and `ui.xml` should be used in `environments` section in `global-config.xml` file as a `folder` attribute
+
+```xml
+<environments>
+        <env enabled="true"
+             folder="dev"
+             threads="1"/>
+
+        <env enabled="true"
+             folder="prod"
+             threads="1"/>
+</environments>
+```
+
+When You don't need ui or integration set up for Your project. Just create files `ui.xml` and `integration.xml` and leave it without any additional configurations:
+
+`ui.xml`
+
+```xml
+<uiConfig xmlns="http://www.testlum.com/testing/model/global-config"
+          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+          xsi:schemaLocation="http://www.testlum.com/testing/model/global-config global-config.xsd">
+</uiConfig>
+```
+
+`integration.xml`
+
+```xml
+<integrations xmlns="http://www.testlum.com/testing/model/global-config"
+              xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+              xsi:schemaLocation="http://www.testlum.com/testing/model/global-config global-config.xsd">
+</integrations>
+```
+
+
 > ```
 > main-test-resources-folder/
 > ├──config/
@@ -145,7 +178,7 @@ Stay structured and your automation will scale with no pain! 🚀
 > │      └── registration.xml
 >```
 
-> Inside of locators folder should be such folders as:
+> Inside of locators folder should be such folders as (if your project doesn't require web testing, just create these subfolders in `locator` folder and leave it empty:
 > - `component` - a folder for storing locators that refers to the footer and header elements of the pages. (It is recommended to separate these locators for structuredness and ease of use).
 > - `pages` - a folder in which the locators of a particular page are stored.
 
@@ -154,7 +187,7 @@ Stay structured and your automation will scale with no pain! 🚀
 <details>
 <summary>Report</summary>
 
-> `report` - folder in which the test report will be generated and divided by the date where the test pass report will be generated.
+> `report` - folder in which the test report will be generated and divided by the date where the test pass report will be generated. Folder will be generated automatically after the first tests launch
 >```
 > main-test-resources-folder/
 > ├──report/
