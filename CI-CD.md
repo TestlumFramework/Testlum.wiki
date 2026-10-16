@@ -24,3 +24,28 @@ With the help of Testlum and CI / CD development, the Product Owner takes full c
 <div align="center">
     <img src="https://uploads.developerhub.io/prod/N9E3/fu7jh6sm5aagdtwr3qmjsgym5kaj7mobo9dzdgjofz4g9hbdbbcm21t56sv3ffe0.png" alt="AWS" width="1000"/>
 </div>
+
+### Exit codes
+Testlum's exit code tells your CI/CD tool whether the run passed. Any code other than `0` marks the build step as failed.
+
+| Exit code | Status                | Description                                                                                                             | Typical action in pipeline                                   |
+|:---------:|-----------------------|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|
+|    `0`    | Tests passed          | Every scenario that ran passed.                                                                                         | Continue the pipeline                                        |
+|    `1`    | Tests failed          | At least one scenario failed or was aborted, or the test launcher reported an error.                                    | Fail the build, check the report                             |
+|    `2`    | No tests found        | No scenarios were found at the given path (`-p`) or scope (`-s`).                                                       | Check the test resources path / scenario scope               |
+|    `3`    | Invalid configuration | Missing required arguments, the config file or resources were not found, or the application failed to start.            | Check the program arguments and the config file              |
+|    `4`    | Tests failed to load  | Some scenarios should have run but couldn't be loaded (e.g. a parse error, or an integration turned off in the config). | Fix the broken scenarios or turn on the integration they use |
+
+Example of handling the exit code in a shell step:
+```shell
+java -jar testlum-{version}.jar -c=global-config.xml -p=/path/to/test-resources
+EXIT_CODE=$?
+case $EXIT_CODE in
+  0) echo "Tests passed" ;;
+  1) echo "Tests failed" ;;
+  2) echo "No tests found" ;;
+  3) echo "Invalid configuration" ;;
+  4) echo "Some tests failed to load" ;;
+esac
+exit $EXIT_CODE
+```

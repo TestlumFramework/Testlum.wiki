@@ -67,3 +67,16 @@ Or you can use our official docker image from [GitHub Registry](ghcr.io/testlumf
 ```shell
   docker pull ghcr.io/testlumframework/testlum:latest
 ```
+
+### Exit codes
+When the run finishes, Testlum exits with one of these codes. Use them in scripts and CI/CD pipelines to tell what the result was.
+
+| Exit code | Status                | Description                                                                                                                                                                                                                            |
+|:---------:|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+|    `0`    | Tests passed          | Every scenario that ran passed. Scenarios turned off on purpose (e.g. `active="false"`) don't affect the result.                                                                                                                       |
+|    `1`    | Tests failed          | At least one scenario failed or was aborted, or the test launcher reported an error during the run.                                                                                                                                    |
+|    `2`    | No tests found        | No scenarios were found at the given path (`-p`) or scenario scope (`-s`).                                                                                                                                                             |
+|    `3`    | Invalid configuration | Testlum could not start: a required argument (`-c` / `-p`) is missing, the config file or test resources folder was not found, the application context failed to start, or no scenarios were found and the launcher reported an error. |
+|    `4`    | Tests failed to load  | No scenario failed, but some scenarios that should have run could not be loaded or run: for example, a scenario file that can't be parsed, or one that uses an integration that is turned off in the config.                           |
+
+> If a run has both failed scenarios and scenarios that failed to load, the exit code is `1`.
