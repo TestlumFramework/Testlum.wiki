@@ -7,8 +7,6 @@ Testlum has informative and easy to read logs.
 
 Each tag has a unique display structure in the logs, due to the individual approach and visualization of tags in the logs.
 
-[![Watch the video](https://img.youtube.com/vi/Nlo9Lnfgtiw/0.jpg)](https://www.youtube.com/watch?v=Nlo9Lnfgtiw)
-
 > Uniqueness of logs:
 > 
 > * Ease of perception
@@ -117,7 +115,6 @@ This structure allows you to quickly find errors in the test scenarios, and see 
 > - Access to view screenshots of each step
 > - Availability for the entire development team
 
-[![Watch the video](https://img.youtube.com/vi/ESrNLQR3pRs/0.jpg)](https://www.youtube.com/watch?v=ESrNLQR3pRs)
 
 ### Dive Deeper
 
@@ -283,6 +280,129 @@ Dashboard Server Report:
 <img src="https://uploads.developerhub.io/prod/N9E3/th5lis5znkt2pgu327sgbsu1c6dzqi4pwtcw3pw6a1te4ljkwz2ljb9aq4h6j7gp.png" alt="Logs"/>
 
 </div>
+
+</details>
+
+<details>
+<summary>TestRail Integration</summary>
+
+TestRail integration allows you to synchronize Testlum test execution results with a TestRail project. Once configured, Testlum can automatically send execution results to TestRail after each test run, map Testlum scenarios to TestRail test cases, and track test coverage.
+
+### How to Connect TestRail to Testlum
+
+#### Prerequisites
+
+Before configuring the integration, ensure that:
+
+- You have access to a TestRail instance.
+- You have a TestRail username or email address and API key.
+- You know the URL of your TestRail instance and the ID of the target project.
+- The TestRail API is enabled.
+
+#### Enable the API in TestRail
+
+To allow Testlum to communicate with TestRail through the API:
+
+1. Log in to TestRail using an account with access to the administrative settings.
+2. Navigate to Admin → Site Settings → API.
+3. Enable the Enable API checkbox.
+4. Click Save settings to apply the changes.
+
+The API must be enabled before connecting TestRail to Testlum.
+![Enable TestRail API](images/testRailEnableAPI.png)
+
+#### Generate an API Key
+
+To authenticate Testlum with TestRail, you need an API key associated with your TestRail account.
+
+1. Log in to TestRail.
+2. Click your username in the top-right corner and select My Settings → API Keys tab.
+3. Click Add API Key and enter a name for the key.
+4. Click Generate API Key.
+5. Copy the generated API key and store it securely. TestRail displays the key only once.
+6. Click Add Key, then Save Settings to save the configuration.
+
+![Generate TestRail API Key](images/testRailAddAPIkey.png)
+
+### Configuration
+
+TestRail integration can be configured in two ways:
+
+- **Through the UI:**
+
+  1\. Click the TestRail icon in the right sidebar to open the integration panel.
+
+  2\. Enter the required connection settings Username, API key, URL and Project ID.
+
+  3\. Optionally, configure the settings in Advanced Settings.
+
+  4\. Click Connect to establish the connection.
+
+  5\. Use the Enable TestRail toggle to enable or disable the integration.
+
+
+- **Through `global-config.xml`:** Configure the integration manually under `report → extentReports → testRailReports`. The parameters used in the XML configuration are described in the tables below.
+
+Example configuration in `global-config.xml`:
+
+```xml
+<report>
+    <extentReports onlyFailedScenarios="false"
+                   projectName="testlumProject">
+        <htmlReportGenerator enabled="true"/>
+        <klovServerReportGenerator enabled="false">
+            <mongoDB host="localhost" port="27017"/>
+            <klovServer url="http://localhost:80"/>
+        </klovServerReportGenerator>
+        <testRailReports addScreenshotForFailure="true"
+                         enabled="true">
+            <username>YOUR_USERNAME</username>
+            <apiKey>YOUR_API_KEY</apiKey>
+            <url>YOUR_URL</url>
+            <projectId>1</projectId>
+            <caseMatchKey>custom_case_YOUR_KEY</caseMatchKey>
+            <defaultRunName>YOUR_RUN_NAME</defaultRunName>
+            <defaultRunDescription>YOUR_RUN_DESCRIPTION</defaultRunDescription>
+        </testRailReports>
+    </extentReports>
+</report>
+```
+**Note:** You can also access TestRail integration settings through the UI Editor in `global-config.xml`. Click **Connect TestRail** if the integration is not connected, or **Settings** if it is already connected, to open the TestRail configuration panel.
+
+### Connection Settings
+
+| **Parameter** | **Type** | **Required** | **Description** |
+|:-:|:-:|:-:|:-:|
+| `enabled` | Boolean | ✅ | Enables or disables the TestRail integration. In the UI, this corresponds to the **Enable TestRail** toggle. |
+| `username` | String | ✅ | The username or email address used to authenticate with the TestRail account. |
+| `apiKey` | String | ✅ | The API key associated with the TestRail account, used for authentication. |
+| `url` | String | ✅ | The base API URL of your TestRail instance, in the format `https://<instance>.testrail.io/index.php?/api/v2/`. Replace `<instance>` with your TestRail instance subdomain. |
+| `projectId` | Positive integer | ✅ | The ID of the TestRail project to which test results will be associated. |
+
+### Advanced Settings
+
+| **Parameter** | **Type** | **Required** | **Description** |
+|:-:|:-:|:-:|:-:|
+| `caseMatchKey` | String | ❌ | The custom field key used to match Testlum scenarios with TestRail test cases. The value must include the `custom_case_` prefix. |
+| `defaultRunName` | String | ❌ | The default name assigned to a test run created in TestRail. |
+| `defaultRunDescription` | String | ❌ | The default description assigned to a test run created in TestRail. |
+| `addScreenshotForFailure` | Boolean | ❌ | Specifies whether screenshots are attached when test execution fails. Defaults to `false` if omitted. |
+
+**Note:** 
+1) Optional string parameters must not be empty when provided.
+2) To use the **Add Screenshots on Failure** option, make sure that **Take screenshots** is also enabled in the `ui.xml` file. If **Take screenshots** is disabled, screenshots will not be sent to the corresponding test case in TestRail, even if **Add Screenshots on Failure** is enabled.
+
+### Case Match Key Format
+
+The `caseMatchKey` parameter identifies the custom field used to match Testlum scenarios with TestRail test cases.
+
+The value must include the `custom_case_` prefix followed by the corresponding custom field key in TestRail. For example, if the custom field key in TestRail is `automation`, enter: `custom_case_automation`
+
+![TestRail Case Match Key](images/testRailCaseMatchKeyFormat.png)
+
+Use the key corresponding to the custom field configured in your TestRail instance.
+
+**Note:** The `custom_case_` prefix is currently required by the integration. This requirement may change if TestRail updates its custom field naming conventions.
 
 </details>
 
