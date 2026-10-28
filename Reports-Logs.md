@@ -286,9 +286,9 @@ Dashboard Server Report:
 <details>
 <summary>TestRail Integration</summary>
 
-TestRail integration allows you to synchronize Testlum test execution results with a TestRail project. Once configured, Testlum can automatically send execution results to TestRail after each test run, map Testlum scenarios to TestRail test cases, and track test coverage.
+TestRail integration allows you to synchronize test execution results with a TestRail project. Once configured, execution results can be automatically sent to TestRail after each test run, scenarios can be mapped to TestRail test cases, and test coverage can be tracked.
 
-### How to Connect TestRail to Testlum
+### How to Connect TestRail
 
 #### Prerequisites
 
@@ -301,19 +301,19 @@ Before configuring the integration, ensure that:
 
 #### Enable the API in TestRail
 
-To allow Testlum to communicate with TestRail through the API:
+To allow communication with TestRail through the API:
 
 1. Log in to TestRail using an account with access to the administrative settings.
 2. Navigate to Admin → Site Settings → API.
 3. Enable the Enable API checkbox.
 4. Click Save settings to apply the changes.
 
-The API must be enabled before connecting TestRail to Testlum.
+The API must be enabled before connecting TestRail.
 ![Enable TestRail API](images/testRailEnableAPI.png)
 
 #### Generate an API Key
 
-To authenticate Testlum with TestRail, you need an API key associated with your TestRail account.
+To authenticate with TestRail, you need an API key associated with your TestRail account.
 
 1. Log in to TestRail.
 2. Click your username in the top-right corner and select My Settings → API Keys tab.
@@ -326,29 +326,16 @@ To authenticate Testlum with TestRail, you need an API key associated with your 
 
 ### Configuration
 
-TestRail integration can be configured in two ways:
+TestRail integration can be configured:
 
-- **Through the UI:**
-
-  1\. Click the TestRail icon in the right sidebar to open the integration panel.
-
-  2\. Enter the required connection settings Username, API key, URL and Project ID.
-
-  3\. Optionally, configure the settings in Advanced Settings.
-
-  4\. Click Connect to establish the connection.
-
-  5\. Use the Enable TestRail toggle to enable or disable the integration.
-
-
-- **Through `global-config.xml`:** Configure the integration manually under `report → extentReports → testRailReports`. The parameters used in the XML configuration are described in the tables below.
+Through `global-config.xml`: Configure the integration manually under `report → extentReports → testRailReports`. The parameters used in the XML configuration are described in the tables below.
 
 Example configuration in `global-config.xml`:
 
 ```xml
 <report>
     <extentReports onlyFailedScenarios="false"
-                   projectName="testlumProject">
+                   projectName="Project">
         <htmlReportGenerator enabled="true"/>
         <klovServerReportGenerator enabled="false">
             <mongoDB host="localhost" port="27017"/>
@@ -367,26 +354,25 @@ Example configuration in `global-config.xml`:
     </extentReports>
 </report>
 ```
-**Note:** You can also access TestRail integration settings through the UI Editor in `global-config.xml`. Click **Connect TestRail** if the integration is not connected, or **Settings** if it is already connected, to open the TestRail configuration panel.
 
 ### Connection Settings
 
-| **Parameter** | **Type** | **Required** | **Description** |
-|:-:|:-:|:-:|:-:|
-| `enabled` | Boolean | ✅ | Enables or disables the TestRail integration. In the UI, this corresponds to the **Enable TestRail** toggle. |
-| `username` | String | ✅ | The username or email address used to authenticate with the TestRail account. |
-| `apiKey` | String | ✅ | The API key associated with the TestRail account, used for authentication. |
+| **Parameter** | **Type** | **Required** |                                                                              **Description**                                                                               |
+|:-:|:-:|:-:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| `enabled` | Boolean | ✅ |                                                               Enables or disables the TestRail integration.                                                                |
+| `username` | String | ✅ |                                               The username or email address used to authenticate with the TestRail account.                                                |
+| `apiKey` | String | ✅ |                                                 The API key associated with the TestRail account, used for authentication.                                                 |
 | `url` | String | ✅ | The base API URL of your TestRail instance, in the format `https://<instance>.testrail.io/index.php?/api/v2/`. Replace `<instance>` with your TestRail instance subdomain. |
-| `projectId` | Positive integer | ✅ | The ID of the TestRail project to which test results will be associated. |
+| `projectId` | Positive integer | ✅ |                                                  The ID of the TestRail project to which test results will be associated.                                                  |
 
 ### Advanced Settings
 
-| **Parameter** | **Type** | **Required** | **Description** |
-|:-:|:-:|:-:|:-:|
-| `caseMatchKey` | String | ❌ | The custom field key used to match Testlum scenarios with TestRail test cases. The value must include the `custom_case_` prefix. |
-| `defaultRunName` | String | ❌ | The default name assigned to a test run created in TestRail. |
-| `defaultRunDescription` | String | ❌ | The default description assigned to a test run created in TestRail. |
-| `addScreenshotForFailure` | Boolean | ❌ | Specifies whether screenshots are attached when test execution fails. Defaults to `false` if omitted. |
+| **Parameter** | **Type** | **Required** |                                                     **Description**                                                      |
+|:-:|:-:|:-:|:------------------------------------------------------------------------------------------------------------------------:|
+| `caseMatchKey` | String | ❌ | The custom field key used to match scenarios with TestRail test cases. The value must include the `custom_case_` prefix. |
+| `defaultRunName` | String | ❌ |                               The default name assigned to a test run created in TestRail.                               |
+| `defaultRunDescription` | String | ❌ |                           The default description assigned to a test run created in TestRail.                            |
+| `addScreenshotForFailure` | Boolean | ❌ |          Specifies whether screenshots are attached when test execution fails. Defaults to `false` if omitted.           |
 
 **Note:** 
 1) Optional string parameters must not be empty when provided.
@@ -394,7 +380,7 @@ Example configuration in `global-config.xml`:
 
 ### Case Match Key Format
 
-The `caseMatchKey` parameter identifies the custom field used to match Testlum scenarios with TestRail test cases.
+The `caseMatchKey` parameter identifies the custom field used to match scenarios with TestRail test cases.
 
 The value must include the `custom_case_` prefix followed by the corresponding custom field key in TestRail. For example, if the custom field key in TestRail is `automation`, enter: `custom_case_automation`
 
