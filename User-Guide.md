@@ -59,6 +59,7 @@ Get full visibility into your test results:
 - View detailed reports for both passed and failed scenarios
 - JSON-based logs for integrations and debugging
 - Use the **Testlum Reporting Tool** for interactive, visual analysis
+- Integrate with **TestRail** to synchronize test execution results with your test management system
 
 > Quickly identify failures, execution time, and test coverage.
 

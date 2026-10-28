@@ -41,15 +41,25 @@ The default set of basic commands for configuration ```global-config.xml```:
         <tag name="api" enabled="true"/>
     </runScenariosByTag>
 
-    <report>
-        <extentReports projectName="testlum">
-            <htmlReportGenerator enabled="true"/>
-            <klovServerReportGenerator enabled="false">
-                <mongoDB host="host" port="1111"/>
-                <klovServer url="http://host:port"/>
-            </klovServerReportGenerator>
-        </extentReports>
-    </report>
+     <report>
+          <extentReports projectName="testlum">
+               <htmlReportGenerator enabled="true"/>
+               <klovServerReportGenerator enabled="false">
+                    <mongoDB host="host" port="1111"/>
+                    <klovServer url="http://host:port"/>
+               </klovServerReportGenerator>
+               <testRailReports addScreenshotForFailure="true"
+                                enabled="true">
+                    <username>YOUR_USERNAME</username>
+                    <apiKey>YOUR_API_KEY</apiKey>
+                    <url>YOUR_URL</url>
+                    <projectId>1</projectId>
+                    <caseMatchKey>custom_case_YOUR_KEY</caseMatchKey>
+                    <defaultRunName>YOUR_RUN_NAME</defaultRunName>
+                    <defaultRunDescription>YOUR_RUN_DESCRIPTION</defaultRunDescription>
+               </testRailReports>
+          </extentReports>
+     </report>
 
     <environments>
         <env folder="env_0" enabled="true" threads="2"/>
@@ -150,16 +160,26 @@ The default set of basic commands for configuration ```global-config.xml```:
 
 ### 📊 report
 
-> Allows you to configure local and server reporting.
+> Allows you to configure local and server reporting, as well as TestRail integration.
 > ```xml
 > <report>
->   <extentReports projectName="mega-test-app" onlyFailedScenarios="false">
->     <htmlReportGenerator enabled="true"/>
->     <klovServerReportGenerator enabled="false">
->       <mongoDB host="localhost" port="27016"/>
->       <klovServer url="http://localhost:1010"/>
->     </klovServerReportGenerator>
->   </extentReports>
+>     <extentReports projectName="mega-test-app" onlyFailedScenarios="false">
+>         <htmlReportGenerator enabled="true"/>
+>         <klovServerReportGenerator enabled="false">
+>             <mongoDB host="localhost" port="27016"/>
+>             <klovServer url="http://localhost:1010"/>
+>         </klovServerReportGenerator>
+>         <testRailReports addScreenshotForFailure="true"
+>                          enabled="true">
+>             <username>YOUR_USERNAME</username>
+>             <apiKey>YOUR_API_KEY</apiKey>
+>             <url>YOUR_URL</url>
+>             <projectId>1</projectId>
+>             <caseMatchKey>custom_case_YOUR_KEY</caseMatchKey>
+>             <defaultRunName>YOUR_RUN_NAME</defaultRunName>
+>             <defaultRunDescription>YOUR_RUN_DESCRIPTION</defaultRunDescription>
+>         </testRailReports>
+>     </extentReports>
 > </report>
 > ```
 > Report settings and their necessity are described in detail [here](./Reports-Logs). Don't forget to read.
