@@ -390,122 +390,139 @@ Use the key corresponding to the custom field configured in your TestRail instan
 
 **Note:** The `custom_case_` prefix is currently required by the integration. This requirement may change if TestRail updates its custom field naming conventions.
 
-### TestRail Integration with Testlum: Scenario
+### TestRail Integration: Scenario Configuration
 
-#### Preconditions: Verify the TestRail Connection
+#### Preconditions: Check the TestRail Connection
 
-1. Open the TestRail Integration panel.
-2. Make sure the Enable TestRail toggle is turned on.
-3. Verify that the status Connected to TestRail is displayed.
+Before configuring a scenario, verify that the TestRail integration is enabled in the `global-config.xml`.
+
+Locate the testRailReports element and check that the enabled attribute is set to true and the required connection parameters are configured.
+
+Example configuration in `global-config.xml`:
+```xml
+<testRailReports enabled="true">
+  <username>YOUR_USERNAME</username>
+  <apiKey>YOUR_API_KEY</apiKey>
+  <url>YOUR_URL</url>
+  <projectId>1</projectId>
+</testRailReports>
+```
 
 ### Enable TestRail Integration for the Scenario
 
-You can enable TestRail integration in two ways: through the UI Editor or the XML Editor.
-
-##### Option 1. Using the UI Editor
-
-1. Open the required scenario in the UI Editor.
-2. Go to Overview  TestRail.
-3. Check the “Enable TestRail for this scenario” checkbox.
-
-##### Option 2. Using the XML Editor
-
-1. Open the required scenario in the XML Editor.
-2. Add the following parameter to the overview section: `<testRail enabled="true"/>`
+To enable TestRail integration for a scenario, add the following parameter to the scenario.xml overview section:  `<testRail enabled="true"/>`
 
 Example in `scenario.xml`:
 
  ```xml 
-    <overview>                                                   
-        <description>Web automation test</description>           
-        <name>web</name>                                                
-        <testRail enabled="true"/>                      
-    </overview>                                                  
+<overview>
+  <description>Web automation test</description>
+  <name>web</name>
+  <testRail enabled="true"/>
+</overview>                                               
 ```
 
 ### Link the Scenario to a Test Case in TestRail
 
-After enabling TestRail integration for the scenario, choose one of the following options to link it to a test case:
+You can link a scenario to a TestRail test case using one of the following parameters:
 
-- Case ID -  the ID of a test case created in TestRail.
-- Case Match Key Value - a key value that Testlum uses to match the scenario with the correct test case in TestRail.
+- Case ID -  the ID of an existing test case in TestRail.
+- Case Match Key Value - a custom key value used to match the scenario with the corresponding test case in TestRail.
 
 ##### Option 1. Using Case ID
 
-Use this option if you know which test case you want to link to the scenario.
+Use this option when you know the ID of the test case you want to link to the scenario.
 
-- In Overview → TestRail, select the required test case in the Case ID field.
-
+- Enter the testCaseId attribute to the ID of the required TestRail test case in the `scenario.xml`
+  
 _Important:_ The test case must already exist in TestRail.
 
 Example in `scenario.xml`:
 
-```xml   
-    <overview>
-        <description>Web automation test</description>
-        <name>web</name>
-        <testRail enabled="true" testCaseId="90"/>
-    </overview>
+```xml
+<overview>
+  <description>Web automation test</description>
+  <name>web</name>
+  <testRail enabled="true" testCaseId="4"/>
+</overview>
 ``` 
+##### Option 2: Using Case Match Key Value
 
-##### Option 2. Using Case Match Key Value
+Use this option to match a scenario with a test case using a custom field in TestRail.
 
-This option allows you to match a scenario with a test case using a custom field in TestRail.
-
-1. Create a custom field in TestRail and add a key value to it.
+1. Create a custom field in TestRail and assign a value to it for the corresponding test case.
 
 ![TestRail Custom Field Match Key.png](images/testRailCustomFieldMatchKey.png)
 
-2. In Testlum, open TestRail Integration Panel → Advanced Settings → Case Match Key. Make sure the field contains the custom field's system name with the custom_case_ prefix.
-3. In the scenario → Overview → TestRail → Case Match Key Value, enter the same value in the Case Match Key Value field as the value stored in the custom field of the corresponding test case in TestRail.
-
-Example in `scenario.xml`:
-
-```xml
-    <overview>
-        <description>Web automation test</description>
-        <name>web</name>
-        <testRail caseMatchKeyValue="your_match_key_value"
-                  enabled="true"
-                  testCaseId="90"/>
-    </overview>
-```
-
-### Configure the Run ID
-
-The Run ID field specifies which test run in TestRail will receive the scenario execution results.
-There are two options:
-
-- Use an existing Run. Enter the ID of a test run that already exists in TestRail. The execution results will be added to this run.
-- Create a new Run automatically. Leave the Run ID field empty. When the scenario is executed, Testlum will automatically create a new test run in TestRail and add the results to it.
-
-Example in `scenario.xml`:
+2. Configure the caseMatchKey element in `global-config.xml` to use the system name of the custom field in TestRail, including the `custom_case_ prefix`.
 
 ```xml 
-    <overview>
-        <description>Web automation test</description>
-        <name>web</name>
-        <testRail enabled="true"
-                  testRailRunId="15"/>
-    </overview>
-```   
-**Note:** The Run ID field is optional. If you leave it empty, Testlum will automatically create a new test run.
-
-### Configuring Parameters in the Editors
-
-The Case ID, Case Match Key Value, and Run ID parameters can be configured using either the UI Editor or the XML Editor.
-
-Example in `scenario.xml`: 
- 
-```xml  
-    <overview>
-        <description>Web automation test</description>
-        <name>web</name>
-        <testRail enabled="true"
-                  testCaseId="90"
-                  testRailRunId="15"/>
-    </overview>
+<testRailReports enabled="true">
+   <username>YOUR_USERNAME</username>
+   <apiKey>YOUR_API_KEY</apiKey>
+   <url>YOUR_URL</url>
+   <projectId>1</projectId>
+   <caseMatchKey>custom_case_YOUR_KEY</caseMatchKey>
+</testRailReports>
 ``` 
+
+3. Set the caseMatchKeyValue attribute in the `scenario.xml` file to the same value stored in the custom field of the corresponding TestRail test case.
+
+Example in `scenario.xml`:
+```xml 
+<overview>
+  <description>Web automation test</description>
+  <name>Web</name>
+  <testRail caseMatchKeyValue="your_match_key_value" 
+            enabled="true"/>
+</overview>
+```
+**Note:** Make sure the configured field name and the key value match the TestRail configuration.
+
+### Configure the Run ID
+The testRailRunId attribute specifies which TestRail test run will receive the scenario execution results.
+
+You can configure it in one of two ways:
+
+##### Option 1: Use an Existing Test Run
+Set the testRailRunId attribute in scenario.xml to the ID of an existing TestRail test run. The scenario execution results will be added to that run.
+
+Example in `scenario.xml`:
+```xml
+<overview>
+  <description>Web automation test</description>
+  <name>Web</name>
+  <testRail enabled="true" testRailRunId="20"/>
+</overview>
+```
+
+##### Option 2: Create a New Test Run Automatically
+
+To create a new test run automatically, omit the testRailRunId attribute. When the scenario is executed, a new test run will be created in TestRail, and the execution results will be added to it.
+
+Example in `scenario.xml`:
+```xml
+<overview>
+  <description>Web automation test</description>
+  <name>Web</name>
+  <testRail enabled="true"/>
+</overview>
+```
+
+**Note:** The `testRailRunId` attribute is optional. If omitted, a new test run is automatically created in TestRail.
+
+### Example of the Final Configuration
+Before executing the scenario, the scenario.xml configuration should look like this:
+```xml
+<overview>
+    <description>Web automation test</description>
+    <name>web</name>
+    <testRail enabled="true"
+        testCaseId="4"
+        testRailRunId="20"/>
+</overview>
+```
+**Note:** Ensure that the configuration reflects your intended TestRail test case and test run.
 
 ### Run the Scenario and Check the Results
 
@@ -513,6 +530,19 @@ Example in `scenario.xml`:
 2. Run the scenario.
 3. Check the scenario execution logs. The logs show information about the test case matched using Case ID or Case Match Key Value, as well as the test run in TestRail.
 4. After the scenario execution is complete, open the corresponding test run in TestRail and check that the test results have been added.
+
+INFO | TestRail connection and authentication validated successfully
+```text
+┌────────────────────────────────────────────────────────────┐
+│                      TestRail results                      │
+├────────┬────┬───┬──────────────────────────────────────────┤
+│Scenario│Case│Run│                  Result                  │
+├────────┼────┼───┼──────────────────────────────────────────┤
+│  Web   │ 4  │20 │                  Passed                  │
+├────────┴────┴───┴──────────────────────────────────────────┤
+│         1 result(s) sent, 0 screenshot(s) attached         │
+└────────────────────────────────────────────────────────────┘
+```
 
 **Note:** If the results do not appear in TestRail, check the execution logs and make sure the integration settings are correct.
 
