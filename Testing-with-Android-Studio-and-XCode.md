@@ -135,7 +135,7 @@
 
 > And launch Appium with permission for chromedriver autodownload
 > ```shell
-> appium --use-drivers=chromium --allow-insecure=“*:chromedriver_autodownload”
+> appium --use-drivers=chromium --allow-insecure='*:chromedriver_autodownload'
 > ```
 
 > [Set up](./UI-Configuration#Mobile-Browser) connecting in the config file in Testlum:
