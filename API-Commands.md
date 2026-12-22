@@ -202,59 +202,130 @@ Here is an example of merge test scenario with WEB and API test steps within one
 <details>
 <summary>auth</summary>
 
-# 🔐 Authorization with `<auth>` Command
+# 🔐 Authorization with the `<auth>` Command
 
-Testlum provides a unique `<auth>` command that enables **instant authorization** by a system user directly within a test script.
-
-Using `<auth>`, you can perform multiple requests under an authorized session, greatly simplifying API testing — especially for secured endpoints.
+Testlum provides an `<auth>` command that authenticates a user directly within a test script. Using `<auth>`, you can perform multiple requests under an authorized context, simplifying tests for secured endpoints.
 
 ## ⚙️ Setup Overview
 
-- In your `integration.xml`, configure an `<api>` integration and select the **authorization strategy**.
-- In the test script, use the `<auth>` tag to perform authorization based on that configured strategy.
+1. Configure your API integrations in `integration.xml`.
+2. Define an authentication strategy in `<authStrategies>`.
+3. Create a user credentials JSON file inside the `data` folder.
+4. Reference the strategy and credentials from the scenario’s `<auth>` command.
 
-The `<auth>` tag is **especially useful for REST API testing**, allowing seamless switching between users and working with complex permission systems.
+The authentication strategy alias and API integration alias are independent.
 
 ## 📜 Basic Usage Example
 
-> ```xml
-> <auth comment="Test case for auth command"
->       apiAlias="ALIAS"
->       credentials="jwt_user.json"
->       loginEndpoint="/api/v1/customer/login">
->   
->     <http comment="Get all stores in system" alias="SHOPIZER">
->         <get endpoint="/api/v1/auth/customers/profile">
->             <response code="200" file="expected_2.json"/>
->         </get>
->     </http>
->   
-> </auth>
-> ```
->
-> - `apiAlias`: alias of the API you configured in `integration.xml`.
-> - `credentials`: filename containing user credentials (must be placed inside the `data` folder).
-> - `loginEndpoint`: endpoint for performing the login action.
+In `integration.xml`:
 
-> 🛑 **Closing** the `<auth>` block automatically **logs out** the authorized user at the end.
+```xml
+<authStrategies>
+    <jwt alias="SHOPIZER_JWT" enabled="true"
+         loginEndpoint="http://localhost:8080/api/v1/customer/login"
+         tokenName="accessToken"/>
+</authStrategies>
 
-## 🧩 Credentials File Example (`jwt_user.json`)
+<apis>
+    <api alias="SHOPIZER" url="http://localhost:8080" enabled="true"/>
+</apis>
+```
 
-> ```json
-> {
->   "username": "username",
->   "password": "password"
-> }
-> ```
+In the scenario:
 
-> ## ✅ Key Advantages
-> 
-> - No need to manually pass authentication tokens inside every request.
-> - Easily switch between multiple users in a single script.
-> - Ideal for testing complex permission systems and private API workflows.
+```xml
+<auth comment="Authenticate a customer"
+      strategyAlias="SHOPIZER_JWT"
+      credentials="jwt_user.json"
+      autoLogout="true">
+    <http comment="Get the customer profile" alias="SHOPIZER">
+        <get endpoint="/api/v1/auth/customers/profile">
+            <response code="200" file="expected_2.json"/>
+        </get>
+    </http>
+</auth>
+```
 
-> **Tip:**  
-> Use `<auth>` whenever you need to **batch test many authenticated API endpoints** without handling tokens manually!
+## 🧾 Attributes
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `strategyAlias` | String | No | `DEFAULT` | Alias of a strategy defined in `<authStrategies>`. The referenced strategy must exist. |
+| `credentials` | String | Yes | — | Name of the user credentials JSON file inside the `data` folder. |
+| `autoLogout` | Boolean | No | `true` | Clears the local authentication context when the block finishes, including when a command fails. |
+| `tokenVariable` | String | No | — | Publishes the access token as a scenario variable when supported by the strategy. |
+| `comment` | String | — | — | Description of the authentication step. |
+
+`apiAlias` and `loginEndpoint` are no longer attributes of the scenario’s `<auth>` command. Select an API through the nested command’s `alias` and configure the login endpoint on the strategy.
+
+A strategy can be disabled with `enabled="false"` in `integration.xml`. For a static `strategyAlias`, the scenario validator detects this before checking the credentials file or nested commands. Dynamic aliases are resolved during execution.
+
+## 🧩 Credentials File Examples
+
+### JWT and Basic
+
+```json
+{
+  "username": "username",
+  "password": "password"
+}
+```
+
+JWT credentials must match the request body expected by the application’s login endpoint. Basic authentication uses the `username` and `password` fields.
+
+### Google
+
+```json
+{"refreshToken": "${GOOGLE_USER_REFRESH_TOKEN}"}
+```
+
+### Microsoft
+
+```json
+{"refreshToken": "${MICROSOFT_USER_REFRESH_TOKEN}"}
+```
+
+Google and Microsoft strategies use an existing refresh token. They do not open a browser or perform interactive sign-in during scenario execution. Each OAuth `<auth>` execution exchanges the refresh token for an access token and applies that token to subsequent authenticated requests. Testlum does not rewrite the credentials file with a replacement refresh token or automatically refresh an expired access token during the block.
+
+## 🔑 Accessing the Token with `tokenVariable`
+
+Use `tokenVariable` when a request needs the access token explicitly.
+
+```xml
+<auth strategyAlias="GOOGLE" credentials="google-user.json"
+      tokenVariable="googleToken" autoLogout="true"
+      comment="Authenticate with Google">
+    <var name="googleTokenCopy" comment="Copy the Google access token">
+        <constant value="{{googleToken}}"/>
+    </var>
+    <http alias="APP" comment="Send the token explicitly">
+        <get endpoint="/api/profile">
+            <response code="200" file="expected_profile.json"/>
+            <header name="Authorization" data="Bearer {{googleTokenCopy}}"/>
+        </get>
+    </http>
+</auth>
+```
+
+This example assumes an enabled `GOOGLE` strategy and an `APP` HTTP integration are configured. The variable contains the access token without the `Bearer` prefix. Its name must not conflict with an existing scenario variable. Token export is available for strategies that expose an access token; Basic authentication does not provide one. For ordinary authenticated HTTP and GraphQL requests, Testlum adds the `Authorization` header automatically; `tokenVariable` is optional.
+
+## 🛑 Authentication Lifetime
+
+With `autoLogout="true"`, Testlum clears authentication when the block finishes. Exported token variables and tracked copies created through `<var>` are also cleared.
+
+With `autoLogout="false"`, authentication and exported token variables remain available after the block until explicit logout, replacement by another authentication context, or scenario completion.
+
+Logout clears Testlum’s local authentication context. It does not revoke Google or Microsoft tokens at the provider.
+
+## ✅ Key Advantages
+
+- No need to manually pass the `Authorization` header for ordinary authenticated requests.
+- Reuse authentication strategies independently of API integrations.
+- Switch between users by selecting different credentials files.
+- Access the token explicitly when a request requires it.
+- Control authentication lifetime with `autoLogout`.
+
+**Tip:** Use `<auth>` whenever you need to execute a group of authenticated requests under the same user context.
 
 </details>
 

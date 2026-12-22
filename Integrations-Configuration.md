@@ -86,43 +86,102 @@
 
 #### Apis
 
-> `apis` - is a command for API integration. It means, that you are able to integrate as many APIs for your test scenarios as you need.
->
-> ```xml
-> <apis>
->     <api alias="ALIAS_1" url="http://URL" enabled="true"/>
->     <api alias="ALIAS_2" url="http://URL" enabled="false">
->         <auth authStrategy="basic"/>
->     </api>
-> </apis>
-> ```
+`apis` defines the HTTP APIs available to test scenarios. Configure multiple APIs and select one with its alias in an HTTP or GraphQL command.
+
+```xml
+<apis>
+    <api alias="SHOPIZER" url="http://localhost:8080" enabled="true"/>
+    <api alias="ANOTHER_API" url="http://localhost:8081" enabled="false"/>
+</apis>
+```
 
 🧾 Attributes
 
-| **Attribute** | **Type** | **Required** | **Default** |                                                   **Description**                                                    |
-|:-------------:|:--------:|:------------:|:-----------:|:--------------------------------------------------------------------------------------------------------------------:|
-|     alias     |  String  |     true     |   DEFAULT   | Unique alias for the specific API. You can come up with your alias for your test scenarios to choose what API to use |
-|      url      |  String  |     true     |      -      |                                               URL for the specific API                                               |
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `alias` | String | Yes | — | Unique identifier used by scenario commands to select an API. |
+| `url` | String | Yes | — | Base URL of the API. |
+| `enabled` | Boolean | Yes | — | Controls whether the integration is connected. |
 
-#### `auth`
-> Configuration for automatic authentication in API testing
->
-> ```xml
-> <apis>
->     <api alias="ALIAS" url="http://URL" enabled="true">
->         <auth authStrategy="basic" tokenName="token" autoLogout="true"/>
->     </api>
-> </apis>
-> ```
+Authentication is configured separately in `<authStrategies>` and selected by the scenario’s `<auth>` command.
 
-🧾 Attributes
+## Auth Strategies
 
-|    **Attribute**    |         **Type**         |           **Required**           | **Default** |                                                         **Description**                                                         |
-|:-------------------:|:------------------------:|:--------------------------------:|:-----------:|:-------------------------------------------------------------------------------------------------------------------------------:|
-|    authStrategy     | basic/default/custom/jwt |               true               |   default   |                                              You can choose desired auth strategy                                               |
-|     autoLogout      |         Boolean          |              false               |    true     |                                    When selected, Testlum will log out after test execution                                     |
-| authCustomClassName |          String          | only if with custom authStrategy |      -      | Attribute for custom auth strategy. We can create custom processing of authentication for your API or you can do it by yourself |
-|      tokenName      |          String          |    only with jwt authStrategy    |    token    |                                    JPath to grab accessToken from response of login endpoint                                    |
+`authStrategies` defines reusable authentication configurations independently of API integrations. Each strategy has a unique alias, referenced by `strategyAlias` in the scenario’s `<auth>` command. All strategies support `enabled`, which defaults to `true`.
+
+```xml
+<authStrategies>
+    <jwt alias="APP_JWT" enabled="true"
+         loginEndpoint="http://localhost:8080/api/v1/customer/login"
+         tokenName="accessToken"/>
+    <basic alias="APP_BASIC" enabled="true"/>
+    <custom alias="APP_CUSTOM" enabled="true" className="com.example.CustomAuth"/>
+    <google alias="GOOGLE" enabled="true"
+            clientId="${GOOGLE_CLIENT_ID}" clientSecret="${GOOGLE_CLIENT_SECRET}"/>
+    <microsoft alias="MICROSOFT" enabled="true"
+               clientId="${MICROSOFT_CLIENT_ID}" clientSecret="${MICROSOFT_CLIENT_SECRET}"/>
+</authStrategies>
+```
+
+##### Common Attributes
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `alias` | String | Yes | — | Unique strategy alias, including among disabled strategies. |
+| `enabled` | Boolean | No | `true` | Controls whether the strategy can be used for authentication. |
+
+Disabled strategies are excluded from provider-specific configuration validation. XSD-required attributes must still be present, and environment-variable and Vault substitution still run for disabled strategies.
+
+##### JWT
+
+Authenticates by sending the credentials JSON to the configured login endpoint and extracting an access token from its response.
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `loginEndpoint` | URL | Yes | — | Full URL of the login endpoint. |
+| `tokenName` | String | No | `token` | JSON path identifying the access token in the login response. |
+
+##### Basic
+
+Builds an HTTP Basic `Authorization` header from the username and password in the scenario’s credentials file. It uses only the common attributes and does not require a login endpoint.
+
+##### Custom
+
+Delegates authentication to a user-provided Java implementation.
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `className` | String | Yes | — | Fully qualified name of the custom authentication class. |
+
+The custom class must be available on the Testlum classpath and implement `AuthenticationStrategy`, either directly or by extending `AbstractAuthStrategy`. It must provide the constructor expected by `AuthFactory`, accepting `InterpreterDependencies` and `CustomAuthStrategy`. Endpoints and other provider-specific behavior are handled by the custom implementation.
+
+##### Google
+
+Uses an existing user refresh token to obtain a Google access token.
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `clientId` | String | Yes | — | Google OAuth client ID. |
+| `clientSecret` | String | Yes | — | Google OAuth client secret. |
+
+##### Microsoft
+
+Uses an existing user refresh token to obtain a Microsoft access token.
+
+| Attribute | Type | Required | Default | Description |
+|---|---|---|---|---|
+| `clientId` | String | Yes | — | Microsoft application client ID. |
+| `clientSecret` | String | Yes | — | Microsoft client secret value. |
+| `tenant` | String | No | `common` | Tenant used for the token request. |
+| `scope` | String | No | `https://graph.microsoft.com/User.Read` | Scope requested during the refresh-token exchange. |
+
+##### Credentials and Secret Values
+
+Provider configuration belongs in `integration.xml`. User credentials are selected by the scenario’s `<auth>` command. Configuration values can use environment variables (for example, `clientSecret="${GOOGLE_CLIENT_SECRET}"`). With Vault configured, values can also reference Vault secrets (for example, `clientSecret="{{secret/data/oauth/google/clientSecret.key}}"`). Without a Vault configuration, Vault placeholders remain unchanged. Environment-variable substitution runs independently of Vault. Store the refresh token in the credentials JSON file, not in the strategy definition.
+
+##### Migration from API-Level Authentication
+
+Authentication is no longer configured through a nested `<auth>` element inside `<api>`. Move authentication settings into `<authStrategies>`, select the strategy using the scenario’s `strategyAlias`, configure JWT `loginEndpoint` and `tokenName` on `<jwt>`, replace `authCustomClassName` with `className` on `<custom>`, and configure `autoLogout` on the scenario’s `<auth>` command.
 
 </details>
 
