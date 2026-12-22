@@ -10,6 +10,9 @@
 > **[```apis```](#apis)**  
 > The `apis` integration helps manage API testing, allowing seamless interaction with RESTful APIs.
 
+> **[```authStrategies```](#auth-strategies)**<br>
+> The `authStrategies` section configures reusable authentication strategies for API scenarios.
+
 > **[```websockets```](#websockets)**  
 > The `websockets` integration provides support for WebSocket-based testing, useful for real-time communication scenarios.
 
@@ -105,23 +108,28 @@
 
 Authentication is configured separately in `<authStrategies>` and selected by the scenario’s `<auth>` command.
 
-## Auth Strategies
+</details>
 
-`authStrategies` defines reusable authentication configurations independently of API integrations. Each strategy has a unique alias, referenced by `strategyAlias` in the scenario’s `<auth>` command. All strategies support `enabled`, which defaults to `true`.
+<details>
+<summary>Auth Strategies</summary>
 
-```xml
-<authStrategies>
-    <jwt alias="APP_JWT" enabled="true"
-         loginEndpoint="http://localhost:8080/api/v1/customer/login"
-         tokenName="accessToken"/>
-    <basic alias="APP_BASIC" enabled="true"/>
-    <custom alias="APP_CUSTOM" enabled="true" className="com.example.CustomAuth"/>
-    <google alias="GOOGLE" enabled="true"
-            clientId="${GOOGLE_CLIENT_ID}" clientSecret="${GOOGLE_CLIENT_SECRET}"/>
-    <microsoft alias="MICROSOFT" enabled="true"
-               clientId="${MICROSOFT_CLIENT_ID}" clientSecret="${MICROSOFT_CLIENT_SECRET}"/>
-</authStrategies>
-```
+#### Auth Strategies
+
+> `authStrategies` - defines reusable authentication configurations independently of API integrations. Each strategy has a unique alias, referenced by `strategyAlias` in the scenario’s `<auth>` command. All strategies support `enabled`, which defaults to `true`.
+>
+> ```xml
+> <authStrategies>
+>     <jwt alias="APP_JWT" enabled="true"
+>          loginEndpoint="http://localhost:8080/api/v1/customer/login"
+>          tokenName="accessToken"/>
+>     <basic alias="APP_BASIC" enabled="true"/>
+>     <custom alias="APP_CUSTOM" enabled="true" className="com.example.CustomAuth"/>
+>     <google alias="GOOGLE" enabled="true"
+>             clientId="${GOOGLE_CLIENT_ID}" clientSecret="${GOOGLE_CLIENT_SECRET}"/>
+>     <microsoft alias="MICROSOFT" enabled="true"
+>                clientId="${MICROSOFT_CLIENT_ID}" clientSecret="${MICROSOFT_CLIENT_SECRET}"/>
+> </authStrategies>
+> ```
 
 ##### Common Attributes
 
