@@ -89,14 +89,14 @@
 
 #### Apis
 
-`apis` defines the HTTP APIs available to test scenarios. Configure multiple APIs and select one with its alias in an HTTP or GraphQL command.
-
-```xml
-<apis>
-    <api alias="SHOPIZER" url="http://localhost:8080" enabled="true"/>
-    <api alias="ANOTHER_API" url="http://localhost:8081" enabled="false"/>
-</apis>
-```
+> `apis` - is a command for API integration. It allows you to configure multiple APIs for your test scenarios and select each API by its alias in HTTP or GraphQL commands.
+>
+> ```xml
+> <apis>
+>     <api alias="SHOPIZER" url="http://localhost:8080" enabled="true"/>
+>     <api alias="ANOTHER_API" url="http://localhost:8081" enabled="false"/>
+> </apis>
+> ```
 
 🧾 Attributes
 
